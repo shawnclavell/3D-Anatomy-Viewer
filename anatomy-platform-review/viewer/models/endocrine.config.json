@@ -1,0 +1,103 @@
+{
+  "label": "Endocrine system",
+  "glb": "assets/overview-endocrine.glb?v=2",
+  "alt": "Endocrine structures in the adult male reference body. Regional views frame the head, posterior neck, thorax, abdomen and gonads.",
+  "reviewNote": "Local instructor review. Parathyroid surfaces are simplified. The gonadal view shows testes.",
+  "defaultPreset": 0,
+  "cameraPresets": [
+    {
+      "name": "Whole endocrine system",
+      "orbit": "0deg 90deg 2.5m",
+      "target": "0m 1.18m 0m"
+    },
+    {
+      "name": "Head",
+      "orbit": "0deg 90deg 0.1397m",
+      "target": "0.00000m 1.60951m -0.00349m"
+    },
+    {
+      "name": "Neck",
+      "orbit": "180deg 90deg 0.1362m",
+      "target": "0.00000m 1.47172m 0.01624m"
+    },
+    {
+      "name": "Thorax",
+      "orbit": "0deg 90deg 0.1726m",
+      "target": "0.01792m 1.34133m 0.05092m"
+    },
+    {
+      "name": "Abdomen",
+      "orbit": "0deg 90deg 0.3865m",
+      "target": "0.00648m 1.13107m 0.00661m"
+    },
+    {
+      "name": "Gonads",
+      "orbit": "0deg 90deg 0.1749m",
+      "target": "0.00000m 0.74137m 0.05615m"
+    }
+  ],
+  "structureLabels": {
+    "Endocrine::Hypothalamus": "Hypothalamus",
+    "Endocrine::Adenohypophysis": "Anterior pituitary",
+    "Endocrine::Neurohypophysis": "Posterior pituitary",
+    "Endocrine::Pineal gland": "Pineal gland",
+    "Endocrine::Thyroid gland": "Thyroid gland",
+    "Endocrine::Superior parathyroid gland.l": "Left Superior parathyroid gland",
+    "Endocrine::Superior parathyroid gland.r": "Right Superior parathyroid gland",
+    "Endocrine::Inferior parathyroid gland.l": "Left Inferior parathyroid gland",
+    "Endocrine::Inferior parathyroid gland.r": "Right Inferior parathyroid gland",
+    "Endocrine::Left lobe of thymus": "Left lobe of thymus",
+    "Endocrine::Right lobe of thymus": "Right lobe of thymus",
+    "Endocrine::Pancreas": "Pancreas",
+    "Endocrine::Suprarenal gland.l": "Left Adrenal gland",
+    "Endocrine::Suprarenal gland.r": "Right Adrenal gland",
+    "Endocrine::Testis.l": "Left Testis",
+    "Endocrine::Testis.r": "Right Testis"
+  },
+  "structureMembership": {
+    "Endocrine::Hypothalamus": "Head",
+    "Endocrine::Adenohypophysis": "Head",
+    "Endocrine::Neurohypophysis": "Head",
+    "Endocrine::Pineal gland": "Head",
+    "Endocrine::Thyroid gland": "Neck",
+    "Endocrine::Superior parathyroid gland.l": "Neck",
+    "Endocrine::Superior parathyroid gland.r": "Neck",
+    "Endocrine::Inferior parathyroid gland.l": "Neck",
+    "Endocrine::Inferior parathyroid gland.r": "Neck",
+    "Endocrine::Left lobe of thymus": "Thorax",
+    "Endocrine::Right lobe of thymus": "Thorax",
+    "Endocrine::Pancreas": "Abdomen",
+    "Endocrine::Suprarenal gland.l": "Abdomen",
+    "Endocrine::Suprarenal gland.r": "Abdomen",
+    "Endocrine::Testis.l": "Gonads",
+    "Endocrine::Testis.r": "Gonads"
+  },
+  "structureGroups": [
+    {
+      "id": "Head",
+      "label": "Head",
+      "visible": true
+    },
+    {
+      "id": "Neck",
+      "label": "Neck",
+      "visible": true
+    },
+    {
+      "id": "Thorax",
+      "label": "Thorax",
+      "visible": true
+    },
+    {
+      "id": "Abdomen",
+      "label": "Abdomen",
+      "visible": true
+    },
+    {
+      "id": "Gonads",
+      "label": "Gonads",
+      "visible": true
+    }
+  ],
+  "hotspots": []
+}

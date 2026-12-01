@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-11-10",
+  "scope": "Structure-family reference cards for limb, nerve, skin, skull and endocrine anatomy. Display labels retain side.",
+  "entries": [
+    {
+      "id": "humerus",
+      "aliases": [
+        "Humerus"
+      ],
+      "type": "Bone",
+      "location": "Upper arm, between shoulder and elbow.",
+      "relations": "Scapula, radius and ulna.",
+      "description": "The single long bone of the arm.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "radius",
+      "aliases": [
+        "Radius"
+      ],
+      "type": "Bone",
+      "location": "Lateral forearm in anatomical position.",
+      "relations": "Humerus, ulna and wrist.",
+      "description": "The thumb-side bone of the forearm.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "ulna",
+      "aliases": [
+        "Ulna"
+      ],
+      "type": "Bone",
+      "location": "Medial forearm in anatomical position.",
+      "relations": "Humerus and radius.",
+      "description": "The forearm bone on the little-finger side.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "clavicle",
+      "aliases": [
+        "Clavicle"
+      ],
+      "type": "Bone",
+      "location": "Front of the shoulder girdle.",
+      "relations": "Sternum and scapula.",
+      "description": "The collarbone links the shoulder girdle to the axial skeleton.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapula",
+      "aliases": [
+        "Scapula"
+      ],
+      "type": "Bone",
+      "location": "Posterior shoulder.",
+      "relations": "Clavicle and humerus.",
+      "description": "The shoulder blade provides the socket of the shoulder joint.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "femur",
+      "aliases": [
+        "Femur"
+      ],
+      "type": "Bone",
+      "location": "Thigh, between hip and knee.",
+      "relations": "Hip bone, tibia and patella.",
+      "description": "The thigh bone participates in both the hip and knee joints.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "patella",
+      "aliases": [
+        "Patella"
+      ],
+      "type": "Bone",
+      "location": "Front of the knee.",
+      "relations": "Distal femur.",
+      "description": "The kneecap articulates with the femur.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibia",
+      "aliases": [
+        "Tibia"
+      ],
+      "type": "Bone",
+      "location": "Medial side of the leg, between knee and ankle.",
+      "relations": "Femur, fibula and talus.",
+      "description": "The larger, weight-bearing bone of the leg.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibula",
+      "aliases": [
+        "Fibula"
+      ],
+      "type": "Bone",
+      "location": "Lateral side of the leg, between knee and ankle.",
+      "relations": "Tibia and talus.",
+      "description": "The slender lateral bone contributes to the ankle.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "median",
+      "aliases": [
+        "Median nerve"
+      ],
+      "type": "Peripheral nerve",
+      "location": "Upper limb.",
+      "relations": "Brachial plexus; neighboring radial and ulnar nerves.",
+      "description": "One of the major nerves supplying the upper limb.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "radial",
+      "aliases": [
+        "Radial nerve"
+      ],
+      "type": "Peripheral nerve",
+      "location": "Upper limb.",
+      "relations": "Brachial plexus.",
+      "description": "Contains fibers for sensation and skeletal muscle control.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "femoral_nerve",
+      "aliases": [
+        "Femoral nerve"
+      ],
+      "type": "Peripheral nerve",
+      "location": "Anterior thigh.",
+      "relations": "Lumbar plexus and saphenous branch.",
+      "description": "A major nerve arising from the lumbar plexus.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "sciatic",
+      "aliases": [
+        "Sciatic nerve"
+      ],
+      "type": "Peripheral nerve",
+      "location": "Across the hip into the posterior lower limb.",
+      "relations": "Sacral plexus; tibial and common fibular components.",
+      "description": "A major nerve pathway from the lumbosacral region.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "brachial_region",
+      "aliases": [
+        "Brachial region (arm)",
+        "Brachial region"
+      ],
+      "type": "Skin region",
+      "location": "Surface of the upper arm.",
+      "relations": "Shoulder proximally and elbow distally.",
+      "description": "Brachial refers to the arm between shoulder and elbow.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Anatomical Terminology",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+        }
+      ]
+    },
+    {
+      "id": "forearm_region",
+      "aliases": [
+        "Antebrachial region (forearm)",
+        "Antebrachial region"
+      ],
+      "type": "Skin region",
+      "location": "Surface of the forearm.",
+      "relations": "Elbow proximally and wrist distally.",
+      "description": "Antebrachial refers to the forearm.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Anatomical Terminology",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+        }
+      ]
+    },
+    {
+      "id": "cubital_region",
+      "aliases": [
+        "Cubital (antecubital) region (front of elbow)",
+        "Antecubital region"
+      ],
+      "type": "Skin region",
+      "location": "Front of the elbow.",
+      "relations": "Brachial and antebrachial regions.",
+      "description": "The antecubital region is the anterior elbow surface.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Anatomical Terminology",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+        }
+      ]
+    },
+    {
+      "id": "patellar_region",
+      "aliases": [
+        "Patellar region (front of knee)",
+        "Patellar region"
+      ],
+      "type": "Skin region",
+      "location": "Front of the knee.",
+      "relations": "Femoral and crural regions.",
+      "description": "The patellar region overlies the anterior knee.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Anatomical Terminology",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+        }
+      ]
+    },
+    {
+      "id": "frontal_bone",
+      "aliases": [
+        "Frontal bone"
+      ],
+      "type": "Bone",
+      "location": "Forehead and anterior cranial floor.",
+      "relations": "Orbit roofs and parietal bones.",
+      "description": "An unpaired cranial bone.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "parietal_bone",
+      "aliases": [
+        "Parietal bone left",
+        "Parietal bone right",
+        "Parietal bone"
+      ],
+      "type": "Bone",
+      "location": "Upper sides of the cranial vault.",
+      "relations": "Frontal, temporal and occipital bones.",
+      "description": "A paired cranial bone.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "temporal_bone",
+      "aliases": [
+        "Temporal bone"
+      ],
+      "type": "Bone",
+      "location": "Lower lateral skull.",
+      "relations": "Mandible at the temporomandibular joint.",
+      "description": "Contains middle and inner ear structures.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "occipital_bone",
+      "aliases": [
+        "Occipital bone"
+      ],
+      "type": "Bone",
+      "location": "Posterior skull and cranial base.",
+      "relations": "First cervical vertebra.",
+      "description": "Surrounds the foramen magnum.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_bone",
+      "aliases": [
+        "Sphenoid bone"
+      ],
+      "type": "Bone",
+      "location": "Central cranial base.",
+      "relations": "Orbits and other cranial bones.",
+      "description": "Contains the pituitary fossa.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "ethmoid_bone",
+      "aliases": [
+        "Ethmoid bone"
+      ],
+      "type": "Bone",
+      "location": "Between the orbits, above the nasal cavity.",
+      "relations": "Nasal septum and medial orbital walls.",
+      "description": "Its cribriform plates transmit olfactory nerve branches.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "maxilla",
+      "aliases": [
+        "Maxilla bone",
+        "Maxilla"
+      ],
+      "type": "Bone",
+      "location": "Upper jaw.",
+      "relations": "Upper teeth, hard palate and orbit floor.",
+      "description": "One of two maxillary bones.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mandible",
+      "aliases": [
+        "Mandible bone",
+        "Mandible"
+      ],
+      "type": "Bone",
+      "location": "Lower jaw.",
+      "relations": "Lower teeth and temporal bones.",
+      "description": "The movable bone of the skull.",
+      "status": "Source-checked summary; instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "endocrine-hypothalamus",
+      "aliases": [
+        "Hypothalamus"
+      ],
+      "type": "Neuroendocrine region",
+      "location": "Floor of the third ventricle.",
+      "relations": "The pituitary lies inferior to the hypothalamus.",
+      "description": "Controls anterior pituitary secretion and synthesizes ADH and oxytocin.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.06204m",
+        "target": "0.00000m 1.61414m 0.01239m"
+      }
+    },
+    {
+      "id": "endocrine-anterior-pituitary",
+      "aliases": [
+        "Anterior pituitary"
+      ],
+      "type": "Glandular lobe",
+      "location": "Anterior portion of the pituitary in the sella turcica.",
+      "relations": "The posterior pituitary lies behind it.",
+      "description": "Hypothalamic signals regulate release of hormones including TSH and ACTH.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "90deg 90deg 0.05500m",
+        "target": "0.00000m 1.60171m 0.01740m"
+      }
+    },
+    {
+      "id": "endocrine-posterior-pituitary",
+      "aliases": [
+        "Posterior pituitary"
+      ],
+      "type": "Neural lobe",
+      "location": "Posterior portion of the pituitary in the sella turcica.",
+      "relations": "Axons connect this lobe to the hypothalamus.",
+      "description": "Releases ADH and oxytocin synthesized in the hypothalamus.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "90deg 90deg 0.05500m",
+        "target": "0.00000m 1.60124m 0.01521m"
+      }
+    },
+    {
+      "id": "endocrine-pineal-gland",
+      "aliases": [
+        "Pineal gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "Near the posterior roof of the third ventricle.",
+      "relations": "Posterior to the hypothalamus.",
+      "description": "Secretes melatonin and helps coordinate circadian rhythms.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "90deg 90deg 0.05500m",
+        "target": "0.00000m 1.61599m -0.02289m"
+      }
+    },
+    {
+      "id": "endocrine-thyroid-gland",
+      "aliases": [
+        "Thyroid gland",
+        "Left Superior parathyroid gland",
+        "Right Superior parathyroid gland",
+        "Left Inferior parathyroid gland",
+        "Right Inferior parathyroid gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "Anterior neck below the larynx.",
+      "relations": "The lobes flank the trachea. The parathyroids lie on the posterior surface.",
+      "description": "Follicular cells produce T3 and T4, which regulate metabolic activity.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.15561m",
+        "target": "0.00000m 1.47172m 0.01624m"
+      }
+    },
+    {
+      "id": "endocrine-parathyroid-gland",
+      "aliases": [
+        "Left Superior parathyroid gland",
+        "Right Superior parathyroid gland",
+        "Left Inferior parathyroid gland",
+        "Right Inferior parathyroid gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "On the posterior surface of the thyroid.",
+      "relations": "The selected label identifies its side and superior or inferior position in this model.",
+      "description": "Falling blood calcium stimulates PTH release. The modeled surfaces are simplified.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "180deg 90deg 0.11721m",
+        "target": "0.00000m 1.47025m -0.00191m"
+      }
+    },
+    {
+      "id": "endocrine-lobe-of-thymus",
+      "aliases": [
+        "Left lobe of thymus",
+        "Right lobe of thymus"
+      ],
+      "type": "Lymphoid organ",
+      "location": "Upper anterior chest behind the sternum.",
+      "relations": "The two lobes lie anterior to the great vessels.",
+      "description": "Thymic epithelial signals support T-cell maturation.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.19720m",
+        "target": "0.01792m 1.34133m 0.05092m"
+      }
+    },
+    {
+      "id": "endocrine-pancreas",
+      "aliases": [
+        "Pancreas"
+      ],
+      "type": "Mixed endocrine and exocrine organ",
+      "location": "Upper abdomen behind the stomach.",
+      "relations": "The head lies near the duodenum and the tail extends toward the spleen.",
+      "description": "Within the islets, beta cells release insulin and alpha cells release glucagon. The mesh shows the whole organ.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.37805m",
+        "target": "0.01360m 1.11600m 0.02155m"
+      }
+    },
+    {
+      "id": "endocrine-adrenal-gland",
+      "aliases": [
+        "Left Adrenal gland",
+        "Right Adrenal gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "Above the kidney on the indicated side.",
+      "relations": "The medulla lies deep to the surrounding cortex.",
+      "description": "The cortex secretes steroid hormones including cortisol and aldosterone. The medulla releases catecholamines.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.44168m",
+        "target": "0.00648m 1.15165m -0.01541m"
+      }
+    },
+    {
+      "id": "endocrine-testis",
+      "aliases": [
+        "Left Testis",
+        "Right Testis"
+      ],
+      "type": "Gonad",
+      "location": "Within the scrotum on the indicated side.",
+      "relations": "Leydig cells lie between seminiferous tubules.",
+      "description": "Leydig cells produce testosterone. Sertoli cells produce inhibin.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.19984m",
+        "target": "0.00000m 0.74137m 0.05615m"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "label": "Respiratory system",
+  "glb": "assets/overview-respiratory.glb?v=1",
+  "defaultPreset": 0,
+  "alt": "Respiratory anatomy from the nasal cavity to the diaphragm, with separate left and right main and lobar bronchi.",
+  "reviewNote": "Instructor review. The overview opens with the airways exposed. Turn on Lung lobes or Pleura under Customize layers to see their relationship to the branches. The source represents airway parts as separate surfaces.",
+  "cameraPresets": [
+    {
+      "name": "Respiratory overview",
+      "orbit": "0deg 90deg 1.6660m",
+      "target": "-0.00061m 1.31991m 0.01181m"
+    },
+    {
+      "name": "Nasal cavity and pharynx",
+      "orbit": "82deg 90deg 0.4235m",
+      "target": "0.00000m 1.52698m 0.05382m"
+    },
+    {
+      "name": "Laryngeal cartilages",
+      "orbit": "125deg 90deg 0.1609m",
+      "target": "0.00000m 1.48368m 0.01622m"
+    },
+    {
+      "name": "Trachea and bronchial branches",
+      "orbit": "0deg 90deg 0.5148m",
+      "target": "0.01491m 1.35762m -0.01646m"
+    },
+    {
+      "name": "Lung lobes and pleura",
+      "orbit": "25deg 90deg 0.7030m",
+      "target": "-0.00061m 1.29962m 0.00962m"
+    },
+    {
+      "name": "Lung bases and diaphragm",
+      "orbit": "22deg 90deg 0.9547m",
+      "target": "-0.00064m 1.20136m 0.00885m"
+    }
+  ],
+  "structureLabels": {
+    "Respiratory::Mucosa of nasal cavity": "Nasal cavity mucosa",
+    "Respiratory::Nasopharynx": "Nasopharynx",
+    "Respiratory::Oropharynx": "Oropharynx",
+    "Respiratory::Laryngopharynx": "Laryngopharynx",
+    "Respiratory::Epiglottis": "Epiglottis",
+    "Respiratory::Thyroid cartilage": "Thyroid cartilage",
+    "Respiratory::Cricoid cartilage": "Cricoid cartilage",
+    "Respiratory::Arytenoid cartilage.l": "Left arytenoid cartilage",
+    "Respiratory::Arytenoid cartilage.r": "Right arytenoid cartilage",
+    "Respiratory::Trachea": "Trachea",
+    "Respiratory::Right main bronchus": "Right main bronchus",
+    "Respiratory::Left main bronchus": "Left main bronchus",
+    "Respiratory::Right superior lobar bronchus": "Right superior lobar bronchus",
+    "Respiratory::Intermediate bronchus.r": "Right intermediate bronchus",
+    "Respiratory::Middle lobar bronchus.r": "Right middle lobar bronchus",
+    "Respiratory::Right inferior lobar bronchus": "Right inferior lobar bronchus",
+    "Respiratory::Left superior lobar bronchus": "Left superior lobar bronchus",
+    "Respiratory::Left inferior lobar bronchus": "Left inferior lobar bronchus",
+    "Respiratory::Superior lobe of right lung": "Right superior lung lobe",
+    "Respiratory::Middle lobe of right lung": "Right middle lung lobe",
+    "Respiratory::Inferior lobe of right lung": "Right inferior lung lobe",
+    "Respiratory::Superior lobe of left lung": "Left superior lung lobe",
+    "Respiratory::Inferior lobe of left lung": "Left inferior lung lobe",
+    "Respiratory::Pleura": "Pleura",
+    "Respiratory::Diaphragm": "Diaphragm"
+  },
+  "structureMembership": {
+    "Respiratory::Mucosa of nasal cavity": "Upper airway",
+    "Respiratory::Nasopharynx": "Upper airway",
+    "Respiratory::Oropharynx": "Upper airway",
+    "Respiratory::Laryngopharynx": "Upper airway",
+    "Respiratory::Epiglottis": "Larynx",
+    "Respiratory::Thyroid cartilage": "Larynx",
+    "Respiratory::Cricoid cartilage": "Larynx",
+    "Respiratory::Arytenoid cartilage.l": "Larynx",
+    "Respiratory::Arytenoid cartilage.r": "Larynx",
+    "Respiratory::Trachea": "Trachea and bronchi",
+    "Respiratory::Right main bronchus": "Trachea and bronchi",
+    "Respiratory::Left main bronchus": "Trachea and bronchi",
+    "Respiratory::Right superior lobar bronchus": "Trachea and bronchi",
+    "Respiratory::Intermediate bronchus.r": "Trachea and bronchi",
+    "Respiratory::Middle lobar bronchus.r": "Trachea and bronchi",
+    "Respiratory::Right inferior lobar bronchus": "Trachea and bronchi",
+    "Respiratory::Left superior lobar bronchus": "Trachea and bronchi",
+    "Respiratory::Left inferior lobar bronchus": "Trachea and bronchi",
+    "Respiratory::Superior lobe of right lung": "Lung lobes",
+    "Respiratory::Middle lobe of right lung": "Lung lobes",
+    "Respiratory::Inferior lobe of right lung": "Lung lobes",
+    "Respiratory::Superior lobe of left lung": "Lung lobes",
+    "Respiratory::Inferior lobe of left lung": "Lung lobes",
+    "Respiratory::Pleura": "Pleura",
+    "Respiratory::Diaphragm": "Diaphragm"
+  },
+  "structureGroups": [
+    {
+      "id": "Upper airway",
+      "label": "Upper airway",
+      "visible": true
+    },
+    {
+      "id": "Larynx",
+      "label": "Larynx",
+      "visible": true
+    },
+    {
+      "id": "Trachea and bronchi",
+      "label": "Trachea and bronchi",
+      "visible": true
+    },
+    {
+      "id": "Lung lobes",
+      "label": "Lung lobes",
+      "visible": false
+    },
+    {
+      "id": "Pleura",
+      "label": "Pleura",
+      "visible": false
+    },
+    {
+      "id": "Diaphragm",
+      "label": "Diaphragm",
+      "visible": true
+    }
+  ],
+  "hotspots": []
+}
