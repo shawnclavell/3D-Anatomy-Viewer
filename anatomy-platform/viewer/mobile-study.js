@@ -39,6 +39,56 @@
   const markupBar = document.createElement('div');
   markupBar.className = 'mobile-markup-bar';
   markupBar.hidden = true;
+  const movePanel = document.createElement('button');
+  movePanel.type = 'button';
+  movePanel.className = 'markup-tool mobile-markup-move';
+  movePanel.textContent = 'Move';
+  movePanel.setAttribute('aria-label', 'Move annotation panel. Tap for top or bottom; drag or use arrow keys to reposition.');
+  let panelDrag = null;
+  let skipMoveClick = false;
+  function positionPanel(x, y) {
+    const workspace = document.getElementById('markupWorkspace').getBoundingClientRect();
+    const panel = markupToolbar.getBoundingClientRect();
+    x = Math.max(4, Math.min(x, Math.max(4, workspace.width - panel.width - 4)));
+    y = Math.max(4, Math.min(y, Math.max(4, workspace.height - panel.height - 4)));
+    markupToolbar.style.setProperty('--markup-left', x + 'px');
+    markupToolbar.style.setProperty('--markup-top', y + 'px');
+    markupToolbar.classList.add('mobile-markup-positioned');
+  }
+  function currentPanelPosition() {
+    const panel = markupToolbar.getBoundingClientRect();
+    const workspace = document.getElementById('markupWorkspace').getBoundingClientRect();
+    return {x: panel.left - workspace.left, y: panel.top - workspace.top, height: panel.height, areaHeight: workspace.height};
+  }
+  movePanel.addEventListener('click', () => {
+    if (skipMoveClick) { skipMoveClick = false; return; }
+    const p = currentPanelPosition();
+    positionPanel(p.x, p.y < (p.areaHeight - p.height) / 2 ? p.areaHeight - p.height - 8 : 8);
+  });
+  movePanel.addEventListener('keydown', event => {
+    const delta = {ArrowUp:[0,-20], ArrowDown:[0,20], ArrowLeft:[-20,0], ArrowRight:[20,0]}[event.key];
+    if (!delta) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const p = currentPanelPosition();
+    positionPanel(p.x + delta[0], p.y + delta[1]);
+  });
+  movePanel.addEventListener('pointerdown', event => {
+    if (event.button !== 0) return;
+    const p = currentPanelPosition();
+    panelDrag = {id:event.pointerId, x:event.clientX, y:event.clientY, left:p.x, top:p.y};
+    skipMoveClick = false;
+    movePanel.setPointerCapture(event.pointerId);
+  });
+  movePanel.addEventListener('pointermove', event => {
+    if (!panelDrag || panelDrag.id !== event.pointerId) return;
+    const dx = event.clientX - panelDrag.x, dy = event.clientY - panelDrag.y;
+    if (Math.abs(dx) + Math.abs(dy) < 4 && !skipMoveClick) return;
+    skipMoveClick = true;
+    positionPanel(panelDrag.left + dx, panelDrag.top + dy);
+  });
+  movePanel.addEventListener('pointerup', () => { panelDrag = null; });
+  movePanel.addEventListener('pointercancel', () => { panelDrag = null; skipMoveClick = false; });
   const markupOptions = document.createElement('div');
   markupOptions.id = 'mobileMarkupOptions';
   markupOptions.className = 'mobile-markup-options';
@@ -58,6 +108,10 @@
   function setOptions(open, returnFocus) {
     markupOptions.hidden = !open;
     optionsButton.setAttribute('aria-expanded', String(open));
+    if (enabled && markupToolbar.classList.contains('mobile-markup-positioned')) {
+      const p = currentPanelPosition();
+      positionPanel(p.x, p.y);
+    }
     if (!open && returnFocus) optionsButton.focus();
   }
   optionsButton.addEventListener('click', () => setOptions(markupOptions.hidden, false));
@@ -128,7 +182,7 @@
     searchButton.hidden = layerButton.hidden = !enabled;
     if (enabled) {
       markupBar.hidden = false;
-      markupBar.append(pen, text, optionsButton, resume);
+      markupBar.append(movePanel, pen, text, optionsButton, resume);
       if (markupTools.parentElement !== markupOptions) markupOptions.append(markupTools, markupLabels);
       if (sidebar.parentElement !== searchPanel.dialog) searchPanel.dialog.append(sidebar);
       if (layers.parentElement !== layerPanel.dialog) layerPanel.dialog.append(layers);
@@ -153,6 +207,10 @@
       searchPanel.dialog.close();
       layerPanel.dialog.close();
     }
+    if (enabled && !document.getElementById('markupWorkspace').hidden && markupToolbar.classList.contains('mobile-markup-positioned')) {
+      const p = currentPanelPosition();
+      positionPanel(p.x, p.y);
+    }
     if (active && active.isConnected && document.activeElement !== active && !active.closest('dialog:not([open])')) active.focus({preventScroll:true});
   }
   document.getElementById('boneList').addEventListener('click', event => {
@@ -167,5 +225,11 @@
   media.addEventListener('change', sync);
   document.addEventListener('fullscreenchange', sync);
   document.addEventListener('webkitfullscreenchange', sync);
+  window.addEventListener('resize', () => {
+    if (enabled && !document.getElementById('markupWorkspace').hidden && markupToolbar.classList.contains('mobile-markup-positioned')) {
+      const p = currentPanelPosition();
+      positionPanel(p.x, p.y);
+    }
+  });
   sync();
 }());
