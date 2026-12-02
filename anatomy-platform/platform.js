@@ -9,7 +9,6 @@ let visibleCount = 40;
 function linkFor(entry, representation) {
   const params = new URLSearchParams({model: representation.model});
   if (representation.base === 'viewer' && representation.indexed !== false) params.set('structure', representation.sourceName);
-  if (registry.pilot.some(item => item.id === entry.id) && representation.model === 'layered') params.set('view', 'Right Elbow — Context');
   return representation.base + '/index.html?' + params.toString();
 }
 
@@ -82,8 +81,6 @@ fetch('registry.json').then(response => {
     const option = addText(model, 'option', item.base + ' / ' + item.label);
     option.value = item.base + '/' + item.route;
   }
-  const byId = new Map(data.entries.map(entry => [entry.id, entry]));
-  for (const item of data.pilot) document.getElementById('pilot-links').append(structureCard(byId.get(item.id), 'layered'));
   renderResults();
 }).catch(() => {
   document.getElementById('inventory').textContent = 'The registry could not load. Open this package through the local web server described in README.md, then reload.';

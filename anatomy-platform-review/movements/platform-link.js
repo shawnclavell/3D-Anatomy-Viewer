@@ -4,7 +4,7 @@ if (Array.from(picker.options).some(option => option.value === requestedMovement
   picker.value = requestedMovement;
 }
 const back = document.createElement('a');
-back.href = '../index.html#pilot';
+back.href = '../index.html#systems';
 back.textContent = 'Return to anatomy platform';
 document.querySelector('main').prepend(back);
 
