@@ -21,6 +21,64 @@
   actions.before(actionsHome);
   let enabled = false;
 
+  const markupToolbar = document.querySelector('.markup-toolbar');
+  const markupTools = markupToolbar.querySelector('.markup-toolbar__tools');
+  const markupLabels = markupToolbar.querySelector('.markup-labels');
+  const markupToolsHome = document.createComment('Markup tools home');
+  const markupLabelsHome = document.createComment('Markup labels home');
+  markupTools.before(markupToolsHome);
+  markupLabels.before(markupLabelsHome);
+  const pen = document.getElementById('markupPenBtn');
+  const text = document.getElementById('markupTextBtn');
+  const resume = document.getElementById('resume3dBtn');
+  const markupHomes = [pen, text, resume].map(node => {
+    const marker = document.createComment('Markup action home');
+    node.before(marker);
+    return [node, marker];
+  });
+  const markupBar = document.createElement('div');
+  markupBar.className = 'mobile-markup-bar';
+  markupBar.hidden = true;
+  const markupOptions = document.createElement('div');
+  markupOptions.id = 'mobileMarkupOptions';
+  markupOptions.className = 'mobile-markup-options';
+  markupOptions.hidden = true;
+  const optionsButton = document.createElement('button');
+  optionsButton.type = 'button';
+  optionsButton.className = 'markup-tool';
+  optionsButton.textContent = 'Options';
+  optionsButton.setAttribute('aria-controls', markupOptions.id);
+  optionsButton.setAttribute('aria-expanded', 'false');
+  const doneOptions = document.createElement('button');
+  doneOptions.type = 'button';
+  doneOptions.className = 'markup-tool mobile-markup-done';
+  doneOptions.textContent = 'Done with options';
+  markupOptions.append(doneOptions);
+  markupToolbar.append(markupBar, markupOptions);
+  function setOptions(open, returnFocus) {
+    markupOptions.hidden = !open;
+    optionsButton.setAttribute('aria-expanded', String(open));
+    if (!open && returnFocus) optionsButton.focus();
+  }
+  optionsButton.addEventListener('click', () => setOptions(markupOptions.hidden, false));
+  doneOptions.addEventListener('click', () => setOptions(false, true));
+  markupOptions.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); setOptions(false, true); }
+  });
+  pen.addEventListener('click', () => { if (enabled) setOptions(false, false); });
+  text.addEventListener('click', () => {
+    if (!enabled) return;
+    setOptions(true, false);
+    document.getElementById('markupText').focus();
+  });
+  document.getElementById('placeMarkupTextBtn').addEventListener('click', () => {
+    if (enabled && document.getElementById('markupText').value.trim()) {
+      setOptions(false, false);
+      text.focus();
+    }
+  });
+  document.addEventListener('anatomy-markup', () => setOptions(false, false));
+
   function panel(id, title) {
     const dialog = document.createElement('dialog');
     dialog.id = id;
@@ -69,12 +127,20 @@
     app.classList.toggle('mobile-study-layout', enabled);
     searchButton.hidden = layerButton.hidden = !enabled;
     if (enabled) {
+      markupBar.hidden = false;
+      markupBar.append(pen, text, optionsButton, resume);
+      if (markupTools.parentElement !== markupOptions) markupOptions.append(markupTools, markupLabels);
       if (sidebar.parentElement !== searchPanel.dialog) searchPanel.dialog.append(sidebar);
       if (layers.parentElement !== layerPanel.dialog) layerPanel.dialog.append(layers);
       if (history.parentElement !== toolsBody) toolsBody.append(history);
       if (fullscreen.parentElement !== controls) controls.append(fullscreen);
       if (actions.parentElement !== sidebar.querySelector('.selection')) sidebar.querySelector('.selection').append(actions);
     } else {
+      markupBar.hidden = true;
+      setOptions(false, false);
+      markupToolsHome.after(markupTools);
+      markupLabelsHome.after(markupLabels);
+      markupHomes.forEach(([node, marker]) => marker.after(node));
       searchPanel.dialog.close();
       layerPanel.dialog.close();
       stage.before(sidebar);

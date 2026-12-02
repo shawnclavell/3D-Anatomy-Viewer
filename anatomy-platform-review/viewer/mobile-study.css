@@ -8,6 +8,7 @@
 .mobile-study-panel .selection__actions { display: flex; flex-wrap: wrap; gap: 6px; }
 .mobile-study-panel .selection__actions button { flex: 1; min-height: 44px; }
 .mobile-study-panel :focus-visible { outline: 3px solid #ffd166; outline-offset: 3px; }
+.mobile-markup-bar[hidden], .mobile-markup-options[hidden] { display: none !important; }
 @media (max-width: 760px), (max-width: 1024px) and (any-pointer: coarse) {
   .mobile-study-layout .stage--compact .stage__viewport { height: clamp(300px, 76svh, 900px); }
   .mobile-study-layout .stage--compact .access-controls:not([hidden]) { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 4px; gap: 4px; }
@@ -18,6 +19,18 @@
   .mobile-study-layout .access-controls > #fullscreenBtn { position: static; width: 100%; }
   .mobile-study-layout .viewer-tools-body .reference-toolbar { display: flex; flex-wrap: wrap !important; }
   .mobile-study-layout .stage.is-markup .stage__viewport { height: max(420px, 76svh); }
+  .mobile-study-layout .markup-toolbar { top: auto !important; bottom: 8px; width: calc(100% - 16px); padding: 6px; max-height: min(48svh, calc(100% - 24px)) !important; box-sizing: border-box; }
+  .mobile-study-layout .markup-toolbar__heading { display: none; }
+  .mobile-study-layout .markup-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; clip-path: inset(50%); overflow: hidden; }
+  .mobile-study-layout .mobile-markup-bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; position: sticky; top: 0; z-index: 2; background: var(--panel); }
+  .mobile-study-layout .mobile-markup-bar button { min-width: 0; min-height: 44px; padding: 6px 2px; font-size: .75rem; }
+  .mobile-study-layout .mobile-markup-bar button:focus-visible { outline-offset: -3px; }
+  .mobile-study-layout .mobile-markup-options { padding-top: 8px; }
+  .mobile-study-layout .mobile-markup-done { width: 100%; margin-bottom: 8px; }
+  .mobile-study-layout .mobile-markup-options .markup-toolbar__tools { gap: 8px; }
+  .mobile-study-layout .mobile-markup-options :is(input, button) { min-height: 44px; }
+  .mobile-study-layout .mobile-markup-options .markup-position { flex: 1 1 90px; }
+  .mobile-study-layout .mobile-markup-options .markup-field--text { flex-basis: 100%; }
   @media (orientation: landscape) { .mobile-study-layout .stage--compact .stage__viewport { height: max(220px, calc(100svh - 110px)); } }
   @media (max-width: 280px) { .mobile-study-layout .stage--compact .access-controls:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 }
