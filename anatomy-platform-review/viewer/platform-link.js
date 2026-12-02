@@ -7,6 +7,10 @@
   if (query.get('return') === 'shoulder-arm') {
     back.textContent = 'Return to shoulder and arm lesson';
     if (/^MUSC-\d{3}$/.test(query.get('course') || '')) back.href += '?target=' + query.get('course');
+    const returnUrl = new URL(back.href, location.href);
+    if (/^MUSC-\d{3}(,MUSC-\d{3})*$/.test(query.get('assigned') || '')) returnUrl.searchParams.set('assigned', query.get('assigned'));
+    if (['explore','review','assignment'].includes(query.get('mode'))) returnUrl.searchParams.set('mode', query.get('mode'));
+    back.href = returnUrl;
   }
   back.style.cssText = 'display:block;padding:12px;background:#142e39;color:white;min-height:44px;box-sizing:border-box';
   document.body.prepend(back);

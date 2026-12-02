@@ -9,10 +9,15 @@ const fields = [
   ['application', 'Movement application', 'Use the movement connection for this muscle. Choose one listed action and explain how its attachments support that action at the relevant joint.'],
 ];
 const storageKey = 'bio201-shoulder-arm-responses-v1';
+const lessonQuery = new URLSearchParams(location.search);
+if (!lessonQuery.has('assigned') && document.body.dataset.assigned) lessonQuery.set('assigned', document.body.dataset.assigned);
+if (!lessonQuery.has('mode') && document.body.dataset.assigned) lessonQuery.set('mode', 'assignment');
+const assignedIds = lessonQuery.has('assigned') ? [...new Set(lessonQuery.get('assigned').split(','))] : null;
 let lesson;
 let exportUrl;
 let drafts = {};
-try { drafts = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch { drafts = {}; }
+let storageAvailable = true;
+try { drafts = JSON.parse(localStorage.getItem(storageKey) || '{}'); } catch { drafts = {}; storageAvailable = false; }
 if (!drafts || typeof drafts !== 'object' || Array.isArray(drafts)) drafts = {};
 
 function text(parent, tag, value) {
@@ -22,8 +27,31 @@ function text(parent, tag, value) {
   return element;
 }
 
+function studyLink(parameters) {
+  if (assignedIds) parameters.set('assigned', assignedIds.join(','));
+  if (document.querySelector('[data-mode="assignment"]').getAttribute('aria-pressed') === 'true') parameters.set('mode', 'assignment');
+  return 'viewer/index.html?' + parameters;
+}
+
 function currentTarget() {
   return lesson.targets.find(target => target.id === targetPicker.value);
+}
+
+function entered(target, key) {
+  const value = drafts[target.id]?.[key];
+  return typeof value === 'string' ? value.trim() : '';
+}
+
+function updateProgress() {
+  const target = currentTarget();
+  const completed = fields.filter(([key]) => entered(target, key));
+  document.getElementById('assignment-progress').textContent = target.name + ': ' + completed.length + ' of ' + fields.length + ' responses entered. This counts responses, not correctness.';
+  const missing = fields.filter(([key]) => !entered(target, key)).map(([,label]) => label);
+  document.getElementById('assignment-remaining').textContent = missing.length ? 'Still blank: ' + missing.join(', ') + '.' : 'All six responses have text. Review them before submitting.';
+  const started = lesson.targets.filter(item => fields.some(([key]) => entered(item, key)));
+  const untouched = lesson.targets.filter(item => !started.includes(item));
+  document.getElementById('assignment-summary').textContent = (started.length ? 'Started: ' + started.map(item => item.name).join(', ') + '.' : 'No responses entered yet.') + (assignedIds && untouched.length ? ' Not started: ' + untouched.map(item => item.name).join(', ') + '.' : '') + ' Prepare your responses when ready to submit in Canvas.';
+  document.getElementById('download').disabled = !started.length;
 }
 
 function answerFor(target, objective) {
@@ -54,7 +82,7 @@ function renderTarget() {
       text(activity, 'h3', 'Shoulder movement activity');
       text(activity, 'p', 'Choose a listed shoulder action for ' + target.name + '. Describe how the arm changes position relative to the trunk. Use the muscle’s origin and insertion to explain its pull across the shoulder joint. Distinguish the heads or parts when their actions differ.');
       const parameters = new URLSearchParams({model:'shoulder-arm', structure:target.parts[0].name, return:'shoulder-arm', course:target.id, view:'Right Shoulder — Context'});
-      text(activity, 'a', 'Inspect this muscle at the shoulder').href = 'viewer/index.html?' + parameters;
+      text(activity, 'a', 'Inspect this muscle at the shoulder').href = studyLink(parameters);
       if (['MUSC-031', 'MUSC-032'].includes(target.id)) {
         const motion = document.createElement('p');
         text(motion, 'a', 'Open shoulder abduction and return').href = 'movements/index.html?movement=shoulder&course=' + target.id;
@@ -82,7 +110,7 @@ function renderTarget() {
   for (const part of target.parts) {
     const parameters = new URLSearchParams({model:'shoulder-arm', structure:part.name, return:'shoulder-arm', course:target.id});
     const link = text(links, 'a', part.name.replace(/\.r$/, ' (right)'));
-    link.href = 'viewer/index.html?' + parameters;
+    link.href = studyLink(parameters);
     link.className = 'part-link';
   }
   text(explore, 'h3', target.name);
@@ -118,10 +146,13 @@ function renderTarget() {
       drafts[target.id][key] = input.value;
       try {
         localStorage.setItem(storageKey, JSON.stringify(drafts));
+        storageAvailable = true;
         document.getElementById('draft-status').textContent = 'Responses saved in this browser.';
       } catch {
+        storageAvailable = false;
         document.getElementById('draft-status').textContent = 'Browser saving is unavailable. Download your responses before leaving this page.';
       }
+      updateProgress();
     });
     field.append(input);
     form.append(field);
@@ -136,11 +167,13 @@ function renderTarget() {
     sources.append(paragraph);
   }
   text(sources, 'p', target.reviewStatus);
-  document.getElementById('draft-status').textContent = 'Your responses are retained separately for each muscle.';
+  document.getElementById('draft-status').textContent = storageAvailable ? 'Responses are kept separately for each muscle in this browser on this device. Saving here does not submit to Canvas.' : 'Browser saving is unavailable. Download or copy your responses before leaving this page.';
+  updateProgress();
   document.getElementById('export-result').hidden = true;
   const url = new URL(location.href);
   url.searchParams.set('target', target.id);
   history.replaceState(null, '', url);
+  document.querySelector('nav a[href^="viewer/"]').href = studyLink(new URLSearchParams({model:'shoulder-arm',return:'shoulder-arm',course:target.id}));
 }
 
 document.querySelectorAll('[data-mode]').forEach(button => {
@@ -151,25 +184,38 @@ document.querySelectorAll('[data-mode]').forEach(button => {
       document.getElementById(control.dataset.mode).hidden = !active;
     });
     document.getElementById(button.dataset.mode + '-title').focus();
+    const url = new URL(location.href);
+    url.searchParams.set('mode', button.dataset.mode);
+    history.replaceState(null, '', url);
+    document.querySelector('nav a[href^="viewer/"]').href = studyLink(new URLSearchParams({model:'shoulder-arm',return:'shoulder-arm',course:currentTarget().id}));
+    document.querySelectorAll('#part-links a, #movement-content a[href^="viewer/"]').forEach(link => {
+      const href = new URL(link.href);
+      href.searchParams.set('mode', button.dataset.mode);
+      link.href = href;
+    });
   });
 });
 targetPicker.addEventListener('change', renderTarget);
 document.getElementById('assignment-form').addEventListener('submit', event => event.preventDefault());
 document.getElementById('download').addEventListener('click', () => {
-  const content = ['BIO201 — Shoulder and arm muscles', 'Written responses', ''];
+  const content = ['BIO201 — Shoulder and arm muscles', 'Written responses', 'Submit this file or paste its contents in the Canvas assignment as instructed. Preparing this file does not submit it.', ''];
+  if (assignedIds) content.push('Assigned muscles: ' + lesson.targets.map(target => target.name).join(', '), '');
+  let responseCount = 0;
   for (const target of lesson.targets) {
-    if (!drafts[target.id]) continue;
+    if (!assignedIds && !fields.some(([key]) => entered(target, key))) continue;
+    responseCount++;
     content.push(target.id + ' — ' + target.name);
-    for (const [key, label] of fields) content.push(label, drafts[target.id][key] || '(No response)', '');
+    content.push(fields.filter(([key]) => entered(target, key)).length + ' of 6 responses entered');
+    for (const [key, label] of fields) content.push(label, entered(target, key) || '(No response)', '');
   }
-  if (content.length === 3) content.push('No responses entered.');
+  if (!responseCount) return;
   if (exportUrl) URL.revokeObjectURL(exportUrl);
   exportUrl = URL.createObjectURL(new Blob([content.join('\n')], {type:'text/plain;charset=utf-8'}));
   const link = document.getElementById('response-file');
   link.href = exportUrl;
   document.getElementById('response-copy').value = content.join('\n');
   document.getElementById('export-result').hidden = false;
-  document.getElementById('draft-status').textContent = 'Response file prepared. Download it or copy the text below.';
+  document.getElementById('draft-status').textContent = 'Responses prepared. Download the file or copy the text, then submit it in Canvas. Nothing has been submitted yet.';
   link.focus();
 });
 fetch('shoulder-arm.json?v=2').then(response => {
@@ -177,11 +223,15 @@ fetch('shoulder-arm.json?v=2').then(response => {
   return response.json();
 }).then(data => {
   lesson = data;
+  if (assignedIds) {
+    if (!assignedIds.length || assignedIds.some(id => !lesson.targets.some(target => target.id === id))) throw new Error('Unknown assignment target');
+    lesson = {...lesson, targets: lesson.targets.filter(target => assignedIds.includes(target.id))};
+  }
   for (const target of lesson.targets) text(targetPicker, 'option', target.name).value = target.id;
   const requested = new URLSearchParams(location.search).get('target');
   if (lesson.targets.some(target => target.id === requested)) targetPicker.value = requested;
   targetPicker.disabled = false;
-  document.getElementById('download').disabled = false;
-  document.getElementById('scope').textContent = '13 course targets · 20 right-side muscle parts · Shoulder joint and arm/elbow groups from your BIO201 atlas.';
+  document.getElementById('scope').textContent = assignedIds ? 'Assigned muscles: ' + lesson.targets.map(target => target.name).join(', ') + '. Complete six responses for each.' : '13 course targets · 20 right-side muscle parts · Shoulder joint and arm/elbow groups from your BIO201 atlas.';
   renderTarget();
-}).catch(() => { document.getElementById('scope').textContent = 'The lesson could not load. Reload this page through the local preview server.'; });
+  if (['explore','review','assignment'].includes(lessonQuery.get('mode'))) document.querySelector('[data-mode="' + lessonQuery.get('mode') + '"]').click();
+}).catch(() => { document.getElementById('scope').textContent = 'The lesson or assigned muscle list could not load. Check the assignment link with your instructor, or reload the page.'; });
