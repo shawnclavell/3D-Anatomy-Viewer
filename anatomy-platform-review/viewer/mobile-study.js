@@ -1,7 +1,8 @@
 /* Mobile study panels reuse the existing controls and their event handlers. */
 (function () {
   'use strict';
-  const media = matchMedia('(max-width: 760px), (max-width: 1024px) and (any-pointer: coarse)');
+  const media = matchMedia('(max-width: 760px), (max-width: 1024px) and (any-pointer: coarse), (max-width: 1100px) and (max-height: 500px) and (orientation: landscape)');
+  const landscape = matchMedia('(max-width: 1100px) and (max-height: 500px) and (orientation: landscape)');
   const app = document.querySelector('.app');
   const stage = document.querySelector('.stage');
   const sidebar = document.querySelector('.sidebar');
@@ -20,6 +21,9 @@
   fullscreen.before(fullscreenHome);
   actions.before(actionsHome);
   let enabled = false;
+  const returnLink = document.body.querySelector(':scope > a');
+  const returnHome = document.createComment('Platform return link home');
+  if (returnLink) returnLink.before(returnHome);
 
   const markupToolbar = document.querySelector('.markup-toolbar');
   const markupTools = markupToolbar.querySelector('.markup-toolbar__tools');
@@ -93,6 +97,14 @@
   markupOptions.id = 'mobileMarkupOptions';
   markupOptions.className = 'mobile-markup-options';
   markupOptions.hidden = true;
+  const landscapeOptions = document.createElement('dialog');
+  landscapeOptions.className = 'mobile-study-panel landscape-markup-dialog';
+  landscapeOptions.setAttribute('aria-label', 'Annotation text and options');
+  stage.append(landscapeOptions);
+  landscapeOptions.addEventListener('cancel', event => {
+    event.preventDefault();
+    setOptions(false, true);
+  });
   const optionsButton = document.createElement('button');
   optionsButton.type = 'button';
   optionsButton.className = 'markup-tool';
@@ -108,7 +120,11 @@
   function setOptions(open, returnFocus) {
     markupOptions.hidden = !open;
     optionsButton.setAttribute('aria-expanded', String(open));
-    if (enabled && markupToolbar.classList.contains('mobile-markup-positioned')) {
+    if (landscape.matches && enabled) {
+      if (open && !landscapeOptions.open) landscapeOptions.showModal();
+      if (!open && landscapeOptions.open) landscapeOptions.close();
+    } else if (landscapeOptions.open) landscapeOptions.close();
+    if (enabled && !landscape.matches && markupToolbar.classList.contains('mobile-markup-positioned')) {
       const p = currentPanelPosition();
       positionPanel(p.x, p.y);
     }
@@ -179,6 +195,18 @@
     const active = document.activeElement;
     enabled = media.matches;
     app.classList.toggle('mobile-study-layout', enabled);
+    app.classList.toggle('mobile-study-landscape', enabled && landscape.matches);
+    stage.classList.toggle('stage--compact', enabled || !!(document.fullscreenElement || document.webkitFullscreenElement));
+    movePanel.hidden = enabled && landscape.matches;
+    const optionsDestination = enabled && landscape.matches ? landscapeOptions : markupToolbar;
+    if (markupOptions.parentElement !== optionsDestination) {
+      setOptions(false, false);
+      optionsDestination.append(markupOptions);
+    }
+    if (returnLink) {
+      if (enabled && landscape.matches) toolsBody.append(returnLink);
+      else returnHome.after(returnLink);
+    }
     searchButton.hidden = layerButton.hidden = !enabled;
     if (enabled) {
       markupBar.hidden = false;
@@ -207,7 +235,7 @@
       searchPanel.dialog.close();
       layerPanel.dialog.close();
     }
-    if (enabled && !document.getElementById('markupWorkspace').hidden && markupToolbar.classList.contains('mobile-markup-positioned')) {
+    if (enabled && !landscape.matches && !document.getElementById('markupWorkspace').hidden && markupToolbar.classList.contains('mobile-markup-positioned')) {
       const p = currentPanelPosition();
       positionPanel(p.x, p.y);
     }
@@ -223,10 +251,11 @@
     link.addEventListener('click', () => { if (enabled && !searchPanel.dialog.open) searchPanel.dialog.showModal(); });
   });
   media.addEventListener('change', sync);
+  landscape.addEventListener('change', sync);
   document.addEventListener('fullscreenchange', sync);
   document.addEventListener('webkitfullscreenchange', sync);
   window.addEventListener('resize', () => {
-    if (enabled && !document.getElementById('markupWorkspace').hidden && markupToolbar.classList.contains('mobile-markup-positioned')) {
+    if (enabled && !landscape.matches && !document.getElementById('markupWorkspace').hidden && markupToolbar.classList.contains('mobile-markup-positioned')) {
       const p = currentPanelPosition();
       positionPanel(p.x, p.y);
     }
