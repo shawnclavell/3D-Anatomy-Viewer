@@ -1,0 +1,25 @@
+.mobile-study-trigger[hidden] { display: none !important; }
+.mobile-study-panel { box-sizing: border-box; width: min(520px, calc(100vw - 24px)); max-height: 82dvh; overflow: auto; padding: 12px; border: 1px solid #9aa7b1; border-radius: 8px; color: var(--ink); background: var(--panel); }
+.mobile-study-panel::backdrop { background: #0008; }
+.mobile-study-panel h2 { font-size: 1.15rem; margin: 12px 4px; }
+.mobile-study-panel .mobile-panel-close { position: sticky; top: 0; z-index: 3; width: 100%; min-height: 44px; color: var(--ink); background: var(--panel); border: 1px solid #9aa7b1; border-radius: 5px; }
+.mobile-study-panel .sidebar { width: 100% !important; max-height: none; overflow: visible; border: 0; }
+.mobile-study-panel #structureLayers { padding: 8px; }
+.mobile-study-panel .selection__actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.mobile-study-panel .selection__actions button { flex: 1; min-height: 44px; }
+.mobile-study-panel :focus-visible { outline: 3px solid #ffd166; outline-offset: 3px; }
+@media (max-width: 760px), (max-width: 1024px) and (any-pointer: coarse) {
+  .mobile-study-layout .stage--compact .stage__viewport { height: clamp(300px, 76svh, 900px); }
+  .mobile-study-layout .stage--compact .access-controls:not([hidden]) { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 4px; gap: 4px; }
+  .mobile-study-layout .access-controls > button, .mobile-study-layout #viewerTools > summary { min-width: 0; min-height: 44px; font: inherit; font-size: .8rem; padding: 8px 3px; text-align: center; color: var(--ink); background: var(--panel); border: 1px solid #7d8992; border-radius: 4px; }
+  .mobile-study-layout #viewerTools { min-width: 0; }
+  .mobile-study-layout #viewerTools > summary { list-style: none; box-sizing: border-box; }
+  .mobile-study-layout #viewerTools > summary::-webkit-details-marker { display: none; }
+  .mobile-study-layout .access-controls > #fullscreenBtn { position: static; width: 100%; }
+  .mobile-study-layout .viewer-tools-body .reference-toolbar { display: flex; flex-wrap: wrap !important; }
+  .mobile-study-layout .stage.is-markup .stage__viewport { height: max(420px, 76svh); }
+  @media (orientation: landscape) { .mobile-study-layout .stage--compact .stage__viewport { height: max(220px, calc(100svh - 110px)); } }
+}
+@media (forced-colors: active) {
+  .mobile-study-panel, .mobile-study-panel .mobile-panel-close { color: CanvasText; background: Canvas; border-color: CanvasText; }
+}
