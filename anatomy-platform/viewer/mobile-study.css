@@ -29,7 +29,7 @@
   .mobile-study-layout .mobile-markup-done { width: 100%; margin-bottom: 8px; }
   .mobile-study-layout .mobile-markup-options .markup-toolbar__tools { gap: 8px; }
   .mobile-study-layout .mobile-markup-options :is(input, button) { min-height: 44px; }
-  .mobile-study-layout .mobile-markup-options .markup-position { flex: 1 1 90px; }
+  .mobile-study-layout .mobile-markup-options .markup-position { display: none; }
   .mobile-study-layout .mobile-markup-options .markup-field--text { flex-basis: 100%; }
   @media (orientation: landscape) { .mobile-study-layout .stage--compact .stage__viewport { height: max(220px, calc(100svh - 110px)); } }
   @media (max-width: 280px) { .mobile-study-layout .stage--compact .access-controls:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
