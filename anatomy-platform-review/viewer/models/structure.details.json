@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-07",
-  "scope": "116 references, including 81 authored core BIO201 study entries and 34 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "141 references, including 106 authored core BIO201 study entries and 59 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -2053,6 +2053,410 @@
         {
           "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "subscapular_fossa",
+      "title": "Subscapular fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior scapular surface.",
+      "relations": "Faces ribs.",
+      "description": "Subscapularis origin.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        },
+        {
+          "title": "Advanced Anatomy 2nd Ed. - Muscles of the Shoulder",
+          "url": "https://pressbooks.bccampus.ca/advancedanatomy1sted/chapter/muscles-4/"
+        }
+      ]
+    },
+    {
+      "id": "suprascapular_notch",
+      "title": "Suprascapular notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superior scapular border.",
+      "relations": "Near coracoid.",
+      "description": "Suprascapular nerve pathway.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "scapular_medial_border",
+      "title": "Medial border of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Vertebral-side scapular edge.",
+      "relations": "Between superior/inferior angles.",
+      "description": "Muscle attachment border.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapular_lateral_border",
+      "title": "Lateral border of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Axillary-side scapular edge.",
+      "relations": "Below glenoid.",
+      "description": "Runs toward inferior angle.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapular_inferior_angle",
+      "title": "Inferior angle of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lowest scapular corner.",
+      "relations": "Medial/lateral borders meet.",
+      "description": "Orientation landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapular_superior_angle",
+      "title": "Superior angle of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper medial scapular corner.",
+      "relations": "Medial/superior borders meet.",
+      "description": "Orientation landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "clavicular_acromial_end",
+      "title": "Acromial end of clavicle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral clavicular end.",
+      "relations": "Meets acromion.",
+      "description": "Acromioclavicular joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "clavicular_sternal_end",
+      "title": "Sternal end of clavicle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial clavicular end.",
+      "relations": "Meets manubrium.",
+      "description": "Sternoclavicular joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "humeral_anatomical_neck",
+      "title": "Anatomical neck of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below humeral head.",
+      "relations": "Beside tubercles.",
+      "description": "Articular-surface margin.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_surgical_neck",
+      "title": "Surgical neck of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below humeral tubercles.",
+      "relations": "Above shaft.",
+      "description": "Common fracture site.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "intertubercular_groove",
+      "title": "Intertubercular groove of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Between humeral tubercles.",
+      "relations": "Long-head biceps tendon.",
+      "description": "Tendon passage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_medial_epicondyle",
+      "title": "Medial epicondyle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal humerus.",
+      "relations": "Above trochlea.",
+      "description": "Common flexor attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_lateral_epicondyle",
+      "title": "Lateral epicondyle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal humerus.",
+      "relations": "Above capitulum.",
+      "description": "Common extensor attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_olecranon_fossa",
+      "title": "Olecranon fossa of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior distal humerus.",
+      "relations": "Receives olecranon.",
+      "description": "Accommodates elbow extension.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_coronoid_fossa",
+      "title": "Coronoid fossa of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior distal humerus.",
+      "relations": "Receives ulnar coronoid.",
+      "description": "Accommodates elbow flexion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_head",
+      "title": "Head of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal radius.",
+      "relations": "Meets humeral capitulum.",
+      "description": "Disc-shaped articular surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_neck",
+      "title": "Neck of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below radial head.",
+      "relations": "Above tuberosity.",
+      "description": "Narrowed region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_shaft",
+      "title": "Shaft of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle radius.",
+      "relations": "Along ulna.",
+      "description": "Muscle attachment surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_styloid",
+      "title": "Styloid process of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal lateral radius.",
+      "relations": "Beside carpus.",
+      "description": "Lateral wrist projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_tuberosity",
+      "title": "Radial tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anteromedial proximal radius.",
+      "relations": "Below neck.",
+      "description": "Biceps insertion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_olecranon",
+      "title": "Olecranon process of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior proximal ulna.",
+      "relations": "Forms elbow tip.",
+      "description": "Triceps insertion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_trochlear_notch",
+      "title": "Trochlear notch of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal ulna.",
+      "relations": "Receives humeral trochlea.",
+      "description": "Curved articular surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_coronoid_process",
+      "title": "Coronoid process of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal ulna.",
+      "relations": "Below trochlear notch.",
+      "description": "Brachialis insertion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_head",
+      "title": "Head of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal ulna.",
+      "relations": "Meets distal radius.",
+      "description": "Rounded articular end.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_styloid",
+      "title": "Styloid process of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal ulna.",
+      "relations": "Beside ulnar head.",
+      "description": "Articular-disc attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
         }
       ]
     }
