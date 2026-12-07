@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-07",
-  "scope": "104 references, including 69 authored core BIO201 study entries and 22 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "116 references, including 81 authored core BIO201 study entries and 34 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -1845,6 +1845,214 @@
         {
           "title": "Neuroanatomy, Conus Medullaris - NCBI Bookshelf",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK545227/"
+        }
+      ]
+    },
+    {
+      "id": "scapular_spine",
+      "title": "Scapular spine",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior scapular ridge.",
+      "relations": "Separates supra- and infraspinous fossae.",
+      "description": "Continues laterally into acromion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "acromion",
+      "title": "Acromion",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral extension of scapular spine.",
+      "relations": "Meets clavicle.",
+      "description": "Forms bony shoulder tip.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "coracoid_process",
+      "title": "Coracoid process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior scapular projection.",
+      "relations": "Below lateral clavicle, near glenoid.",
+      "description": "Muscle and ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "glenoid_cavity",
+      "title": "Glenoid cavity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral scapular socket.",
+      "relations": "Receives humeral head.",
+      "description": "Articular surface of shoulder joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "supraspinous_fossa",
+      "title": "Supraspinous fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior scapula, above spine.",
+      "relations": "Superior to infraspinous fossa.",
+      "description": "Origin area for supraspinatus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        },
+        {
+          "title": "Advanced Anatomy 2nd Ed. - Muscles of the Shoulder",
+          "url": "https://pressbooks.bccampus.ca/advancedanatomy1sted/chapter/muscles-4/"
+        }
+      ]
+    },
+    {
+      "id": "infraspinous_fossa",
+      "title": "Infraspinous fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior scapula, below spine.",
+      "relations": "Inferior to supraspinous fossa.",
+      "description": "Origin area for infraspinatus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        },
+        {
+          "title": "Advanced Anatomy 2nd Ed. - Muscles of the Shoulder",
+          "url": "https://pressbooks.bccampus.ca/advancedanatomy1sted/chapter/muscles-4/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_head",
+      "title": "Humeral head",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial proximal humerus.",
+      "relations": "Meets glenoid cavity.",
+      "description": "Rounded shoulder-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "greater_tubercle",
+      "title": "Greater tubercle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral proximal humerus.",
+      "relations": "Beside humeral head.",
+      "description": "Insertion area for supraspinatus, infraspinatus and teres minor.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        },
+        {
+          "title": "Anatomy, Rotator Cuff - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        }
+      ]
+    },
+    {
+      "id": "lesser_tubercle",
+      "title": "Lesser tubercle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal humerus.",
+      "relations": "Beside intertubercular groove.",
+      "description": "Insertion area for subscapularis.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        },
+        {
+          "title": "Anatomy, Rotator Cuff - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        }
+      ]
+    },
+    {
+      "id": "deltoid_tuberosity",
+      "title": "Deltoid tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral humeral shaft.",
+      "relations": "Near shaft midpoint.",
+      "description": "Roughened deltoid attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "humeral_trochlea",
+      "title": "Humeral trochlea",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal humerus.",
+      "relations": "Articulates with ulna.",
+      "description": "Pulley-shaped elbow surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "humeral_capitulum",
+      "title": "Humeral capitulum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal humerus.",
+      "relations": "Articulates with radial head.",
+      "description": "Rounded elbow surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
         }
       ]
     }
