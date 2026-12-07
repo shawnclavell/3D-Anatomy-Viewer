@@ -105003,7 +105003,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "anterior_spinal_horn",
+        "aliases": [
+          "Anterior horn of spinal cord",
+          "Ventral horn"
+        ],
+        "type": "Spinal cord",
+        "location": "Anterior spinal gray matter.",
+        "relations": "Axons exit through ventral roots.",
+        "description": "Contains somatic motor neuron cell bodies.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-1a60db2f3fb898b2",
@@ -105458,7 +105475,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cerebral_aqueduct",
+        "aliases": [
+          "Cerebral aqueduct",
+          "Aqueduct of midbrain"
+        ],
+        "type": "Central nervous system",
+        "location": "Within the midbrain.",
+        "relations": "Joins third and fourth ventricles.",
+        "description": "Narrow CSF channel.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-fcd9062989528fd0",
@@ -105913,7 +105947,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cauda_equina",
+        "aliases": [
+          "Cauda equina"
+        ],
+        "type": "Spinal nerve roots",
+        "location": "Below the end of spinal cord.",
+        "relations": "Descending spinal nerve roots.",
+        "description": "Connects lower cord segments with exit levels.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-9867205dd32a385f",
@@ -106018,7 +106068,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "central_canal",
+        "aliases": [
+          "Central canal"
+        ],
+        "type": "Spinal cord",
+        "location": "Central spinal gray matter.",
+        "relations": "Continuous with fourth ventricle.",
+        "description": "Small CSF-containing channel.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b17569ca7446d958",
@@ -106263,7 +106329,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "choroid_plexus",
+        "aliases": [
+          "Choroid plexus"
+        ],
+        "type": "Central nervous system",
+        "location": "Within ventricles.",
+        "relations": "Vascular tissue with specialized ependymal cells.",
+        "description": "Produces CSF.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8044da3dbf16e6ae",
@@ -106298,7 +106380,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "choroid_plexus",
+        "aliases": [
+          "Choroid plexus"
+        ],
+        "type": "Central nervous system",
+        "location": "Within ventricles.",
+        "relations": "Vascular tissue with specialized ependymal cells.",
+        "description": "Produces CSF.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-04f7efbc887f7f02",
@@ -108271,7 +108369,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "falx_cerebri",
+        "aliases": [
+          "Falx cerebri"
+        ],
+        "type": "Meninges",
+        "location": "Between cerebral hemispheres.",
+        "relations": "Dural fold in longitudinal fissure.",
+        "description": "Helps support brain position.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-647d9e21a4179eb0",
@@ -108653,7 +108767,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "fourth_ventricle",
+        "aliases": [
+          "Fourth ventricle"
+        ],
+        "type": "Central nervous system",
+        "location": "Between brainstem and cerebellum.",
+        "relations": "Receives the cerebral aqueduct.",
+        "description": "Opens toward the subarachnoid space.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-488de85d3b4ada08",
@@ -111747,7 +111877,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lateral_ventricle",
+        "aliases": [
+          "Lateral ventricle"
+        ],
+        "type": "Central nervous system",
+        "location": "In each cerebral hemisphere.",
+        "relations": "Connects to the third ventricle.",
+        "description": "Paired CSF-filled cavities.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f295e6e7b2261f7a",
@@ -111782,7 +111928,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lateral_ventricle",
+        "aliases": [
+          "Lateral ventricle"
+        ],
+        "type": "Central nervous system",
+        "location": "In each cerebral hemisphere.",
+        "relations": "Connects to the third ventricle.",
+        "description": "Paired CSF-filled cavities.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b30610c9de998f0d",
@@ -117679,7 +117841,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "posterior_spinal_horn",
+        "aliases": [
+          "Posterior horn of spinal cord",
+          "Dorsal horn"
+        ],
+        "type": "Spinal cord",
+        "location": "Posterior spinal gray matter.",
+        "relations": "Receives input from dorsal roots.",
+        "description": "Processes sensory information.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-57d3f304286f9ba0",
@@ -119528,7 +119707,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "spinal_dura",
+        "aliases": [
+          "Spinal dura"
+        ],
+        "type": "Meninges",
+        "location": "Outer covering of spinal cord.",
+        "relations": "Outside arachnoid; inside spinal epidural space.",
+        "description": "Tough protective meninx.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-24c6df38344da463",
@@ -121908,7 +122103,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "tentorium_cerebelli",
+        "aliases": [
+          "Tentorium cerebelli"
+        ],
+        "type": "Meninges",
+        "location": "Above cerebellum.",
+        "relations": "Below occipital lobes.",
+        "description": "Dural partition separating these regions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d9a497fbc96f3407",
@@ -121943,7 +122154,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "tentorium_cerebelli",
+        "aliases": [
+          "Tentorium cerebelli"
+        ],
+        "type": "Meninges",
+        "location": "Above cerebellum.",
+        "relations": "Below occipital lobes.",
+        "description": "Dural partition separating these regions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-65db9b04d0dabea2",
@@ -122080,7 +122307,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "third_ventricle",
+        "aliases": [
+          "Third ventricle"
+        ],
+        "type": "Central nervous system",
+        "location": "Midline diencephalon.",
+        "relations": "Between lateral ventricles and cerebral aqueduct.",
+        "description": "Part of the CSF pathway.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d94e55a1a6bb2fff",
@@ -123433,7 +123676,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "spinal_white_matter",
+        "aliases": [
+          "White matter of spinal cord"
+        ],
+        "type": "Spinal cord",
+        "location": "Outside spinal gray matter.",
+        "relations": "Organized into columns and tracts.",
+        "description": "Carries ascending and descending signals.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-6ceeca38c10a8258",
