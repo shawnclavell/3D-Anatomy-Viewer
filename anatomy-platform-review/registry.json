@@ -5222,7 +5222,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cfd414ec7b18e2c1",
@@ -5321,7 +5342,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-038bba7d151a1f95",
@@ -5420,7 +5462,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0137faafc538d424",
@@ -5519,7 +5582,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f6d7b7c49c5229f5",
@@ -5618,7 +5702,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-de406c692e95c99e",
@@ -5816,7 +5921,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_capitate",
+        "title": "Capitate",
+        "aliases": [
+          "Capitate"
+        ],
+        "type": "Bone",
+        "location": "Central distal wrist.",
+        "relations": "Aligned with third metacarpal.",
+        "description": "Largest carpal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-68a04acb0594e78d",
@@ -6129,7 +6251,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-377b0701d45487a3",
@@ -6228,7 +6371,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-70997f25fe029fa6",
@@ -6327,7 +6491,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-aa9d9b833a40e485",
@@ -6426,7 +6611,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a159944c55462285",
@@ -6525,7 +6731,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-01e1daf784598dbd",
@@ -7646,7 +7873,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_hamate",
+        "title": "Hamate",
+        "aliases": [
+          "Hamate"
+        ],
+        "type": "Bone",
+        "location": "Distal wrist, little-finger side.",
+        "relations": "Beside capitate.",
+        "description": "Hook projects palmward.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-43545666d4943509",
@@ -8157,7 +8401,25 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_lunate",
+        "title": "Lunate",
+        "aliases": [
+          "Lunate bone",
+          "Lunate"
+        ],
+        "type": "Bone",
+        "location": "Central proximal wrist.",
+        "relations": "Beside scaphoid.",
+        "description": "Meets radius.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-695e146b531271c3",
@@ -8355,7 +8617,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-bbb5f644e8d0022d",
@@ -8454,7 +8736,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-21624a9f2a8e9da3",
@@ -8553,7 +8855,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-bd6aae4371815233",
@@ -8652,7 +8974,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ef3fdc0d337bebaf",
@@ -9361,7 +9703,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_pisiform",
+        "title": "Pisiform",
+        "aliases": [
+          "Pisiform"
+        ],
+        "type": "Bone",
+        "location": "Palmar proximal wrist.",
+        "relations": "Anterior to triquetrum.",
+        "description": "Small sesamoid carpal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8bfa4ad23a9317ac",
@@ -9460,7 +9819,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-011d2dae4219f354",
@@ -9559,7 +9939,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-e581b04a271561af",
@@ -9658,7 +10059,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-2091e3802182fc66",
@@ -9757,7 +10179,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d55b3fe0de9aedd4",
@@ -9856,7 +10299,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-4ad33d8271cde1a4",
@@ -11561,7 +12025,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_scaphoid",
+        "title": "Scaphoid",
+        "aliases": [
+          "Scaphoid"
+        ],
+        "type": "Bone",
+        "location": "Proximal wrist, thumb side.",
+        "relations": "Beside lunate.",
+        "description": "Meets radius.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cdbfb237d6bba5c9",
@@ -12385,7 +12866,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_trapezium",
+        "title": "Trapezium",
+        "aliases": [
+          "Trapezium"
+        ],
+        "type": "Bone",
+        "location": "Distal wrist, thumb side.",
+        "relations": "Meets first metacarpal.",
+        "description": "Thumb saddle joint.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-89a0dc3d0e000bf4",
@@ -12484,7 +12982,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_trapezoid",
+        "title": "Trapezoid",
+        "aliases": [
+          "Trapezoid"
+        ],
+        "type": "Bone",
+        "location": "Distal carpal row.",
+        "relations": "Beside trapezium.",
+        "description": "Meets second metacarpal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-eeca968760d5990a",
@@ -12583,7 +13098,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_triquetrum",
+        "title": "Triquetrum",
+        "aliases": [
+          "Triquetrum"
+        ],
+        "type": "Bone",
+        "location": "Proximal wrist, little-finger side.",
+        "relations": "Dorsal to pisiform.",
+        "description": "Adjacent carpal articulations.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-7bf2093c9bc127c0",
@@ -17288,7 +17820,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d86e57f5b3034f76",
@@ -17387,7 +17940,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-80c2f2b393e549c9",
@@ -17486,7 +18060,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-1e0ef24bc70515ed",
@@ -17585,7 +18180,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-408bca6a45939653",
@@ -17684,7 +18300,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_metacarpals",
+        "title": "Metacarpals of hand",
+        "aliases": [
+          "1st metacarpal bone",
+          "2nd metacarpal bone",
+          "3rd metacarpal bone",
+          "4th metacarpal bone",
+          "5th metacarpal bone"
+        ],
+        "type": "Bone",
+        "location": "Palm.",
+        "relations": "Between carpals and phalanges.",
+        "description": "Numbered 1-5 from thumb to little finger.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d57557923d41fbaf",
@@ -17882,7 +18519,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_capitate",
+        "title": "Capitate",
+        "aliases": [
+          "Capitate"
+        ],
+        "type": "Bone",
+        "location": "Central distal wrist.",
+        "relations": "Aligned with third metacarpal.",
+        "description": "Largest carpal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-7e513ab46e08f282",
@@ -19025,7 +19679,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d01d8ab18fffe5a5",
@@ -19124,7 +19799,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0d2679d7e5fca999",
@@ -19223,7 +19919,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0d5357a2111f55f9",
@@ -19322,7 +20039,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-814903c7c2820dab",
@@ -19421,7 +20159,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_distal_phalanges",
+        "title": "Distal phalanges of hand",
+        "aliases": [
+          "Distal phalanx of 1st finger",
+          "Distal phalanx of 2d finger",
+          "Distal phalanx of 3d finger",
+          "Distal phalanx of 4th finger",
+          "Distal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Fingertips and thumb tip.",
+        "relations": "Beyond proximal or middle phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0c8d46736cd0d0c4",
@@ -20542,7 +21301,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_hamate",
+        "title": "Hamate",
+        "aliases": [
+          "Hamate"
+        ],
+        "type": "Bone",
+        "location": "Distal wrist, little-finger side.",
+        "relations": "Beside capitate.",
+        "description": "Hook projects palmward.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5904807f8c7d2c23",
@@ -22104,7 +22880,25 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_lunate",
+        "title": "Lunate",
+        "aliases": [
+          "Lunate bone",
+          "Lunate"
+        ],
+        "type": "Bone",
+        "location": "Central proximal wrist.",
+        "relations": "Beside scaphoid.",
+        "description": "Meets radius.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-60af6b65affe7eb0",
@@ -22450,7 +23244,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-51d5585392d3a815",
@@ -22549,7 +23363,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d8dff76d9495d684",
@@ -22648,7 +23482,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-32c59028334d0699",
@@ -22747,7 +23601,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_middle_phalanges",
+        "title": "Middle phalanges of hand",
+        "aliases": [
+          "Middle phalanx of 2d finger",
+          "Middle phalanx of 3rd finger",
+          "Middle phalanx of 4th finger",
+          "Middle phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Middle of fingers.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in thumb.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-c745bc67fc786731",
@@ -23702,7 +24576,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_pisiform",
+        "title": "Pisiform",
+        "aliases": [
+          "Pisiform"
+        ],
+        "type": "Bone",
+        "location": "Palmar proximal wrist.",
+        "relations": "Anterior to triquetrum.",
+        "description": "Small sesamoid carpal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-2cd1a61fbf29ca0d",
@@ -23801,7 +24692,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b030e696991d0ebd",
@@ -23900,7 +24812,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-203087c0f42691de",
@@ -23999,7 +24932,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-4199df2a25df2b0a",
@@ -24098,7 +25052,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-443e297d8cb8174f",
@@ -24197,7 +25172,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_proximal_phalanges",
+        "title": "Proximal phalanges of hand",
+        "aliases": [
+          "Proximal phalanx of 1st finger",
+          "Proximal phalanx of 2d finger",
+          "Proximal phalanx of 3rd finger",
+          "Proximal phalanx of 4th finger",
+          "Proximal phalanx of 5th finger"
+        ],
+        "type": "Bone",
+        "location": "Bases of digits.",
+        "relations": "Beyond metacarpals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-c64cb1b7ece01a54",
@@ -25902,7 +26898,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_scaphoid",
+        "title": "Scaphoid",
+        "aliases": [
+          "Scaphoid"
+        ],
+        "type": "Bone",
+        "location": "Proximal wrist, thumb side.",
+        "relations": "Beside lunate.",
+        "description": "Meets radius.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-661f01d69bb1de30",
@@ -26758,7 +27771,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_trapezium",
+        "title": "Trapezium",
+        "aliases": [
+          "Trapezium"
+        ],
+        "type": "Bone",
+        "location": "Distal wrist, thumb side.",
+        "relations": "Meets first metacarpal.",
+        "description": "Thumb saddle joint.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-95eda33c9add4920",
@@ -26857,7 +27887,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_trapezoid",
+        "title": "Trapezoid",
+        "aliases": [
+          "Trapezoid"
+        ],
+        "type": "Bone",
+        "location": "Distal carpal row.",
+        "relations": "Beside trapezium.",
+        "description": "Meets second metacarpal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ae5dab3ed5b30689",
@@ -26956,7 +28003,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "hand_triquetrum",
+        "title": "Triquetrum",
+        "aliases": [
+          "Triquetrum"
+        ],
+        "type": "Bone",
+        "location": "Proximal wrist, little-finger side.",
+        "relations": "Dorsal to pisiform.",
+        "description": "Adjacent carpal articulations.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+            "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-c187da6b8beb3b63",
