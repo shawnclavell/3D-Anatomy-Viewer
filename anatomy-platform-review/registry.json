@@ -105335,7 +105335,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "anterior_spinal_root",
+        "aliases": [
+          "Anterior root of spinal nerve",
+          "Ventral root of spinal nerve"
+        ],
+        "type": "Spinal nerve root",
+        "location": "Ventral side of spinal cord.",
+        "relations": "Joins the dorsal root to form a mixed spinal nerve.",
+        "description": "Carries efferent motor signals, including somatic and autonomic output.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-c8ec03eb463ce0b3",
@@ -105370,7 +105387,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "anterior_spinal_root",
+        "aliases": [
+          "Anterior root of spinal nerve",
+          "Ventral root of spinal nerve"
+        ],
+        "type": "Spinal nerve root",
+        "location": "Ventral side of spinal cord.",
+        "relations": "Joins the dorsal root to form a mixed spinal nerve.",
+        "description": "Carries efferent motor signals, including somatic and autonomic output.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-28f131083e3cddd1",
@@ -118269,7 +118303,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "posterior_spinal_root",
+        "aliases": [
+          "Posterior root of spinal nerve",
+          "Dorsal root of spinal nerve"
+        ],
+        "type": "Spinal nerve root",
+        "location": "Dorsal side of spinal cord.",
+        "relations": "Associated dorsal root ganglion contains sensory cell bodies.",
+        "description": "Carries afferent sensory signals toward the cord.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-6b60c19bbfb21b0d",
@@ -118304,7 +118355,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "posterior_spinal_root",
+        "aliases": [
+          "Posterior root of spinal nerve",
+          "Dorsal root of spinal nerve"
+        ],
+        "type": "Spinal nerve root",
+        "location": "Dorsal side of spinal cord.",
+        "relations": "Associated dorsal root ganglion contains sensory cell bodies.",
+        "description": "Carries afferent sensory signals toward the cord.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5c78cf63118de737",

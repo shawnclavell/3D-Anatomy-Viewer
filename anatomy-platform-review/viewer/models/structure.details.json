@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-07",
-  "scope": "97 references, including 62 authored core BIO201 study entries and 17 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "104 references, including 69 authored core BIO201 study entries and 22 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -1717,6 +1717,134 @@
         {
           "title": "Neuroanatomy, Cerebellum — NCBI Bookshelf",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/"
+        }
+      ]
+    },
+    {
+      "id": "diencephalon_overview",
+      "title": "Diencephalon",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Deep forebrain around the third ventricle.",
+      "relations": "Includes thalamus, hypothalamus, epithalamus and subthalamus.",
+      "description": "Contains regions for sensory relay and homeostatic/endocrine regulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pituitary Gland and Hypothalamus",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Nervous System Key Terms",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "epithalamus_overview",
+      "title": "Epithalamus and pineal gland",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior diencephalon, near the third ventricle.",
+      "relations": "Epithalamus includes the pineal gland.",
+      "description": "Pineal melatonin secretion helps coordinate circadian rhythms.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Nervous System Key Terms",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-key-terms"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pineal Gland",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland"
+        }
+      ]
+    },
+    {
+      "id": "spinal_regions_overview",
+      "title": "Spinal cord regions and segments",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Within the vertebral canal.",
+      "relations": "Cervical, thoracic, lumbar and sacral segments follow in sequence; one coccygeal segment also exists.",
+      "description": "Cord segments are defined by paired spinal nerves; segment names do not mark matching vertebral heights.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "spinal_roots_overview",
+      "title": "Spinal nerve roots: sensory and motor pathways",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Between spinal cord and mixed spinal nerves.",
+      "relations": "Dorsal roots bring sensory input in; ventral roots carry motor output out.",
+      "description": "The roots join to form mixed nerves; sensory neuron cell bodies lie in dorsal root ganglia.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "posterior_spinal_root",
+      "aliases": [
+        "Posterior root of spinal nerve",
+        "Dorsal root of spinal nerve"
+      ],
+      "type": "Spinal nerve root",
+      "location": "Dorsal side of spinal cord.",
+      "relations": "Associated dorsal root ganglion contains sensory cell bodies.",
+      "description": "Carries afferent sensory signals toward the cord.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "anterior_spinal_root",
+      "aliases": [
+        "Anterior root of spinal nerve",
+        "Ventral root of spinal nerve"
+      ],
+      "type": "Spinal nerve root",
+      "location": "Ventral side of spinal cord.",
+      "relations": "Joins the dorsal root to form a mixed spinal nerve.",
+      "description": "Carries efferent motor signals, including somatic and autonomic output.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "filum_terminale",
+      "title": "Filum terminale",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Extends inferiorly from the conus medullaris toward the coccyx.",
+      "relations": "Pia continues into this slender fibrous strand, among descending cauda equina roots.",
+      "description": "Helps anchor the lower spinal cord; distinguish it from the surrounding nerve roots.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Conus Medullaris - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK545227/"
         }
       ]
     }
