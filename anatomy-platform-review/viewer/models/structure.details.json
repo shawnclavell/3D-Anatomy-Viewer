@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-07",
-  "scope": "83 references, including 48 authored core BIO201 study entries and 5 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "97 references, including 62 authored core BIO201 study entries and 17 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -1487,6 +1487,236 @@
         {
           "title": "Neuroscience, 2nd edition — Internal Anatomy of the Cerebral Hemispheres and Diencephalon",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK10889/"
+        }
+      ]
+    },
+    {
+      "id": "cerebrum_overview",
+      "title": "Cerebrum: hemispheres and cortex",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Large paired cerebral hemispheres.",
+      "relations": "Cortex outside; white matter and nuclei deeper; corpus callosum connects hemispheres.",
+      "description": "Folded cortex supports sensory, motor and association functions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "frontal_lobe",
+      "title": "Frontal lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Anterior to central sulcus.",
+      "relations": "Above lateral sulcus; includes precentral gyrus.",
+      "description": "Includes motor, planning and speech-related regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "parietal_lobe",
+      "title": "Parietal lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Behind central sulcus.",
+      "relations": "Above temporal lobe; includes postcentral gyrus.",
+      "description": "Processes body sensation and spatial information.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "temporal_lobe",
+      "title": "Temporal lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Below lateral sulcus.",
+      "relations": "Adjoins frontal, parietal and occipital regions.",
+      "description": "Includes auditory cortex and language-related regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "occipital_lobe",
+      "title": "Occipital lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior cerebrum.",
+      "relations": "Behind parietal and temporal regions.",
+      "description": "Contains primary visual cortex.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+        }
+      ]
+    },
+    {
+      "id": "insula_overview",
+      "title": "Insula",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Deep within lateral sulcus.",
+      "relations": "Covered by adjoining frontal, parietal and temporal cortex.",
+      "description": "Participates in taste and internal-body sensory processing.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        },
+        {
+          "title": "Simmons et al. — A common gustatory and interoceptive representation in the human mid-insula",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25950427/"
+        }
+      ]
+    },
+    {
+      "id": "precentral_gyrus",
+      "aliases": [
+        "Precentral gyrus"
+      ],
+      "type": "Central nervous system",
+      "location": "Frontal lobe, just anterior to central sulcus.",
+      "relations": "Across the sulcus from postcentral gyrus.",
+      "description": "Contains primary motor cortex for voluntary movement.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+        }
+      ]
+    },
+    {
+      "id": "postcentral_gyrus",
+      "aliases": [
+        "Postcentral gyrus"
+      ],
+      "type": "Central nervous system",
+      "location": "Parietal lobe, just posterior to central sulcus.",
+      "relations": "Across the sulcus from precentral gyrus.",
+      "description": "Contains primary somatosensory cortex for body sensation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+        }
+      ]
+    },
+    {
+      "id": "broca_area",
+      "title": "Broca’s area: language study overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Inferior frontal region, usually in the language-dominant left hemisphere.",
+      "relations": "Associated with opercular and triangular inferior frontal regions.",
+      "description": "Supports speech production within a wider language network; functional boundaries vary.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Higher Cortical Functions: Language",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter08.html"
+        }
+      ]
+    },
+    {
+      "id": "wernicke_area",
+      "title": "Wernicke’s area: language study overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior temporal and adjoining association cortex, usually left-dominant.",
+      "relations": "Near the temporal-parietal-occipital junction.",
+      "description": "Classically associated with language comprehension; comprehension depends on a distributed network.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Higher Cortical Functions: Language",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter08.html"
+        }
+      ]
+    },
+    {
+      "id": "cerebellum_overview",
+      "title": "Cerebellum",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior brain, beneath occipital and temporal lobes.",
+      "relations": "Connects to brainstem through cerebellar peduncles.",
+      "description": "Adjusts movement coordination, balance, posture and motor learning.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebellum",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+        }
+      ]
+    },
+    {
+      "id": "cerebellar_hemispheres",
+      "title": "Cerebellar hemispheres",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Paired lateral portions of cerebellum.",
+      "relations": "Vermis lies medially; intermediate zones lie beside it.",
+      "description": "Lateral regions participate in planning and coordinating movements.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebellum",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+        }
+      ]
+    },
+    {
+      "id": "vermis_overview",
+      "title": "Cerebellar vermis",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Midline cerebellum.",
+      "relations": "Between paired cerebellar sides, beside intermediate zones.",
+      "description": "Contributes to posture and proximal-body movement control.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebellum",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+        }
+      ]
+    },
+    {
+      "id": "arbor_vitae",
+      "title": "Arbor vitae",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Internal cerebellar white matter.",
+      "relations": "Deep to cerebellar cortex; surrounds deep nuclei.",
+      "description": "Branching appearance is evident in a cerebellar section.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebellum — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/"
         }
       ]
     }

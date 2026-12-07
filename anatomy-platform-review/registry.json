@@ -116995,7 +116995,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "postcentral_gyrus",
+        "aliases": [
+          "Postcentral gyrus"
+        ],
+        "type": "Central nervous system",
+        "location": "Parietal lobe, just posterior to central sulcus.",
+        "relations": "Across the sulcus from precentral gyrus.",
+        "description": "Contains primary somatosensory cortex for body sensation.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-52e83c7333bedc52",
@@ -117030,7 +117046,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "postcentral_gyrus",
+        "aliases": [
+          "Postcentral gyrus"
+        ],
+        "type": "Central nervous system",
+        "location": "Parietal lobe, just posterior to central sulcus.",
+        "relations": "Across the sulcus from precentral gyrus.",
+        "description": "Contains primary somatosensory cortex for body sensation.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-084a548dc158d70b",
@@ -118377,7 +118409,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "precentral_gyrus",
+        "aliases": [
+          "Precentral gyrus"
+        ],
+        "type": "Central nervous system",
+        "location": "Frontal lobe, just anterior to central sulcus.",
+        "relations": "Across the sulcus from postcentral gyrus.",
+        "description": "Contains primary motor cortex for voluntary movement.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d9f74e10d63d97e3",
@@ -118412,7 +118460,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "precentral_gyrus",
+        "aliases": [
+          "Precentral gyrus"
+        ],
+        "type": "Central nervous system",
+        "location": "Frontal lobe, just anterior to central sulcus.",
+        "relations": "Across the sulcus from postcentral gyrus.",
+        "description": "Contains primary motor cortex for voluntary movement.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-7a39799427f7f2cb",
