@@ -1588,7 +1588,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_ii",
+        "aliases": [
+          "Optic nerve (II)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Orbit toward the diencephalon.",
+        "relations": "Retina and optic chiasm.",
+        "description": "CN II: sensory pathway for vision.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-22c50f757d4069e5",
@@ -1631,7 +1647,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_ii",
+        "aliases": [
+          "Optic nerve (II)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Orbit toward the diencephalon.",
+        "relations": "Retina and optic chiasm.",
+        "description": "CN II: sensory pathway for vision.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-fa38891e27f06af1",
@@ -103892,7 +103924,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_vi",
+        "aliases": [
+          "Abducens nerve (VI)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem to orbit.",
+        "relations": "Lateral rectus muscle.",
+        "description": "CN VI: motor pathway that turns the eye outward.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a5a995b318697ffa",
@@ -103927,7 +103975,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_vi",
+        "aliases": [
+          "Abducens nerve (VI)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem to orbit.",
+        "relations": "Lateral rectus muscle.",
+        "description": "CN VI: motor pathway that turns the eye outward.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ae25451aef26371c",
@@ -103962,7 +104026,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_xi",
+        "aliases": [
+          "Accessory nerve (XI)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Upper spinal cord toward neck muscles.",
+        "relations": "Trapezius and sternocleidomastoid.",
+        "description": "CN XI: motor supply supporting shoulder and head movements.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-7f76fa702d4b69fd",
@@ -103997,7 +104077,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_xi",
+        "aliases": [
+          "Accessory nerve (XI)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Upper spinal cord toward neck muscles.",
+        "relations": "Trapezius and sternocleidomastoid.",
+        "description": "CN XI: motor supply supporting shoulder and head movements.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cb1769c2cba63f33",
@@ -108073,7 +108169,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_vii",
+        "aliases": [
+          "Facial nerve (VII)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem toward face.",
+        "relations": "Facial-expression muscles and taste pathways.",
+        "description": "CN VII: mixed nerve; facial movement, taste and parasympathetic functions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b8ffe85a7b22c214",
@@ -108108,7 +108220,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_vii",
+        "aliases": [
+          "Facial nerve (VII)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem toward face.",
+        "relations": "Facial-expression muscles and taste pathways.",
+        "description": "CN VII: mixed nerve; facial movement, taste and parasympathetic functions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-094a94a991e3e873",
@@ -108840,7 +108968,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_ix",
+        "aliases": [
+          "Glossopharyngeal nerve (IX)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem toward tongue and throat.",
+        "relations": "Posterior tongue and swallowing pathways.",
+        "description": "CN IX: mixed nerve with taste, sensory, motor and parasympathetic roles.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d0157999ff250eaa",
@@ -108875,7 +109019,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_ix",
+        "aliases": [
+          "Glossopharyngeal nerve (IX)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem toward tongue and throat.",
+        "relations": "Posterior tongue and swallowing pathways.",
+        "description": "CN IX: mixed nerve with taste, sensory, motor and parasympathetic roles.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d50932b35ae33ea0",
@@ -109155,7 +109315,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_xii",
+        "aliases": [
+          "Hypoglossal nerve (XII)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Medulla toward tongue.",
+        "relations": "Most tongue muscles.",
+        "description": "CN XII: motor supply for tongue movement.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-226e4a0e5eff80e9",
@@ -109190,7 +109366,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_xii",
+        "aliases": [
+          "Hypoglossal nerve (XII)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Medulla toward tongue.",
+        "relations": "Most tongue muscles.",
+        "description": "CN XII: motor supply for tongue movement.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-9bc0deb418f2b53d",
@@ -115081,7 +115273,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_iii",
+        "aliases": [
+          "Oculomotor nerve (III)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Midbrain to orbit.",
+        "relations": "Most extraocular muscles and upper-eyelid elevator.",
+        "description": "CN III: motor control of eye movement; also carries parasympathetic fibers.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-79faf3eb245163fa",
@@ -115116,7 +115324,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_iii",
+        "aliases": [
+          "Oculomotor nerve (III)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Midbrain to orbit.",
+        "relations": "Most extraocular muscles and upper-eyelid elevator.",
+        "description": "CN III: motor control of eye movement; also carries parasympathetic fibers.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-389079acd83d1057",
@@ -115151,7 +115375,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_i",
+        "aliases": [
+          "Olfactory nerve (I)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Nasal cavity toward anterior brain.",
+        "relations": "Olfactory epithelium and bulb.",
+        "description": "CN I: sensory pathway for smell.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-6d7227942606dbd3",
@@ -115186,7 +115426,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_i",
+        "aliases": [
+          "Olfactory nerve (I)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Nasal cavity toward anterior brain.",
+        "relations": "Olfactory epithelium and bulb.",
+        "description": "CN I: sensory pathway for smell.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cc83270089069a52",
@@ -122349,7 +122605,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_v",
+        "aliases": [
+          "Trigeminal nerve (V)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem to face.",
+        "relations": "Facial sensory territories and chewing muscles.",
+        "description": "CN V: mixed sensory and motor nerve.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f57dcb38ed0bd606",
@@ -122384,7 +122656,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_v",
+        "aliases": [
+          "Trigeminal nerve (V)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem to face.",
+        "relations": "Facial sensory territories and chewing muscles.",
+        "description": "CN V: mixed sensory and motor nerve.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-25f118aee6c636d8",
@@ -122419,7 +122707,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_iv",
+        "aliases": [
+          "Trochlear nerve (IV)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Midbrain to orbit.",
+        "relations": "Superior oblique muscle.",
+        "description": "CN IV: motor pathway for eye movement.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f3fb2e9d7349cace",
@@ -122454,7 +122758,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_iv",
+        "aliases": [
+          "Trochlear nerve (IV)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Midbrain to orbit.",
+        "relations": "Superior oblique muscle.",
+        "description": "CN IV: motor pathway for eye movement.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-87f1efee3455f330",
@@ -122699,7 +123019,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_x",
+        "aliases": [
+          "Vagus nerve (X)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem toward neck, thorax and abdomen.",
+        "relations": "Throat and visceral targets.",
+        "description": "CN X: mixed nerve; includes parasympathetic control of many internal organs.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-72b7d402724cae40",
@@ -122734,7 +123070,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_x",
+        "aliases": [
+          "Vagus nerve (X)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Brainstem toward neck, thorax and abdomen.",
+        "relations": "Throat and visceral targets.",
+        "description": "CN X: mixed nerve; includes parasympathetic control of many internal organs.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-e81f4bddceb171f0",
@@ -122979,7 +123331,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_viii",
+        "aliases": [
+          "Vestibulocochlear nerve (VIII)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Inner ear to brainstem.",
+        "relations": "Cochlear and vestibular divisions.",
+        "description": "CN VIII: sensory signals for hearing and balance.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f4342803e36581e7",
@@ -123014,7 +123382,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cranial_viii",
+        "aliases": [
+          "Vestibulocochlear nerve (VIII)"
+        ],
+        "type": "Cranial nerve",
+        "location": "Inner ear to brainstem.",
+        "relations": "Cochlear and vestibular divisions.",
+        "description": "CN VIII: sensory signals for hearing and balance.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+          }
+        ]
+      }
     },
     {
       "id": "structure-bac6b8efdf7ddf3f",
