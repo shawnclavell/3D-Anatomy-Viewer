@@ -105998,7 +105998,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "caudate_nucleus",
+        "aliases": [
+          "Caudate nucleus"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep in each cerebral hemisphere.",
+        "relations": "Curves alongside the lateral ventricle.",
+        "description": "With the putamen, forms the dorsal striatum, an input region of basal-ganglia circuits.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ae4e0dd17046aca5",
@@ -106033,7 +106049,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "caudate_nucleus",
+        "aliases": [
+          "Caudate nucleus"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep in each cerebral hemisphere.",
+        "relations": "Curves alongside the lateral ventricle.",
+        "description": "With the putamen, forms the dorsal striatum, an input region of basal-ganglia circuits.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-7e51babc763e72f8",
@@ -109028,7 +109060,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "globus_pallidus",
+        "aliases": [
+          "Globus pallidus"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep forebrain, within the lentiform nucleus.",
+        "relations": "Grouped anatomically with the putamen; has internal and external segments.",
+        "description": "Its internal segment is a major basal-ganglia output to the thalamus.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a7b2c7e3c84c1be8",
@@ -109063,7 +109111,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "globus_pallidus",
+        "aliases": [
+          "Globus pallidus"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep forebrain, within the lentiform nucleus.",
+        "relations": "Grouped anatomically with the putamen; has internal and external segments.",
+        "description": "Its internal segment is a major basal-ganglia output to the thalamus.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0476398414b948b0",
@@ -118943,7 +119007,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "putamen",
+        "aliases": [
+          "Putamen"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep in each cerebral hemisphere.",
+        "relations": "Separated from the caudate by the anterior internal capsule; joins globus pallidus in the lentiform nucleus.",
+        "description": "Receives cortical input for basal-ganglia processing, including motor information.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ec79ddcbd9ae28aa",
@@ -118978,7 +119058,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "putamen",
+        "aliases": [
+          "Putamen"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep in each cerebral hemisphere.",
+        "relations": "Separated from the caudate by the anterior internal capsule; joins globus pallidus in the lentiform nucleus.",
+        "description": "Receives cortical input for basal-ganglia processing, including motor information.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+            "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a72eedfcf98aa95a",
@@ -123727,7 +123823,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cerebral_white_matter",
+        "aliases": [
+          "White matter of telencephalon"
+        ],
+        "title": "Cerebral white matter",
+        "type": "Central nervous system",
+        "location": "Within the cerebral hemispheres.",
+        "relations": "Connects cortical areas with one another and with deeper structures.",
+        "description": "Axon pathways support communication among distributed brain regions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Schmahmann et al. — Cerebral White Matter",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3753195/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-1bb7a715cc7622aa",
@@ -123762,7 +123875,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cerebral_white_matter",
+        "aliases": [
+          "White matter of telencephalon"
+        ],
+        "title": "Cerebral white matter",
+        "type": "Central nervous system",
+        "location": "Within the cerebral hemispheres.",
+        "relations": "Connects cortical areas with one another and with deeper structures.",
+        "description": "Axon pathways support communication among distributed brain regions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "Schmahmann et al. — Cerebral White Matter",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3753195/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-abffefcfbc8ce70a",

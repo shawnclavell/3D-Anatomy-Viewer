@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-07",
-  "scope": "77 references, including 42 authored core BIO201 study entries and 3 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "83 references, including 48 authored core BIO201 study entries and 5 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -1386,6 +1386,107 @@
         {
           "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "caudate_nucleus",
+      "aliases": [
+        "Caudate nucleus"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep in each cerebral hemisphere.",
+      "relations": "Curves alongside the lateral ventricle.",
+      "description": "With the putamen, forms the dorsal striatum, an input region of basal-ganglia circuits.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "putamen",
+      "aliases": [
+        "Putamen"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep in each cerebral hemisphere.",
+      "relations": "Separated from the caudate by the anterior internal capsule; joins globus pallidus in the lentiform nucleus.",
+      "description": "Receives cortical input for basal-ganglia processing, including motor information.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "globus_pallidus",
+      "aliases": [
+        "Globus pallidus"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep forebrain, within the lentiform nucleus.",
+      "relations": "Grouped anatomically with the putamen; has internal and external segments.",
+      "description": "Its internal segment is a major basal-ganglia output to the thalamus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "cerebral_white_matter",
+      "aliases": [
+        "White matter of telencephalon"
+      ],
+      "title": "Cerebral white matter",
+      "type": "Central nervous system",
+      "location": "Within the cerebral hemispheres.",
+      "relations": "Connects cortical areas with one another and with deeper structures.",
+      "description": "Axon pathways support communication among distributed brain regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Schmahmann et al. — Cerebral White Matter",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3753195/"
+        }
+      ]
+    },
+    {
+      "id": "basal_nuclei_overview",
+      "title": "Basal nuclei: group overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Several deep brain regions.",
+      "relations": "Includes caudate, putamen and globus pallidus; related motor circuitry also involves substantia nigra and subthalamic nucleus.",
+      "description": "Modulates movement through circuits linked with cortex and thalamus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "internal_capsule",
+      "title": "Internal capsule",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Deep cerebral white matter, lateral to the diencephalon.",
+      "relations": "Part of it separates caudate from putamen.",
+      "description": "Carries pathways connecting cerebral cortex with deeper brain regions and spinal cord.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience, 2nd edition — Internal Anatomy of the Cerebral Hemispheres and Diencephalon",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10889/"
         }
       ]
     }
