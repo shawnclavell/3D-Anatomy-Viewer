@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-11-10",
-  "scope": "Structure-family reference cards for limb, nerve, skin, skull and endocrine anatomy. Display labels retain side.",
+  "checkedDate": "2026-12-07",
+  "scope": "49 reference families, including 14 added core BIO201 study families. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -655,6 +655,263 @@
         "orbit": "0deg 90deg 0.19984m",
         "target": "0.00000m 0.74137m 0.05615m"
       }
+    },
+    {
+      "id": "atlas_c1",
+      "aliases": [
+        "Atlas (C1)"
+      ],
+      "type": "Bone",
+      "location": "Uppermost vertebra, beneath the skull.",
+      "relations": "Occipital condyles above; axis below.",
+      "description": "A bony ring supporting the head.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "axis_c2",
+      "aliases": [
+        "Axis (C2)"
+      ],
+      "type": "Bone",
+      "location": "Second neck vertebra, below the atlas.",
+      "relations": "Its dens meets the atlas.",
+      "description": "Provides a pivot for head rotation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "cervical_vertebrae",
+      "aliases": [
+        "Cervical vertebrae (C3)",
+        "Cervical vertebrae (C4)",
+        "Cervical vertebrae (C5)",
+        "Cervical vertebrae (C6)",
+        "Cervical vertebrae (C7)"
+      ],
+      "type": "Bone",
+      "location": "Neck, between C2 and the thoracic region.",
+      "relations": "Neighboring vertebrae and intervertebral discs.",
+      "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_vertebrae",
+      "aliases": [
+        "Thoracic vertebrae (T1)",
+        "Thoracic vertebrae (T2)",
+        "Thoracic vertebrae (T3)",
+        "Thoracic vertebrae (T4)",
+        "Thoracic vertebrae (T5)",
+        "Thoracic vertebrae (T6)",
+        "Thoracic vertebrae (T7)",
+        "Thoracic vertebrae (T8)",
+        "Thoracic vertebrae (T9)",
+        "Thoracic vertebrae (T10)",
+        "Thoracic vertebrae (T11)",
+        "Thoracic vertebrae (T12)"
+      ],
+      "type": "Bone",
+      "location": "Thoracic back, between cervical and lumbar regions.",
+      "relations": "Articulate with ribs and adjacent vertebrae.",
+      "description": "Rib facets distinguish this vertebral region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+        }
+      ]
+    },
+    {
+      "id": "lumbar_vertebrae",
+      "aliases": [
+        "Lumbar vertebrae (L1)",
+        "Lumbar vertebrae (L2)",
+        "Lumbar vertebrae (L3)",
+        "Lumbar vertebrae (L4)",
+        "Lumbar vertebrae (L5)"
+      ],
+      "type": "Bone",
+      "location": "Lower back, between T12 and the sacrum.",
+      "relations": "Adjacent vertebrae and intervertebral discs.",
+      "description": "Large vertebral bodies support substantial body weight.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+        }
+      ]
+    },
+    {
+      "id": "sacrum",
+      "aliases": [
+        "Sacrum"
+      ],
+      "type": "Bone",
+      "location": "Posterior pelvis, below L5.",
+      "relations": "Joins the hip bones and coccyx.",
+      "description": "Triangular bone formed from fused sacral vertebrae.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "coccyx",
+      "aliases": [
+        "Coccyx"
+      ],
+      "type": "Bone",
+      "location": "Inferior end of the vertebral column.",
+      "relations": "Meets the sacrum above.",
+      "description": "The tailbone consists of small fused vertebrae.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sternal_manubrium",
+      "aliases": [
+        "Manubrium of sternum"
+      ],
+      "type": "Bone part",
+      "location": "Superior portion of the sternum.",
+      "relations": "Clavicles, first ribs, and sternal body.",
+      "description": "Its junction with the body forms the sternal angle.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_body",
+      "aliases": [
+        "Body of sternum"
+      ],
+      "type": "Bone part",
+      "location": "Central, elongated portion of the sternum.",
+      "relations": "Manubrium above; xiphoid process below; costal cartilages laterally.",
+      "description": "Contributes to the anterior thoracic cage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "midbrain",
+      "aliases": [
+        "Midbrain"
+      ],
+      "type": "Central nervous system",
+      "location": "Brainstem between the thalamus and pons.",
+      "relations": "The cerebral aqueduct passes through it.",
+      "description": "Includes centers involved in orienting to sensory stimuli.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "pons",
+      "aliases": [
+        "Pons"
+      ],
+      "type": "Central nervous system",
+      "location": "Brainstem between midbrain and medulla.",
+      "relations": "Connects strongly with the cerebellum.",
+      "description": "Relays information and helps regulate vital functions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "medulla_oblongata",
+      "aliases": [
+        "Medulla oblongata"
+      ],
+      "type": "Central nervous system",
+      "location": "Lowest brainstem region, above the spinal cord.",
+      "relations": "Pons above; spinal cord below.",
+      "description": "Contains pathways and centers regulating breathing and cardiovascular activity.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "thalamus",
+      "aliases": [
+        "Thalamus"
+      ],
+      "type": "Central nervous system",
+      "location": "Diencephalon, deep beneath the cerebrum.",
+      "relations": "Paired masses border the third ventricle.",
+      "description": "Processes and relays most sensory information toward cerebral cortex.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "corpus_callosum",
+      "aliases": [
+        "Corpus callosum"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep within the cerebrum.",
+      "relations": "Links the two cerebral hemispheres.",
+      "description": "A major white-matter route for communication between hemispheres.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
     }
   ]
 }

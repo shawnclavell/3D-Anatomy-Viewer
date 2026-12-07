@@ -2230,7 +2230,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "atlas_c1",
+        "aliases": [
+          "Atlas (C1)"
+        ],
+        "type": "Bone",
+        "location": "Uppermost vertebra, beneath the skull.",
+        "relations": "Occipital condyles above; axis below.",
+        "description": "A bony ring supporting the head.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+          }
+        ]
+      }
     },
     {
       "id": "structure-fcd977845f4183e5",
@@ -2313,7 +2329,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "axis_c2",
+        "aliases": [
+          "Axis (C2)"
+        ],
+        "type": "Bone",
+        "location": "Second neck vertebra, below the atlas.",
+        "relations": "Its dens meets the atlas.",
+        "description": "Provides a pivot for head rotation.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+          }
+        ]
+      }
     },
     {
       "id": "structure-719a0a9f5096a2c2",
@@ -2396,7 +2428,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "sternal_body",
+        "aliases": [
+          "Body of sternum"
+        ],
+        "type": "Bone part",
+        "location": "Central, elongated portion of the sternum.",
+        "relations": "Manubrium above; xiphoid process below; costal cartilages laterally.",
+        "description": "Contributes to the anterior thoracic cage.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-851b1eee51c1c8b2",
@@ -2479,7 +2527,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cervical_vertebrae",
+        "aliases": [
+          "Cervical vertebrae (C3)",
+          "Cervical vertebrae (C4)",
+          "Cervical vertebrae (C5)",
+          "Cervical vertebrae (C6)",
+          "Cervical vertebrae (C7)"
+        ],
+        "type": "Bone",
+        "location": "Neck, between C2 and the thoracic region.",
+        "relations": "Neighboring vertebrae and intervertebral discs.",
+        "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-4b9a847cbcdcf445",
@@ -2562,7 +2630,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cervical_vertebrae",
+        "aliases": [
+          "Cervical vertebrae (C3)",
+          "Cervical vertebrae (C4)",
+          "Cervical vertebrae (C5)",
+          "Cervical vertebrae (C6)",
+          "Cervical vertebrae (C7)"
+        ],
+        "type": "Bone",
+        "location": "Neck, between C2 and the thoracic region.",
+        "relations": "Neighboring vertebrae and intervertebral discs.",
+        "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-1a047069984022ac",
@@ -2645,7 +2733,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cervical_vertebrae",
+        "aliases": [
+          "Cervical vertebrae (C3)",
+          "Cervical vertebrae (C4)",
+          "Cervical vertebrae (C5)",
+          "Cervical vertebrae (C6)",
+          "Cervical vertebrae (C7)"
+        ],
+        "type": "Bone",
+        "location": "Neck, between C2 and the thoracic region.",
+        "relations": "Neighboring vertebrae and intervertebral discs.",
+        "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b433647f6c38a795",
@@ -2728,7 +2836,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cervical_vertebrae",
+        "aliases": [
+          "Cervical vertebrae (C3)",
+          "Cervical vertebrae (C4)",
+          "Cervical vertebrae (C5)",
+          "Cervical vertebrae (C6)",
+          "Cervical vertebrae (C7)"
+        ],
+        "type": "Bone",
+        "location": "Neck, between C2 and the thoracic region.",
+        "relations": "Neighboring vertebrae and intervertebral discs.",
+        "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-245c1312e2512b4d",
@@ -2811,7 +2939,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "cervical_vertebrae",
+        "aliases": [
+          "Cervical vertebrae (C3)",
+          "Cervical vertebrae (C4)",
+          "Cervical vertebrae (C5)",
+          "Cervical vertebrae (C6)",
+          "Cervical vertebrae (C7)"
+        ],
+        "type": "Bone",
+        "location": "Neck, between C2 and the thoracic region.",
+        "relations": "Neighboring vertebrae and intervertebral discs.",
+        "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-fc72af7213568880",
@@ -2894,7 +3042,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "coccyx",
+        "aliases": [
+          "Coccyx"
+        ],
+        "type": "Bone",
+        "location": "Inferior end of the vertebral column.",
+        "relations": "Meets the sacrum above.",
+        "description": "The tailbone consists of small fused vertebrae.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+          }
+        ]
+      }
     },
     {
       "id": "structure-23370c3cbe21549c",
@@ -2977,7 +3141,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lumbar_vertebrae",
+        "aliases": [
+          "Lumbar vertebrae (L1)",
+          "Lumbar vertebrae (L2)",
+          "Lumbar vertebrae (L3)",
+          "Lumbar vertebrae (L4)",
+          "Lumbar vertebrae (L5)"
+        ],
+        "type": "Bone",
+        "location": "Lower back, between T12 and the sacrum.",
+        "relations": "Adjacent vertebrae and intervertebral discs.",
+        "description": "Large vertebral bodies support substantial body weight.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-42c1b48e4793a08a",
@@ -3060,7 +3244,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lumbar_vertebrae",
+        "aliases": [
+          "Lumbar vertebrae (L1)",
+          "Lumbar vertebrae (L2)",
+          "Lumbar vertebrae (L3)",
+          "Lumbar vertebrae (L4)",
+          "Lumbar vertebrae (L5)"
+        ],
+        "type": "Bone",
+        "location": "Lower back, between T12 and the sacrum.",
+        "relations": "Adjacent vertebrae and intervertebral discs.",
+        "description": "Large vertebral bodies support substantial body weight.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8b955b127cdf4e36",
@@ -3143,7 +3347,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lumbar_vertebrae",
+        "aliases": [
+          "Lumbar vertebrae (L1)",
+          "Lumbar vertebrae (L2)",
+          "Lumbar vertebrae (L3)",
+          "Lumbar vertebrae (L4)",
+          "Lumbar vertebrae (L5)"
+        ],
+        "type": "Bone",
+        "location": "Lower back, between T12 and the sacrum.",
+        "relations": "Adjacent vertebrae and intervertebral discs.",
+        "description": "Large vertebral bodies support substantial body weight.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-3d426f0714185d42",
@@ -3226,7 +3450,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lumbar_vertebrae",
+        "aliases": [
+          "Lumbar vertebrae (L1)",
+          "Lumbar vertebrae (L2)",
+          "Lumbar vertebrae (L3)",
+          "Lumbar vertebrae (L4)",
+          "Lumbar vertebrae (L5)"
+        ],
+        "type": "Bone",
+        "location": "Lower back, between T12 and the sacrum.",
+        "relations": "Adjacent vertebrae and intervertebral discs.",
+        "description": "Large vertebral bodies support substantial body weight.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d5369bde9e7e54c5",
@@ -3309,7 +3553,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "lumbar_vertebrae",
+        "aliases": [
+          "Lumbar vertebrae (L1)",
+          "Lumbar vertebrae (L2)",
+          "Lumbar vertebrae (L3)",
+          "Lumbar vertebrae (L4)",
+          "Lumbar vertebrae (L5)"
+        ],
+        "type": "Bone",
+        "location": "Lower back, between T12 and the sacrum.",
+        "relations": "Adjacent vertebrae and intervertebral discs.",
+        "description": "Large vertebral bodies support substantial body weight.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-3db84755bd91a2bb",
@@ -3392,7 +3656,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "sternal_manubrium",
+        "aliases": [
+          "Manubrium of sternum"
+        ],
+        "type": "Bone part",
+        "location": "Superior portion of the sternum.",
+        "relations": "Clavicles, first ribs, and sternal body.",
+        "description": "Its junction with the body forms the sternal angle.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-2c9db76f390d9736",
@@ -3475,7 +3755,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "sacrum",
+        "aliases": [
+          "Sacrum"
+        ],
+        "type": "Bone",
+        "location": "Posterior pelvis, below L5.",
+        "relations": "Joins the hip bones and coccyx.",
+        "description": "Triangular bone formed from fused sacral vertebrae.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+          }
+        ]
+      }
     },
     {
       "id": "structure-481ca464c6023e44",
@@ -3558,7 +3854,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5d756aad200492c2",
@@ -3641,7 +3964,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-39fecd270e660ec6",
@@ -3724,7 +4074,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-90688e4b095196f0",
@@ -3807,7 +4184,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-e0d59f4d7f374801",
@@ -3890,7 +4294,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-869d5bfef090eefe",
@@ -3973,7 +4404,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b74a781515e6f523",
@@ -4056,7 +4514,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-2d23f2024aaa5041",
@@ -4139,7 +4624,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-04aedbc66261d05c",
@@ -4222,7 +4734,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-73f9363d0307a1d0",
@@ -4305,7 +4844,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-22c7d1dcdc2d7e92",
@@ -4388,7 +4954,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a0a6876b326e3057",
@@ -4471,7 +5064,34 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thoracic_vertebrae",
+        "aliases": [
+          "Thoracic vertebrae (T1)",
+          "Thoracic vertebrae (T2)",
+          "Thoracic vertebrae (T3)",
+          "Thoracic vertebrae (T4)",
+          "Thoracic vertebrae (T5)",
+          "Thoracic vertebrae (T6)",
+          "Thoracic vertebrae (T7)",
+          "Thoracic vertebrae (T8)",
+          "Thoracic vertebrae (T9)",
+          "Thoracic vertebrae (T10)",
+          "Thoracic vertebrae (T11)",
+          "Thoracic vertebrae (T12)"
+        ],
+        "type": "Bone",
+        "location": "Thoracic back, between cervical and lumbar regions.",
+        "relations": "Articulate with ribs and adjacent vertebrae.",
+        "description": "Rib facets distinguish this vertebral region.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+          }
+        ]
+      }
     },
     {
       "id": "structure-6b18eed15d47ff4b",
@@ -106597,7 +107217,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "corpus_callosum",
+        "aliases": [
+          "Corpus callosum"
+        ],
+        "type": "Central nervous system",
+        "location": "Deep within the cerebrum.",
+        "relations": "Links the two cerebral hemispheres.",
+        "description": "A major white-matter route for communication between hemispheres.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-4a1eb5b9b7c586e9",
@@ -112351,7 +112987,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "medulla_oblongata",
+        "aliases": [
+          "Medulla oblongata"
+        ],
+        "type": "Central nervous system",
+        "location": "Lowest brainstem region, above the spinal cord.",
+        "relations": "Pons above; spinal cord below.",
+        "description": "Contains pathways and centers regulating breathing and cardiovascular activity.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-bd2cd32f034973ca",
@@ -112386,7 +113038,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "medulla_oblongata",
+        "aliases": [
+          "Medulla oblongata"
+        ],
+        "type": "Central nervous system",
+        "location": "Lowest brainstem region, above the spinal cord.",
+        "relations": "Pons above; spinal cord below.",
+        "description": "Contains pathways and centers regulating breathing and cardiovascular activity.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-09cc827b5c66f208",
@@ -112561,7 +113229,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "midbrain",
+        "aliases": [
+          "Midbrain"
+        ],
+        "type": "Central nervous system",
+        "location": "Brainstem between the thalamus and pons.",
+        "relations": "The cerebral aqueduct passes through it.",
+        "description": "Includes centers involved in orienting to sensory stimuli.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8511d5b358977bbf",
@@ -112596,7 +113280,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "midbrain",
+        "aliases": [
+          "Midbrain"
+        ],
+        "type": "Central nervous system",
+        "location": "Brainstem between the thalamus and pons.",
+        "relations": "The cerebral aqueduct passes through it.",
+        "description": "Includes centers involved in orienting to sensory stimuli.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-3dbe3831bf6ac22b",
@@ -115711,7 +116411,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "pons",
+        "aliases": [
+          "Pons"
+        ],
+        "type": "Central nervous system",
+        "location": "Brainstem between midbrain and medulla.",
+        "relations": "Connects strongly with the cerebellum.",
+        "description": "Relays information and helps regulate vital functions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-179d287295abdacd",
@@ -115746,7 +116462,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "pons",
+        "aliases": [
+          "Pons"
+        ],
+        "type": "Central nervous system",
+        "location": "Brainstem between midbrain and medulla.",
+        "relations": "Connects strongly with the cerebellum.",
+        "description": "Relays information and helps regulate vital functions.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cf10ec3d7e43992f",
@@ -120990,7 +121722,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thalamus",
+        "aliases": [
+          "Thalamus"
+        ],
+        "type": "Central nervous system",
+        "location": "Diencephalon, deep beneath the cerebrum.",
+        "relations": "Paired masses border the third ventricle.",
+        "description": "Processes and relays most sensory information toward cerebral cortex.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-97e290f2644d7348",
@@ -121025,7 +121773,23 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "thalamus",
+        "aliases": [
+          "Thalamus"
+        ],
+        "type": "Central nervous system",
+        "location": "Diencephalon, deep beneath the cerebrum.",
+        "relations": "Paired masses border the third ventricle.",
+        "description": "Processes and relays most sensory information toward cerebral cortex.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+          }
+        ]
+      }
     },
     {
       "id": "structure-788bbdcbb9cde04e",
