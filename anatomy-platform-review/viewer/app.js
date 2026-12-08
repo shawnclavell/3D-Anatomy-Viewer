@@ -1348,6 +1348,8 @@
 
   /* -------------------------------------------------------- Selection API */
 
+/* Platform multi-structure selection, 2026-12-08. */
+  var keepSelections = false;
   var selectionPanels = [];
   function refreshSelection() {
     selectedName = Array.from(selectedNames).pop() || null;
@@ -1357,30 +1359,42 @@
   function buildSelectionPanel(parent, id) {
     if (!parent) return;
     var panel = document.createElement("section");
-    panel.setAttribute("aria-label", "Multiple muscle selection");
+    panel.setAttribute("aria-label", "Multiple structure selection");
     panel.hidden = true;
     var help = document.createElement("p");
     help.id = id + "Help"; help.className = "empty-note";
-    help.textContent = "Click to select one muscle. Hold Ctrl while clicking to add or deselect muscles. Keyboard: Ctrl+Enter or Ctrl+Space on a named result or Select structure button. Isolate and Ghost Others apply to the group; details and Remove apply to the active muscle. Selecting a bone replaces the group. Clear selection does not restore removed anatomy.";
+    help.textContent = "Select one structure, or enable Keep multiple selections to add or deselect structures with each click. You can also hold Ctrl while clicking, or use Ctrl+Enter or Ctrl+Space on a named result or Select structure button. Isolate and Ghost Others apply to the group; details and Remove apply to the active structure. Clear selection does not restore removed anatomy.";
     var clear = document.createElement("button");
     clear.type = "button"; clear.className = "btn"; clear.textContent = "Clear selection";
     var list = document.createElement("ul");
-    list.setAttribute("aria-label", "Selected muscles and structures");
-    panel.append(help, clear, list);
+    list.setAttribute("aria-label", "Selected structures");
+    var toggleLabel = document.createElement("label");
+    toggleLabel.className = "multi-selection-toggle";
+    var toggle = document.createElement("input");
+    toggle.type = "checkbox";
+    toggle.setAttribute("aria-describedby", help.id);
+    toggleLabel.append(toggle, document.createTextNode("Keep multiple selections"));
+    panel.append(toggleLabel, help, clear, list);
+    toggle.addEventListener("change", function () {
+      keepSelections = toggle.checked;
+      selectionPanels.forEach(function (ui) { ui.toggle.checked = keepSelections; });
+    });
     // Keep group controls ahead of the potentially long Text Study result list.
     var tips = parent.querySelector("#screenReaderTipsTitle");
     if (tips) parent.insertBefore(panel, tips.closest("section"));
     else parent.appendChild(panel);
-    selectionPanels.push({panel:panel,clear:clear,list:list});
+    selectionPanels.push({panel:panel,clear:clear,list:list,toggle:toggle});
     clear.addEventListener("click", function () {
       clearSelection(); visibilityChanged("Selection cleared.", true);
       document.getElementById(panel.closest('dialog') ? 'studySearch' : 'boneSearch').focus();
     });
   }
   function renderSelectionPanels() {
-    var hasMuscles = config && config.structureMembership && Object.keys(config.structureMembership).some(function (name) { return config.structureMembership[name] === "muscles"; });
+
     selectionPanels.forEach(function (ui) {
-      ui.panel.hidden = !hasMuscles;
+      ui.panel.hidden = !config;
+      ui.toggle.checked = keepSelections;
+      ui.toggle.disabled = markupModeOn || !materialStates.length;
       ui.clear.disabled = !selectedNames.size || markupModeOn;
       ui.list.replaceChildren();
       selectedNames.forEach(function (name) {
@@ -1417,9 +1431,7 @@
     var selectable = findState(name);
     if (!selectable || !isStructureVisible(selectable)) return;
     if (!options.refresh) {
-      var muscle = config && config.structureMembership && config.structureMembership[name] === "muscles";
-      if (options.additive && muscle) {
-        selectedNames.forEach(function (item) { if (config.structureMembership[item] !== "muscles") selectedNames.delete(item); });
+      if (options.additive || keepSelections) {
         if (selectedNames.has(name)) {
           selectedNames.delete(name);
           refreshSelection();
@@ -1444,7 +1456,7 @@
 
     updateMuscleDetails(name);
     selectionName.textContent = selectedNames.size > 1
-      ? selectedNames.size + " muscles selected. Active: " + prettifyName(state.name)
+      ? selectedNames.size + " structures selected. Active: " + prettifyName(state.name)
       : prettifyName(state.name);
     selectionName.classList.remove("selection__name--empty");
 
@@ -1694,6 +1706,7 @@
   window.rankAnatomyStructureQuery = rankStructureQuery;
 
   function selectIndexedStructure(state, additive) {
+    additive = additive || keepSelections;
     if (markupModeOn || hiddenStructures.has(state.name)) return;
     var group = structureGroupId(state);
     var revealed = layerVisibility[group] === false;
