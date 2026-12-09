@@ -1273,7 +1273,7 @@
   }
 
   function loadReferenceInformation() {
-    fetch("models/structure.details.json?v=20261209-study16").then(function (response) {
+    fetch("models/structure.details.json?v=20261209-study17").then(function (response) {
       if (!response.ok) throw new Error("Reference descriptions unavailable");
       return response.json();
     }).then(function (data) {

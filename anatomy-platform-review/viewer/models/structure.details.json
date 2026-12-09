@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "264 references, including 229 authored core BIO201 study entries and 156 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "287 references, including 252 authored core BIO201 study entries and 179 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -4512,6 +4512,374 @@
       "location": "Lateral nasal cavity.",
       "relations": "Part of ethmoid.",
       "description": "Curved bony shelf.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "facial_layout",
+      "title": "Facial bones: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Facial skeleton.",
+      "relations": "Paired bones plus mandible and vomer.",
+      "description": "Study nasal, lacrimal, zygomatic, maxillary, palatine and inferior nasal concha bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "zygomatic_orbital_region",
+      "title": "Zygomatic orbital region",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Orbital surface of zygomatic bone.",
+      "relations": "Contributes to orbital wall and floor.",
+      "description": "Study-list label: orbital process; terminology review pending.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "zygomatic_temporal_process",
+      "title": "Temporal process of zygomatic",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior zygomatic projection.",
+      "relations": "Meets temporal bone.",
+      "description": "Anterior part of zygomatic arch.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "zygomatic_maxillary_process",
+      "title": "Maxillary process of zygomatic",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial zygomatic projection.",
+      "relations": "Articulates with maxilla.",
+      "description": "Orbital margin region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "maxillary_alveolar_margin",
+      "title": "Maxillary alveolar margin",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior maxilla.",
+      "relations": "Sockets for upper teeth.",
+      "description": "Tooth-bearing alveolar process.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "infraorbital_foramen",
+      "title": "Infraorbital foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Maxilla below orbit.",
+      "relations": "Infraorbital neurovascular passage.",
+      "description": "Opening toward anterior face.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "inferior_orbital_fissure",
+      "title": "Inferior orbital fissure",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior orbital opening.",
+      "relations": "Between sphenoid and maxilla.",
+      "description": "Passage includes infraorbital nerve and vessels.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech El Paso - Eye Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/eye_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_ramus",
+      "title": "Mandibular ramus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Vertical posterior mandible.",
+      "relations": "Above angle.",
+      "description": "Supports condylar and coronoid processes.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_condyle",
+      "title": "Mandibular condyle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior superior ramus.",
+      "relations": "Articulates with temporal bone.",
+      "description": "Articular head of condylar process.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_angle",
+      "title": "Mandibular angle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posteroinferior mandible.",
+      "relations": "Body meets ramus.",
+      "description": "Bony bend of lower jaw.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_body",
+      "title": "Mandibular body",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Horizontal mandibular portion.",
+      "relations": "Continues posteriorly into rami.",
+      "description": "Lower-jaw base.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_coronoid_process",
+      "title": "Coronoid process of mandible",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior superior ramus.",
+      "relations": "Temporalis attachment.",
+      "description": "Distinguish from posterior articular condyle.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_alveolar_margin",
+      "title": "Mandibular alveolar margin",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superior mandibular body.",
+      "relations": "Sockets for lower teeth.",
+      "description": "Tooth-bearing alveolar region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mental_foramen",
+      "title": "Mental foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterolateral mandibular body.",
+      "relations": "Mental neurovascular exit.",
+      "description": "Opening near premolar region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "paranasal_sinus_layout",
+      "title": "Paranasal sinuses: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Air spaces around nasal cavity.",
+      "relations": "Frontal, ethmoid, sphenoid and maxillary regions.",
+      "description": "Compare location with surrounding bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "ethmoid_air_cells",
+      "title": "Ethmoid air cells",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Ethmoid between orbits.",
+      "relations": "Communicate with nasal cavity.",
+      "description": "Paranasal air-cell spaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_sinus",
+      "title": "Sphenoid sinus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inside sphenoid body.",
+      "relations": "Communicates with nasal cavity.",
+      "description": "Paranasal air space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "maxillary_sinus",
+      "title": "Maxillary sinus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Within maxilla.",
+      "relations": "Inferior to orbit.",
+      "description": "Paranasal air space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "hyoid_bone",
+      "title": "Hyoid bone",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Upper anterior neck.",
+      "relations": "Supports tongue and muscle attachments.",
+      "description": "Does not articulate directly with another bone.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "auditory_ossicles",
+      "title": "Auditory ossicles: study layout",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle ear.",
+      "relations": "Lateral to medial: malleus, incus, stapes.",
+      "description": "Transmit sound vibrations toward inner ear.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "malleus",
+      "title": "Malleus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral ossicle.",
+      "relations": "Attached to tympanic membrane; meets incus.",
+      "description": "First bone in ossicular chain.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "incus",
+      "title": "Incus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle ossicle.",
+      "relations": "Between malleus and stapes.",
+      "description": "Links neighboring ossicles.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "stapes",
+      "title": "Stapes",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial ossicle.",
+      "relations": "Footplate at oval window.",
+      "description": "Receives vibrations from incus.",
       "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
       "sources": [
         {
