@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "287 references, including 252 authored core BIO201 study entries and 179 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "293 references, including 258 authored core BIO201 study entries and 185 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -4885,6 +4885,102 @@
         {
           "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
           "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "bone_osteon",
+      "title": "Osteon (Haversian system)",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Compact bone.",
+      "relations": "Concentric lamellae surround a central canal.",
+      "description": "Microscopic structural unit; lacunae hold osteocytes between lamellae.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_central_canal",
+      "title": "Central (Haversian) canal",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Center of an osteon.",
+      "relations": "Surrounded by concentric lamellae.",
+      "description": "Contains blood vessels and nerves; distinct from the spinal cord central canal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_concentric_lamellae",
+      "title": "Concentric lamellae",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Around an osteon central canal.",
+      "relations": "Lacunae lie between adjacent layers.",
+      "description": "Rings of mineralized matrix in cross-section; tubes along the osteon.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_lacunae",
+      "title": "Lacunae",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Small spaces in bone matrix.",
+      "relations": "House osteocytes between lamellae.",
+      "description": "A lacuna is the space; an osteocyte is the cell inside it.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_canaliculi",
+      "title": "Canaliculi",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Tiny channels through bone matrix.",
+      "relations": "Connect lacunae and communicate toward the central canal.",
+      "description": "Contain osteocyte processes; support nutrient exchange and waste removal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_osteocyte",
+      "title": "Osteocyte",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Within a lacuna.",
+      "relations": "Cell processes extend through canaliculi.",
+      "description": "Mature bone cell that maintains surrounding matrix.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
         }
       ]
     }
