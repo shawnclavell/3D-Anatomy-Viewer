@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-12-07",
-  "scope": "154 references, including 119 authored core BIO201 study entries and 60 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "checkedDate": "2026-12-09",
+  "scope": "172 references, including 137 authored core BIO201 study entries and 78 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -2705,6 +2705,294 @@
         {
           "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
           "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ilium",
+      "title": "Ilium",
+      "aliases": [],
+      "type": "Bone region study topic",
+      "location": "Upper hip-bone region.",
+      "relations": "Joins sacrum.",
+      "description": "Largest adult hip-bone region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_iliac_crest",
+      "title": "Iliac crest",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper iliac rim.",
+      "relations": "Between anterior and posterior superior spines.",
+      "description": "Curved palpable edge.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_asis",
+      "title": "Anterior superior iliac spine (ASIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Front end of iliac crest.",
+      "relations": "Above AIIS.",
+      "description": "Anterior iliac projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_aiis",
+      "title": "Anterior inferior iliac spine (AIIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior ilium.",
+      "relations": "Below ASIS.",
+      "description": "Thigh-muscle attachment landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_psis",
+      "title": "Posterior superior iliac spine (PSIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Back end of iliac crest.",
+      "relations": "Above PIIS.",
+      "description": "Posterior iliac projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_piis",
+      "title": "Posterior inferior iliac spine (PIIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior ilium.",
+      "relations": "Below PSIS.",
+      "description": "Near sacroiliac articulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_iliac_fossa",
+      "title": "Iliac fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inner upper ilium.",
+      "relations": "Faces pelvic interior.",
+      "description": "Broad shallow concavity.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_sacroiliac_joint",
+      "title": "Sacroiliac joint",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Sacrum–ilium junction.",
+      "relations": "Links spine and hip bone.",
+      "description": "Paired weight-transfer articulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_greater_sciatic_notch",
+      "title": "Greater sciatic notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior hip-bone border.",
+      "relations": "Above ischial spine.",
+      "description": "Large bony indentation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ischium",
+      "title": "Ischium",
+      "aliases": [],
+      "type": "Bone region study topic",
+      "location": "Posteroinferior hip-bone region.",
+      "relations": "Contributes to acetabulum.",
+      "description": "Fuses with ilium and pubis.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ischial_spine",
+      "title": "Ischial spine",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior ischial projection.",
+      "relations": "Above lesser sciatic notch.",
+      "description": "Sacrospinous ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_lesser_sciatic_notch",
+      "title": "Lesser sciatic notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior ischium.",
+      "relations": "Between spine and tuberosity.",
+      "description": "Ligaments help form its foramen.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ischial_tuberosity",
+      "title": "Ischial tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lower posterior ischium.",
+      "relations": "Below lesser sciatic notch.",
+      "description": "Hamstring attachment region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_pubis",
+      "title": "Pubis",
+      "aliases": [],
+      "type": "Bone region study topic",
+      "location": "Anterior hip-bone region.",
+      "relations": "Meets opposite pubis.",
+      "description": "Contributes to acetabulum.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_pubis_symphysis",
+      "title": "Pubic symphysis",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Anterior pelvic midline.",
+      "relations": "Between right and left pubic bodies.",
+      "description": "Joint linking paired hip bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_obturator_foramen",
+      "title": "Obturator foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anteroinferior hip-bone opening.",
+      "relations": "Bounded by pubis and ischium.",
+      "description": "Mostly closed by obturator membrane.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_acetabulum",
+      "title": "Acetabulum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral hip-bone socket.",
+      "relations": "Receives femoral head.",
+      "description": "Ilium, ischium and pubis meet here.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_acetabular_fossa",
+      "title": "Acetabular fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Center of acetabulum.",
+      "relations": "Inside surrounding articular surface.",
+      "description": "Roughened depression, distinct from entire socket.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
         }
       ]
     }
