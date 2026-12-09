@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "184 references, including 149 authored core BIO201 study entries and 90 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "194 references, including 159 authored core BIO201 study entries and 100 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -3180,6 +3180,166 @@
       "location": "Anterior distal femur.",
       "relations": "Articulates with patella.",
       "description": "Groove joining anterior condylar surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_medial_condyle",
+      "title": "Medial condyle of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal medial tibia.",
+      "relations": "Meets medial femoral condyle.",
+      "description": "Upper knee-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_lateral_condyle",
+      "title": "Lateral condyle of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal lateral tibia.",
+      "relations": "Meets lateral femoral condyle.",
+      "description": "Fibular head articulates below it.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "tibial_intercondylar_eminence",
+      "title": "Intercondylar eminence of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Top of proximal tibia.",
+      "relations": "Between tibial condyles.",
+      "description": "Raised central region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_tuberosity",
+      "title": "Tibial tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal tibia.",
+      "relations": "Below tibial condyles.",
+      "description": "Patellar ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "tibial_shaft",
+      "title": "Tibial shaft",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle of tibia.",
+      "relations": "Medial to fibular shaft.",
+      "description": "Triangular shaft supports body weight.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_anterior_border",
+      "title": "Anterior border of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Front edge of tibial shaft.",
+      "relations": "Runs below tibial tuberosity.",
+      "description": "Palpable shin ridge.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_medial_malleolus",
+      "title": "Medial malleolus of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal medial tibia.",
+      "relations": "Articulates with talus.",
+      "description": "Inner ankle prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibular_head",
+      "title": "Head of fibula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal fibula.",
+      "relations": "Meets lateral tibial condyle.",
+      "description": "Proximal tibiofibular articulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibular_shaft",
+      "title": "Fibular shaft",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Long middle fibula.",
+      "relations": "Lateral to tibial shaft.",
+      "description": "Interosseous membrane attaches along medial border.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibular_lateral_malleolus",
+      "title": "Lateral malleolus of fibula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal lateral fibula.",
+      "relations": "Articulates with talus.",
+      "description": "Outer ankle prominence.",
       "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
       "sources": [
         {
