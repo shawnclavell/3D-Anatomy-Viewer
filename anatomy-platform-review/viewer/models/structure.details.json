@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "172 references, including 137 authored core BIO201 study entries and 78 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "184 references, including 149 authored core BIO201 study entries and 90 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -2993,6 +2993,198 @@
         {
           "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
           "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_head",
+      "title": "Femoral head",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal, medial femur.",
+      "relations": "Meets pelvic acetabulum.",
+      "description": "Rounded hip-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_neck",
+      "title": "Femoral neck",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below femoral head.",
+      "relations": "Connects head and shaft.",
+      "description": "Narrow proximal segment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_greater_trochanter",
+      "title": "Greater trochanter of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal lateral femur.",
+      "relations": "Beside neck–shaft junction.",
+      "description": "Hip-muscle attachment prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_lesser_trochanter",
+      "title": "Lesser trochanter of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal posteromedial femur.",
+      "relations": "Below neck.",
+      "description": "Iliopsoas tendon attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_shaft",
+      "title": "Femoral shaft",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Long middle femur.",
+      "relations": "Between proximal and distal ends.",
+      "description": "Slightly curves anteriorly.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_linea_aspera",
+      "title": "Linea aspera of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior femoral shaft.",
+      "relations": "Runs along middle shaft.",
+      "description": "Rough ridge for muscle attachments.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_medial_epicondyle",
+      "title": "Medial epicondyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal femur.",
+      "relations": "Above medial condyle.",
+      "description": "Tibial collateral ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_lateral_epicondyle",
+      "title": "Lateral epicondyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal femur.",
+      "relations": "Above lateral condyle.",
+      "description": "Fibular collateral ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_medial_condyle",
+      "title": "Medial condyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal femur.",
+      "relations": "Meets medial tibial condyle.",
+      "description": "Rounded knee-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_lateral_condyle",
+      "title": "Lateral condyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal femur.",
+      "relations": "Meets lateral tibial condyle.",
+      "description": "Rounded knee-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_intercondylar_fossa",
+      "title": "Intercondylar fossa of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior distal femur.",
+      "relations": "Between medial and lateral condyles.",
+      "description": "Deep posterior depression.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_patellar_surface",
+      "title": "Patellar surface of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior distal femur.",
+      "relations": "Articulates with patella.",
+      "description": "Groove joining anterior condylar surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
         }
       ]
     }
