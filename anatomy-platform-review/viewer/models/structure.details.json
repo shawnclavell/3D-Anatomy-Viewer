@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "214 references, including 179 authored core BIO201 study entries and 106 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "235 references, including 200 authored core BIO201 study entries and 127 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -3717,6 +3717,342 @@
         {
           "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "spinal_layout",
+      "title": "Vertebral column: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Spinal axis.",
+      "relations": "7 cervical, 12 thoracic, 5 lumbar vertebrae; sacrum and coccyx below.",
+      "description": "24 movable vertebrae plus fused terminal bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_body",
+      "title": "Vertebral body",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior typical vertebra.",
+      "relations": "Discs separate adjacent bodies.",
+      "description": "Atlas lacks this component.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_spinous_process",
+      "title": "Vertebral spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior vertebral midline.",
+      "relations": "Projects from vertebral arch.",
+      "description": "Muscle attachment; absent on atlas.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_articular_processes",
+      "title": "Superior and inferior articular processes",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Paired vertebral projections.",
+      "relations": "Meet adjacent articular processes.",
+      "description": "Facet-joint surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_transverse_process",
+      "title": "Vertebral transverse process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral vertebral projection.",
+      "relations": "Extends from vertebral arch.",
+      "description": "Muscle attachment site.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_foramen",
+      "title": "Vertebral foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Between body and arch.",
+      "relations": "Successive openings form vertebral canal.",
+      "description": "Central opening of one vertebra.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "intervertebral_foramen",
+      "title": "Intervertebral foramen",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Between adjacent vertebrae.",
+      "relations": "Bounded by neighboring pedicles.",
+      "description": "Spinal nerve passage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "cervical_transverse_foramina",
+      "title": "Cervical transverse foramina",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Cervical transverse processes.",
+      "relations": "Vertebral artery usually traverses C1–C6.",
+      "description": "Paired openings.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "cervical_bifid_spinous",
+      "title": "Bifid cervical spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Often C2–C6.",
+      "relations": "C7 usually long and unsplit.",
+      "description": "Split spinous tip.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "axis_dens",
+      "title": "Dens of axis",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Above C2 body.",
+      "relations": "Meets anterior atlas arch.",
+      "description": "Pivot for head rotation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_spinous_process",
+      "title": "Typical thoracic spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior midthoracic vertebra.",
+      "relations": "Slopes toward vertebra below.",
+      "description": "Long downward projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_body_facets",
+      "title": "Thoracic body costal facets",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Typical thoracic bodies.",
+      "relations": "Meet rib heads.",
+      "description": "Facet arrangement varies by level.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_transverse_facets",
+      "title": "Thoracic transverse costal facets",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "T1–T10 transverse processes.",
+      "relations": "Meet rib tubercles.",
+      "description": "Absent on T11–T12.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "lumbar_large_body",
+      "title": "Large lumbar vertebral body",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior lumbar vertebra.",
+      "relations": "Below thoracic region.",
+      "description": "Thick weight-bearing component.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "lumbar_spinous_process",
+      "title": "Lumbar spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior lumbar vertebra.",
+      "relations": "Projects backward.",
+      "description": "Short, broad process.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "spinal_primary_curves",
+      "title": "Primary spinal curves",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Thoracic and sacral regions.",
+      "relations": "Convex posteriorly.",
+      "description": "Retain fetal curvature.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "spinal_secondary_curves",
+      "title": "Secondary spinal curves",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Cervical and lumbar regions.",
+      "relations": "Convex anteriorly.",
+      "description": "Accentuated with upright posture.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "spinal_abnormal_curves",
+      "title": "Abnormal spinal curvature: terminology",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Whole-column concepts.",
+      "relations": "Normal curves versus abnormal alignment.",
+      "description": "Excessive kyphosis/lordosis; scoliosis includes lateral curvature and rotation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sacral_median_crest",
+      "title": "Median sacral crest",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior sacral midline.",
+      "relations": "Formed from fused spinous processes.",
+      "description": "Ridge along back of sacrum.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sacral_apex",
+      "title": "Sacral apex",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior sacral tip.",
+      "relations": "Meets coccyx.",
+      "description": "Tapered lower end.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sacral_ala",
+      "title": "Sacral ala",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper lateral sacrum.",
+      "relations": "Lateral to S1 body.",
+      "description": "Paired winglike extensions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
         }
       ]
     }
