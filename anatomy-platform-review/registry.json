@@ -5822,7 +5822,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_calcaneus",
+        "title": "Calcaneus",
+        "aliases": [
+          "Calcaneus"
+        ],
+        "type": "Bone",
+        "location": "Heel.",
+        "relations": "Below talus; behind cuboid.",
+        "description": "Largest tarsal bone.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-875e1c04ff57d4f1",
@@ -6152,7 +6169,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_cuboid",
+        "title": "Cuboid",
+        "aliases": [
+          "Cuboid bone"
+        ],
+        "type": "Bone",
+        "location": "Lateral foot.",
+        "relations": "Between calcaneus and fourth/fifth metatarsals.",
+        "description": "Lateral distal tarsal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-7f5ca23819d09c3d",
@@ -6851,7 +6885,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-686672aa34d16376",
@@ -6950,7 +7005,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-9d3008c2cf380cb1",
@@ -7049,7 +7125,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f4fea5520ea8c8dd",
@@ -7148,7 +7245,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b0bb4f092e61f4cc",
@@ -7247,7 +7365,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ebb15e1f4911a807",
@@ -7576,7 +7715,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-18d651c7c4cb48c4",
@@ -7675,7 +7835,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ed21d2eab3634ff3",
@@ -7774,7 +7955,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-dbda7149f1d8d4e5",
@@ -8203,7 +8405,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_intermediate_cuneiform",
+        "title": "Intermediate cuneiform",
+        "aliases": [
+          "Intermediate cuneiform bone"
+        ],
+        "type": "Bone",
+        "location": "Central distal tarsal row.",
+        "relations": "Between medial and lateral cuneiforms.",
+        "description": "Middle cuneiform.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-25ba4e2ea96fc74f",
@@ -8302,7 +8521,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_lateral_cuneiform",
+        "title": "Lateral cuneiform",
+        "aliases": [
+          "Lateral cuneiform bone"
+        ],
+        "type": "Bone",
+        "location": "Distal tarsal row.",
+        "relations": "Between intermediate cuneiform and cuboid.",
+        "description": "Lateral member of three cuneiforms.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0fb4cef4d6ede9ce",
@@ -8518,7 +8754,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_medial_cuneiform",
+        "title": "Medial cuneiform",
+        "aliases": [
+          "Medial cuneiform bone"
+        ],
+        "type": "Bone",
+        "location": "Medial distal tarsal row.",
+        "relations": "Between navicular and metatarsals.",
+        "description": "Most medial cuneiform.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8f323eb54196e5b9",
@@ -9093,7 +9346,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ec0e725e5b644c2f",
@@ -9192,7 +9465,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-903162e237b8c459",
@@ -9291,7 +9584,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f6d27914d0348e23",
@@ -9390,7 +9703,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-64ab83c37785af07",
@@ -9489,7 +9822,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_navicular",
+        "title": "Navicular of foot",
+        "aliases": [
+          "Navicular bone"
+        ],
+        "type": "Bone",
+        "location": "Medial foot.",
+        "relations": "Between talus and cuneiforms.",
+        "description": "Tarsal linking hindfoot and distal tarsals.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b938e8231daf0290",
@@ -10419,7 +10769,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-c07969394566b522",
@@ -10518,7 +10889,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-0378c0a07cd4e357",
@@ -10617,7 +11009,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-caf3052e22833f69",
@@ -10716,7 +11129,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-e9ea85158fac7e98",
@@ -10815,7 +11249,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8a48faa6b2bf8117",
@@ -12256,7 +12711,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ef3778f7941fc1c5",
@@ -12553,7 +13029,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_talus",
+        "title": "Talus",
+        "aliases": [
+          "Talus"
+        ],
+        "type": "Bone",
+        "location": "Superior hindfoot.",
+        "relations": "Meets tibia, fibula and calcaneus.",
+        "description": "Ankle weight-transfer bone.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d1a9c79b5c897799",
@@ -12652,7 +13145,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-adbd394e788929f0",
@@ -18420,7 +18934,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_calcaneus",
+        "title": "Calcaneus",
+        "aliases": [
+          "Calcaneus"
+        ],
+        "type": "Bone",
+        "location": "Heel.",
+        "relations": "Below talus; behind cuboid.",
+        "description": "Largest tarsal bone.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-86760aca78ce7cc4",
@@ -19580,7 +20111,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_cuboid",
+        "title": "Cuboid",
+        "aliases": [
+          "Cuboid bone"
+        ],
+        "type": "Bone",
+        "location": "Lateral foot.",
+        "relations": "Between calcaneus and fourth/fifth metatarsals.",
+        "description": "Lateral distal tarsal.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-4b51a5dbe2e78c48",
@@ -20279,7 +20827,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-689f96bec92fe901",
@@ -20378,7 +20947,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-707a07d23c678efb",
@@ -20477,7 +21067,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d400833c81b94266",
@@ -20576,7 +21187,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f16f0b464cfedccc",
@@ -20675,7 +21307,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_distal_phalanges",
+        "title": "Distal phalanges of toes",
+        "aliases": [
+          "Distal phalanx of first finger of foot",
+          "Distal phalanx of second finger of foot",
+          "Distal phalanx of third finger of foot",
+          "Distal phalanx of fourth finger of foot",
+          "Distal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Toe tips.",
+        "relations": "Beyond preceding phalanges.",
+        "description": "Terminal phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b9d73c3c84a7f62d",
@@ -21004,7 +21657,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5c4831118859bce0",
@@ -21103,7 +21777,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a1dbeb10397d29f3",
@@ -21202,7 +21897,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8517dd258d09a680",
@@ -21762,7 +22478,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_intermediate_cuneiform",
+        "title": "Intermediate cuneiform",
+        "aliases": [
+          "Intermediate cuneiform bone"
+        ],
+        "type": "Bone",
+        "location": "Central distal tarsal row.",
+        "relations": "Between medial and lateral cuneiforms.",
+        "description": "Middle cuneiform.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5036012603fee613",
@@ -21976,7 +22709,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_lateral_cuneiform",
+        "title": "Lateral cuneiform",
+        "aliases": [
+          "Lateral cuneiform bone"
+        ],
+        "type": "Bone",
+        "location": "Distal tarsal row.",
+        "relations": "Between intermediate cuneiform and cuboid.",
+        "description": "Lateral member of three cuneiforms.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b72289064ee56bfb",
@@ -23145,7 +23895,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_medial_cuneiform",
+        "title": "Medial cuneiform",
+        "aliases": [
+          "Medial cuneiform bone"
+        ],
+        "type": "Bone",
+        "location": "Medial distal tarsal row.",
+        "relations": "Between navicular and metatarsals.",
+        "description": "Most medial cuneiform.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-3d74ae80d9f4346d",
@@ -23720,7 +24487,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-55245cbccd638c8c",
@@ -23819,7 +24606,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-d0a388cf29f70a0d",
@@ -23918,7 +24725,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-85c811aae06a86f3",
@@ -24017,7 +24844,27 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_middle_phalanges",
+        "title": "Middle phalanges of toes",
+        "aliases": [
+          "Middle phalanx of second finger of foot",
+          "Middle phalanx of third finger of foot",
+          "Middle phalanx of fourth finger of foot",
+          "Middle phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Middle of toes 2–5.",
+        "relations": "Between proximal and distal phalanges.",
+        "description": "Absent in great toe.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-9809d0aa12e65181",
@@ -24231,7 +25078,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_navicular",
+        "title": "Navicular of foot",
+        "aliases": [
+          "Navicular bone"
+        ],
+        "type": "Bone",
+        "location": "Medial foot.",
+        "relations": "Between talus and cuneiforms.",
+        "description": "Tarsal linking hindfoot and distal tarsals.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-aa436d2f192498ef",
@@ -25292,7 +26156,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ea4819f97e8c21aa",
@@ -25391,7 +26276,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-73d870dff5ab905d",
@@ -25490,7 +26396,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b310de8c5e1bdb23",
@@ -25589,7 +26516,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-896315e816ea4d8f",
@@ -25688,7 +26636,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_proximal_phalanges",
+        "title": "Proximal phalanges of toes",
+        "aliases": [
+          "Proximal phalanx of first finger of foot",
+          "Proximal phalanx of second finger of foot",
+          "Proximal phalanx of third finger of foot",
+          "Proximal phalanx of fourth finger of foot",
+          "Proximal phalanx of fifth finger of foot"
+        ],
+        "type": "Bone",
+        "location": "Bases of toes.",
+        "relations": "Immediately beyond metatarsals.",
+        "description": "First phalangeal row.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5e0d97935f00d1db",
@@ -27014,7 +27983,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a5bd69eab4114407",
@@ -27311,7 +28301,24 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_talus",
+        "title": "Talus",
+        "aliases": [
+          "Talus"
+        ],
+        "type": "Bone",
+        "location": "Superior hindfoot.",
+        "relations": "Meets tibia, fibula and calcaneus.",
+        "description": "Ankle weight-transfer bone.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+          }
+        ]
+      }
     },
     {
       "id": "structure-6d36daa5e52931c7",
@@ -27557,7 +28564,28 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "foot_metatarsals",
+        "title": "Metatarsals of foot",
+        "aliases": [
+          "First metatarsal bone",
+          "Second metatarsal bone",
+          "Third metatarsal bone",
+          "Fourth metatarsal bone",
+          "Fifth metatarsal bone"
+        ],
+        "type": "Bone",
+        "location": "Between tarsals and toes.",
+        "relations": "Meet proximal toe phalanges.",
+        "description": "Five per foot.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+          }
+        ]
+      }
     },
     {
       "id": "structure-28f17798255acd91",

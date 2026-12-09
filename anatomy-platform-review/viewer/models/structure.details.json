@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "194 references, including 159 authored core BIO201 study entries and 100 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "206 references, including 171 authored core BIO201 study entries and 101 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -3340,6 +3340,235 @@
       "location": "Distal lateral fibula.",
       "relations": "Articulates with talus.",
       "description": "Outer ankle prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_talus",
+      "title": "Talus",
+      "aliases": [
+        "Talus"
+      ],
+      "type": "Bone",
+      "location": "Superior hindfoot.",
+      "relations": "Meets tibia, fibula and calcaneus.",
+      "description": "Ankle weight-transfer bone.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_calcaneus",
+      "title": "Calcaneus",
+      "aliases": [
+        "Calcaneus"
+      ],
+      "type": "Bone",
+      "location": "Heel.",
+      "relations": "Below talus; behind cuboid.",
+      "description": "Largest tarsal bone.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_navicular",
+      "title": "Navicular of foot",
+      "aliases": [
+        "Navicular bone"
+      ],
+      "type": "Bone",
+      "location": "Medial foot.",
+      "relations": "Between talus and cuneiforms.",
+      "description": "Tarsal linking hindfoot and distal tarsals.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_cuboid",
+      "title": "Cuboid",
+      "aliases": [
+        "Cuboid bone"
+      ],
+      "type": "Bone",
+      "location": "Lateral foot.",
+      "relations": "Between calcaneus and fourth/fifth metatarsals.",
+      "description": "Lateral distal tarsal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_medial_cuneiform",
+      "title": "Medial cuneiform",
+      "aliases": [
+        "Medial cuneiform bone"
+      ],
+      "type": "Bone",
+      "location": "Medial distal tarsal row.",
+      "relations": "Between navicular and metatarsals.",
+      "description": "Most medial cuneiform.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_intermediate_cuneiform",
+      "title": "Intermediate cuneiform",
+      "aliases": [
+        "Intermediate cuneiform bone"
+      ],
+      "type": "Bone",
+      "location": "Central distal tarsal row.",
+      "relations": "Between medial and lateral cuneiforms.",
+      "description": "Middle cuneiform.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_lateral_cuneiform",
+      "title": "Lateral cuneiform",
+      "aliases": [
+        "Lateral cuneiform bone"
+      ],
+      "type": "Bone",
+      "location": "Distal tarsal row.",
+      "relations": "Between intermediate cuneiform and cuboid.",
+      "description": "Lateral member of three cuneiforms.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_metatarsals",
+      "title": "Metatarsals of foot",
+      "aliases": [
+        "First metatarsal bone",
+        "Second metatarsal bone",
+        "Third metatarsal bone",
+        "Fourth metatarsal bone",
+        "Fifth metatarsal bone"
+      ],
+      "type": "Bone",
+      "location": "Between tarsals and toes.",
+      "relations": "Meet proximal toe phalanges.",
+      "description": "Five per foot.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_proximal_phalanges",
+      "title": "Proximal phalanges of toes",
+      "aliases": [
+        "Proximal phalanx of first finger of foot",
+        "Proximal phalanx of second finger of foot",
+        "Proximal phalanx of third finger of foot",
+        "Proximal phalanx of fourth finger of foot",
+        "Proximal phalanx of fifth finger of foot"
+      ],
+      "type": "Bone",
+      "location": "Bases of toes.",
+      "relations": "Immediately beyond metatarsals.",
+      "description": "First phalangeal row.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_middle_phalanges",
+      "title": "Middle phalanges of toes",
+      "aliases": [
+        "Middle phalanx of second finger of foot",
+        "Middle phalanx of third finger of foot",
+        "Middle phalanx of fourth finger of foot",
+        "Middle phalanx of fifth finger of foot"
+      ],
+      "type": "Bone",
+      "location": "Middle of toes 2–5.",
+      "relations": "Between proximal and distal phalanges.",
+      "description": "Absent in great toe.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_distal_phalanges",
+      "title": "Distal phalanges of toes",
+      "aliases": [
+        "Distal phalanx of first finger of foot",
+        "Distal phalanx of second finger of foot",
+        "Distal phalanx of third finger of foot",
+        "Distal phalanx of fourth finger of foot",
+        "Distal phalanx of fifth finger of foot"
+      ],
+      "type": "Bone",
+      "location": "Toe tips.",
+      "relations": "Beyond preceding phalanges.",
+      "description": "Terminal phalangeal row.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_layout",
+      "title": "Foot: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Tarsals, metatarsals and toes.",
+      "relations": "Seven tarsals connect to five metatarsals.",
+      "description": "Toes 1–5 run great-toe to little-toe side.",
       "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
       "sources": [
         {
