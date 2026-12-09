@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "235 references, including 200 authored core BIO201 study entries and 127 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "264 references, including 229 authored core BIO201 study entries and 156 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -4053,6 +4053,470 @@
         {
           "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
           "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "cranial_layout",
+      "title": "Cranial bones: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Brain-case skeleton.",
+      "relations": "Parietal and temporal bones are paired.",
+      "description": "Frontal, occipital, sphenoid, ethmoid are unpaired.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "frontal_sinus",
+      "title": "Frontal sinus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inside frontal bone.",
+      "relations": "Above nasal bridge.",
+      "description": "Air-filled paranasal space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "supraorbital_margin",
+      "title": "Supraorbital margin",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper orbital rim.",
+      "relations": "Part of frontal bone.",
+      "description": "Bony eye-socket border.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "supraorbital_opening",
+      "title": "Supraorbital foramen or notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Supraorbital margin.",
+      "relations": "Supraorbital neurovascular passage.",
+      "description": "Opening varies between notch and foramen.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "glabella",
+      "title": "Glabella",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Frontal midline.",
+      "relations": "Between brow ridges.",
+      "description": "Smooth forehead landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "sagittal_suture",
+      "title": "Sagittal suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Superior cranial midline.",
+      "relations": "Between parietal bones.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "coronal_suture",
+      "title": "Coronal suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Anterior cranial vault.",
+      "relations": "Frontal meets parietals.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "lambdoid_suture",
+      "title": "Lambdoid suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Posterior cranial vault.",
+      "relations": "Parietals meet occipital.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "occipital_condyles",
+      "title": "Occipital condyles",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Beside foramen magnum.",
+      "relations": "Articulate with atlas.",
+      "description": "Paired skull-supporting surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "foramen_magnum",
+      "title": "Foramen magnum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior occipital bone.",
+      "relations": "Brainstem–spinal cord continuity.",
+      "description": "Large skull-base opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "external_occipital_protuberance",
+      "title": "External occipital protuberance",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior occipital midline.",
+      "relations": "Nuchal ligament attachment.",
+      "description": "Palpable bony prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "squamous_suture",
+      "title": "Squamous suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Lateral cranial vault.",
+      "relations": "Temporal meets parietal.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "external_acoustic_meatus",
+      "title": "External acoustic meatus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral temporal bone.",
+      "relations": "Leads toward tympanic membrane.",
+      "description": "Bony ear-canal opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "mastoid_process",
+      "title": "Mastoid process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Behind ear canal.",
+      "relations": "Neck-muscle attachment.",
+      "description": "Inferior bony prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "temporal_styloid_process",
+      "title": "Styloid process of temporal bone",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior temporal bone.",
+      "relations": "Muscle and ligament attachments.",
+      "description": "Slender downward projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "temporal_zygomatic_process",
+      "title": "Zygomatic process of temporal bone",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior temporal projection.",
+      "relations": "Meets zygomatic bone.",
+      "description": "Forms posterior zygomatic arch.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "jugular_foramen",
+      "title": "Jugular foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Temporal–occipital boundary.",
+      "relations": "Cranial nerve and venous passage.",
+      "description": "Shared skull-base opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "carotid_canal",
+      "title": "Carotid canal",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Petrous temporal bone.",
+      "relations": "Internal carotid artery passage.",
+      "description": "Skull-base tunnel.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "internal_acoustic_meatus",
+      "title": "Internal acoustic meatus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial petrous temporal bone.",
+      "relations": "Passage for CN VII/VIII.",
+      "description": "Internal cranial opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_greater_wings",
+      "title": "Greater wings of sphenoid",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral sphenoid.",
+      "relations": "Contribute to orbit and cranial floor.",
+      "description": "Broad paired projections.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_lesser_wings",
+      "title": "Lesser wings of sphenoid",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper sphenoid.",
+      "relations": "Border anterior cranial fossa.",
+      "description": "Thin paired projections.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "pterygoid_processes",
+      "title": "Pterygoid processes",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below sphenoid body.",
+      "relations": "Medial and lateral plates.",
+      "description": "Chewing-muscle attachment region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "sella_turcica",
+      "title": "Sella turcica",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superior sphenoid body.",
+      "relations": "Surrounds hypophyseal fossa.",
+      "description": "Pituitary housing region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "optic_canal",
+      "title": "Optic canal",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior orbital apex.",
+      "relations": "Passage for CN II.",
+      "description": "Sphenoid canal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "superior_orbital_fissure",
+      "title": "Superior orbital fissure",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Between sphenoid wings.",
+      "relations": "Opens into orbit.",
+      "description": "Ocular nerve passage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "ethmoid_perpendicular_plate",
+      "title": "Perpendicular plate of ethmoid",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper bony nasal septum.",
+      "relations": "Above vomer.",
+      "description": "Vertical ethmoid plate.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "crista_galli",
+      "title": "Crista galli",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior cranial midline.",
+      "relations": "Anchors falx cerebri.",
+      "description": "Upward ethmoid projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "cribriform_plate",
+      "title": "Cribriform plate",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Beside crista galli.",
+      "relations": "CN I fibers pass through.",
+      "description": "Perforated ethmoid plate.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "middle_nasal_concha",
+      "title": "Middle nasal concha",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral nasal cavity.",
+      "relations": "Part of ethmoid.",
+      "description": "Curved bony shelf.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
         }
       ]
     }
