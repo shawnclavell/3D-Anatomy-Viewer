@@ -11468,7 +11468,26 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_indirect",
+        "title": "Indirectly attached false ribs (8–10)",
+        "aliases": [
+          "Rib (8th)",
+          "Rib (9th)",
+          "Rib (10th)"
+        ],
+        "type": "Bone",
+        "location": "Rib pairs 8–10.",
+        "relations": "Cartilages join those above.",
+        "description": "Indirect sternal attachment.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-4ba96b0fd1101823",
@@ -11551,7 +11570,25 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_floating",
+        "title": "Floating ribs (11–12)",
+        "aliases": [
+          "Rib (11th)",
+          "Rib (12th)"
+        ],
+        "type": "Bone",
+        "location": "Lowest two rib pairs.",
+        "relations": "No sternal attachment.",
+        "description": "Floating subset of false ribs.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-67942784621aca45",
@@ -11634,7 +11671,25 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_floating",
+        "title": "Floating ribs (11–12)",
+        "aliases": [
+          "Rib (11th)",
+          "Rib (12th)"
+        ],
+        "type": "Bone",
+        "location": "Lowest two rib pairs.",
+        "relations": "No sternal attachment.",
+        "description": "Floating subset of false ribs.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-03427038bbc04a03",
@@ -11717,7 +11772,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cde0a48993af176a",
@@ -11800,7 +11878,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-9da124714e24e299",
@@ -11883,7 +11984,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-ea9f6ad2defbc38b",
@@ -11966,7 +12090,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-5dc9881869c125ec",
@@ -12049,7 +12196,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-e75d4bfa75198026",
@@ -12132,7 +12302,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-3898e7754745b122",
@@ -12215,7 +12408,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a6d86d8d38e2d65b",
@@ -12298,7 +12514,26 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_indirect",
+        "title": "Indirectly attached false ribs (8–10)",
+        "aliases": [
+          "Rib (8th)",
+          "Rib (9th)",
+          "Rib (10th)"
+        ],
+        "type": "Bone",
+        "location": "Rib pairs 8–10.",
+        "relations": "Cartilages join those above.",
+        "description": "Indirect sternal attachment.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-3f6a32bfb2aeb3c5",
@@ -12381,7 +12616,26 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_indirect",
+        "title": "Indirectly attached false ribs (8–10)",
+        "aliases": [
+          "Rib (8th)",
+          "Rib (9th)",
+          "Rib (10th)"
+        ],
+        "type": "Bone",
+        "location": "Rib pairs 8–10.",
+        "relations": "Cartilages join those above.",
+        "description": "Indirect sternal attachment.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-34f3a59fd6a2e0fd",
@@ -26855,7 +27109,26 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_indirect",
+        "title": "Indirectly attached false ribs (8–10)",
+        "aliases": [
+          "Rib (8th)",
+          "Rib (9th)",
+          "Rib (10th)"
+        ],
+        "type": "Bone",
+        "location": "Rib pairs 8–10.",
+        "relations": "Cartilages join those above.",
+        "description": "Indirect sternal attachment.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-066d32b4bb8a016d",
@@ -26938,7 +27211,25 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_floating",
+        "title": "Floating ribs (11–12)",
+        "aliases": [
+          "Rib (11th)",
+          "Rib (12th)"
+        ],
+        "type": "Bone",
+        "location": "Lowest two rib pairs.",
+        "relations": "No sternal attachment.",
+        "description": "Floating subset of false ribs.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-a080fb3bdf8d27c7",
@@ -27021,7 +27312,25 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_floating",
+        "title": "Floating ribs (11–12)",
+        "aliases": [
+          "Rib (11th)",
+          "Rib (12th)"
+        ],
+        "type": "Bone",
+        "location": "Lowest two rib pairs.",
+        "relations": "No sternal attachment.",
+        "description": "Floating subset of false ribs.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-f0dde9741d45c13b",
@@ -27104,7 +27413,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-e6eca354657cee28",
@@ -27187,7 +27519,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-264de53064d3937d",
@@ -27270,7 +27625,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-332a510c97250b63",
@@ -27353,7 +27731,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-1348b427afe906a6",
@@ -27436,7 +27837,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-8d23f3be637cc0e9",
@@ -27519,7 +27943,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-dd0fd569c58a85e3",
@@ -27602,7 +28049,30 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_true",
+        "title": "True ribs (1–7)",
+        "aliases": [
+          "Rib (1st)",
+          "Rib (2nd)",
+          "Rib (3rd)",
+          "Rib (4th)",
+          "Rib (5th)",
+          "Rib (6th)",
+          "Rib (7th)"
+        ],
+        "type": "Bone",
+        "location": "Upper seven rib pairs.",
+        "relations": "Each cartilage meets sternum directly.",
+        "description": "True-rib group.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-9c8d4b2fd993ee25",
@@ -27685,7 +28155,26 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_indirect",
+        "title": "Indirectly attached false ribs (8–10)",
+        "aliases": [
+          "Rib (8th)",
+          "Rib (9th)",
+          "Rib (10th)"
+        ],
+        "type": "Bone",
+        "location": "Rib pairs 8–10.",
+        "relations": "Cartilages join those above.",
+        "description": "Indirect sternal attachment.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-b8b85e04abed0910",
@@ -27768,7 +28257,26 @@
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
       "muscleDetails": null,
-      "referenceCard": null
+      "referenceCard": {
+        "id": "ribs_indirect",
+        "title": "Indirectly attached false ribs (8–10)",
+        "aliases": [
+          "Rib (8th)",
+          "Rib (9th)",
+          "Rib (10th)"
+        ],
+        "type": "Bone",
+        "location": "Rib pairs 8–10.",
+        "relations": "Cartilages join those above.",
+        "description": "Indirect sternal attachment.",
+        "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+        "sources": [
+          {
+            "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+            "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+          }
+        ]
+      }
     },
     {
       "id": "structure-cc38659c5ca41f8c",

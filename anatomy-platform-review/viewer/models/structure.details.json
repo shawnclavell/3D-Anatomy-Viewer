@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedDate": "2026-12-09",
-  "scope": "206 references, including 171 authored core BIO201 study entries and 101 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
+  "scope": "214 references, including 179 authored core BIO201 study entries and 106 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -3574,6 +3574,149 @@
         {
           "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_layout",
+      "title": "Thoracic cage: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Chest skeleton.",
+      "relations": "Ribs, sternum and thoracic vertebrae.",
+      "description": "Protects heart and lungs.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_true",
+      "title": "True ribs (1–7)",
+      "aliases": [
+        "Rib (1st)",
+        "Rib (2nd)",
+        "Rib (3rd)",
+        "Rib (4th)",
+        "Rib (5th)",
+        "Rib (6th)",
+        "Rib (7th)"
+      ],
+      "type": "Bone",
+      "location": "Upper seven rib pairs.",
+      "relations": "Each cartilage meets sternum directly.",
+      "description": "True-rib group.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_indirect",
+      "title": "Indirectly attached false ribs (8–10)",
+      "aliases": [
+        "Rib (8th)",
+        "Rib (9th)",
+        "Rib (10th)"
+      ],
+      "type": "Bone",
+      "location": "Rib pairs 8–10.",
+      "relations": "Cartilages join those above.",
+      "description": "Indirect sternal attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_floating",
+      "title": "Floating ribs (11–12)",
+      "aliases": [
+        "Rib (11th)",
+        "Rib (12th)"
+      ],
+      "type": "Bone",
+      "location": "Lowest two rib pairs.",
+      "relations": "No sternal attachment.",
+      "description": "Floating subset of false ribs.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_false",
+      "title": "False ribs: classification (8–12)",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Rib pairs 8–12.",
+      "relations": "Includes indirectly attached and floating ribs.",
+      "description": "No direct cartilage-to-sternum attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_jugular_notch",
+      "title": "Jugular notch of sternum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper manubrial border.",
+      "relations": "Between medial clavicular ends.",
+      "description": "Midline suprasternal notch.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_clavicular_notch",
+      "title": "Clavicular notch of sternum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superolateral manubrium.",
+      "relations": "Articulates with medial clavicle.",
+      "description": "Sternoclavicular joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_xiphoid",
+      "title": "Xiphoid process",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Inferior sternum.",
+      "relations": "Below sternal body.",
+      "description": "Small terminal sternal component.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
         }
       ]
     }
