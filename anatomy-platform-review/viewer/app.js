@@ -80,7 +80,10 @@
   var boneSearch     = document.getElementById("boneSearch");
   var boneCount      = document.getElementById("boneCount");
   var searchStatus   = document.getElementById("searchStatus");
-  setIndexState("loading", "Loading structures… You can type a search now.");
+  setIndexState("loading", "Opening the structure index… You can type now.");
+  var searchStates = new Map();
+  var pendingSelection = null;
+  var sceneReady = false;
   var selectionName  = document.getElementById("selectionName");
   var isolateBtn     = document.getElementById("isolateBtn");
   var ghostBtn       = document.getElementById("ghostBtn");
@@ -252,6 +255,9 @@
   });
 
   function showFatalError(headline, detail) {
+    pendingSelection = null;
+    document.getElementById("modelProgress").hidden = true;
+    document.getElementById("modelPercent").textContent = "";
     setIndexState("unavailable", "Structure search unavailable. Reload the page to try again.");
     resetBtn.disabled = true;
     downloadViewBtn.disabled = true;
@@ -271,8 +277,13 @@
     modelTitle.textContent = cfg.label || "Untitled Specimen";
     var hasMuscles = cfg.structureMembership && Object.keys(cfg.structureMembership).some(function (name) { return cfg.structureMembership[name] === "muscles"; });
     document.getElementById("muscleInformationCoverage").hidden = !hasMuscles;
-    if (hasMuscles) loadMuscleInformation();
-    if (document.documentElement.dataset.referenceCards === "review") loadReferenceInformation();
+    if (hasMuscles) {
+      var options = document.getElementById("muscleInformationCoverage").closest("details");
+      if (options) options.addEventListener("toggle", function () {
+        if (options.open) loadMuscleInformation();
+      });
+      if (!options || options.open) loadMuscleInformation();
+    }
     document.title = cfg.label ? cfg.label + " — Anatomy Viewer" : "Anatomy Viewer";
 
     viewer.setAttribute("alt", cfg.alt || (cfg.label || "Anatomy") + ": interactive 3D anatomy specimen. Select named structures using the structure index; use Text study & help for available descriptions.");
@@ -310,10 +321,15 @@
     }
 
     viewer.addEventListener("load", onModelLoaded, { once: true });
-    viewer.addEventListener("error", onModelError, { once: true });
-
-    if (cfg.preloadModel) viewer.setAttribute("loading", "eager");
-    viewer.src = cfg.glb;
+    window.loadAnatomyModel(viewer, cfg, onModelError);
+    // The config already names every material on grouped models. Keep these
+    // lightweight search records separate from the live WebGL materials.
+    var names = cfg.searchNames || Object.keys(cfg.structureMembership || {});
+    if (names.length) {
+      buildBoneList(names.map(function (name) { return {name:name}; }));
+      setIndexState("ready", "");
+      filterStructureList();
+    }
 
     buildPresetList(cfg.cameraPresets || []);
     buildHotspots(cfg.hotspots || []);
@@ -508,7 +524,14 @@
         document.getElementById("modelReviewNote").textContent += " Surface selection adapter unavailable; use the structure index.";
       }
     }
-    buildBoneList();
+    sceneReady = true;
+    // Reuse the same buttons to preserve focus when the model arrives.
+    if (!searchStates.size || searchStates.size !== materialStates.length ||
+        materialStates.some(function (state) { return !searchStates.has(state.name); })) {
+      buildBoneList(materialStates);
+    } else {
+      materialStates.forEach(function (state) { searchStates.set(state.name, state); });
+    }
     if (boneList.querySelector("button")) {
       setIndexState("ready", "");
     } else {
@@ -525,6 +548,22 @@
     loadingOverlay.classList.add("is-hidden");
     if (window.AnatomyAccessibility) window.AnatomyAccessibility.loaded();
     visibilityChanged();
+    if (pendingSelection) {
+      var pending = pendingSelection;
+      pendingSelection = null;
+      var target = findState(pending.name);
+      if (target && isIndexedStructure(target)) {
+        selectIndexedStructure(target, pending.additive);
+        // The platform link can fire while the camera picker is still disabled.
+        var query = new URLSearchParams(location.search);
+        if (query.get("structure") === pending.name && query.has("view")) {
+          var index = (config.cameraPresets || []).findIndex(function (preset) {
+            return preset.name === query.get("view");
+          });
+          if (index >= 0) presetList.querySelectorAll(".preset-btn")[index].click();
+        }
+      } else searchStatus.textContent = "That structure is unavailable on this model.";
+    }
   }
 
   function onModelError() {
@@ -1274,6 +1313,7 @@
   }
 
   var referenceInformation = null;
+  var referenceLoading = false;
   var referenceInformationFailed = false;
 
   function referenceKey(label) {
@@ -1281,6 +1321,8 @@
   }
 
   function loadReferenceInformation() {
+    if (referenceInformation || referenceInformationFailed || referenceLoading) return;
+    referenceLoading = true;
     fetch("models/structure.details.json?v=20261209-study18").then(function (response) {
       if (!response.ok) throw new Error("Reference descriptions unavailable");
       return response.json();
@@ -1293,7 +1335,7 @@
     }).catch(function () {
       referenceInformationFailed = true;
       updateMuscleDetails(selectedName);
-    });
+    }).finally(function () { referenceLoading = false; });
   }
 
   function updateMuscleDetails(name) {
@@ -1310,6 +1352,7 @@
     if (closeUpButton) closeUpButton.hidden = true;
     if (panel.hidden) return;
     if (muscle) loadMuscleInformation();
+    else if (referencePreview) loadReferenceInformation();
     var entry = muscle ? muscleDetailsData && muscleDetailsData[name]
       : referenceInformation && referenceInformation[referenceKey(prettifyName(name))];
     if (closeUpButton) {
@@ -1716,6 +1759,11 @@
   function selectIndexedStructure(state, additive) {
     additive = additive || keepSelections;
     if (markupModeOn || hiddenStructures.has(state.name)) return;
+    if (!sceneReady) {
+      pendingSelection = {name:state.name, additive:additive};
+      searchStatus.textContent = prettifyName(state.name) + " will open when the model is ready. Edit the search to cancel.";
+      return;
+    }
     var group = structureGroupId(state);
     var revealed = layerVisibility[group] === false;
     if (revealed) {
@@ -1744,10 +1792,12 @@
     }
   }
 
-  function buildBoneList() {
+  function buildBoneList(states) {
     boneList.innerHTML = "";
+    searchStates.clear();
+    states.forEach(function (state) { searchStates.set(state.name, state); });
 
-    if (!materialStates.length) {
+    if (!states.length) {
       boneList.innerHTML =
         '<li class="empty-note">No materials found in this model, so click-to-select is unavailable.</li>';
       boneCount.textContent = "";
@@ -1755,13 +1805,14 @@
       return;
     }
 
-    var indexed = materialStates.filter(isIndexedStructure);
+    var indexed = states.filter(isIndexedStructure);
     boneCount.textContent = "(" + indexed.length + ")";
 
     var sorted = indexed.slice().sort(function (a, b) {
       return prettifyName(a.name).localeCompare(prettifyName(b.name));
     });
 
+    var rows = document.createDocumentFragment();
     sorted.forEach(function (state) {
       var li = document.createElement("li");
       var btn = document.createElement("button");
@@ -1771,12 +1822,12 @@
       btn.setAttribute("aria-pressed", "false");
       btn.textContent = prettifyName(state.name);
       btn.addEventListener("click", function (event) {
-        selectIndexedStructure(state, event.ctrlKey);
+        selectIndexedStructure(searchStates.get(state.name), event.ctrlKey);
       });
       btn.addEventListener("keydown", function (event) {
         if (event.ctrlKey && (event.key === "Enter" || event.key === " ")) {
           event.preventDefault();
-          selectIndexedStructure(state, true);
+          selectIndexedStructure(searchStates.get(state.name), true);
         }
       });
       li.appendChild(btn);
@@ -1784,8 +1835,9 @@
       layerNote.className = "empty-note";
       layerNote.hidden = true;
       li.appendChild(layerNote);
-      boneList.appendChild(li);
+      rows.appendChild(li);
     });
+    boneList.appendChild(rows);
   }
 
   function markBoneListActive(name) {
@@ -1804,7 +1856,7 @@
     boneList.dataset.indexState = state;
     boneList.setAttribute("aria-busy", String(state === "loading"));
     boneCount.textContent = "";
-    searchStatus.classList.toggle("visually-hidden", state === "ready");
+    searchStatus.classList.toggle("visually-hidden", state === "ready" && sceneReady);
     searchStatus.textContent = message;
   }
 
@@ -1817,8 +1869,9 @@
     Array.prototype.forEach.call(boneList.children, function (li) {
       var btn = li.querySelector(".bone-btn");
       if (!btn) return;
-      btn.dataset.dissectionHidden = String(hiddenStructures.has(btn.dataset.mat));
-      var state = findState(btn.dataset.mat);
+      var hidden = String(hiddenStructures.has(btn.dataset.mat));
+      if (btn.dataset.dissectionHidden !== hidden) btn.dataset.dissectionHidden = hidden;
+      var state = searchStates.get(btn.dataset.mat);
       var group = state && structureGroupId(state);
       var layerHidden = layerVisibility[group] === false;
       var layer = layerHidden && config.structureGroups.find(function (entry) { return entry.id === group; });
@@ -1839,9 +1892,17 @@
     });
 
     boneCount.textContent = "(" + shown + ")";
-    searchStatus.textContent = shown + " matching structures" + (q ? " for " + boneSearch.value.trim() : "") + ".";
+    if (!pendingSelection || sceneReady) {
+      searchStatus.textContent = shown + " matching structures" + (q ? " for " + boneSearch.value.trim() : "") + "." +
+        (sceneReady ? "" : " Choose a result to open it when the model is ready.");
+    }
   }
-  boneSearch.addEventListener("input", filterStructureList);
+  function cancelPendingSelection() {
+    pendingSelection = null;
+    filterStructureList();
+  }
+  boneSearch.addEventListener("input", cancelPendingSelection);
+  document.addEventListener("anatomy-cancel-pending", cancelPendingSelection);
   document.getElementById("muscleInformationOnly").addEventListener("change", filterStructureList);
 
   /* ------------------------------------------------- Click-to-select logic

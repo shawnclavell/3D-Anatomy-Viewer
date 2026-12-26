@@ -1,13 +1,1 @@
-{
-  "label": "Colored Skull",
-  "glb": "assets/overview-colored-skull.glb",
-
-  "cameraPresets": [
-    { "name": "Anterior", "orbit": "0deg 90deg 0.68m", "target": "0m 1.60m 0m" },
-    { "name": "Posterior", "orbit": "180deg 90deg 0.68m", "target": "0m 1.60m 0m" },
-    { "name": "Left Lateral", "orbit": "90deg 90deg 0.75m", "target": "0m 1.60m 0m" },
-    { "name": "Right Lateral", "orbit": "-90deg 90deg 0.75m", "target": "0m 1.60m 0m" }
-  ],
-
-  "hotspots": []
-}
+{"label":"Colored Skull","glb":"assets/overview-colored-skull.glb","cameraPresets":[{"name":"Anterior","orbit":"0deg 90deg 0.68m","target":"0m 1.60m 0m"},{"name":"Posterior","orbit":"180deg 90deg 0.68m","target":"0m 1.60m 0m"},{"name":"Left Lateral","orbit":"90deg 90deg 0.75m","target":"0m 1.60m 0m"},{"name":"Right Lateral","orbit":"-90deg 90deg 0.75m","target":"0m 1.60m 0m"}],"hotspots":[],"searchNames":["Ethmoid Bone","Frontal bone","Mandible bone","Occipital bone","Parietal bone.l","Parietal bone.r","Sphenoid bone","Vomer","Inferior nasal concha bone.l","Inferior nasal concha bone.r","Lacrimal bone.l","Lacrimal bone.r","Lower canine.l","Lower canine.r","Lower first molar tooth.l","Lower first molar tooth.r","Lower first premolar.l","Lower first premolar.r","Lower lateral incisor.l","Lower lateral incisor.r","Lower medial incisor.l","Lower medial incisor.r","Lower second molar tooth.l","Lower second molar tooth.r","Lower second premolar.l","Lower second premolar.r","Maxilla bone.l","Maxilla bone.r","Nasal bone.l","Nasal bone.r","Palatine bone.l","Palatine bone.r","Temporal bone.l","Temporal bone.r","Upper canine.l","Upper canine.r","Upper first molar tooth.l","Upper first molar tooth.r","Upper first premolar.l","Upper first premolar.r","Upper lateral incisor.l","Upper lateral incisor.r","Upper medial incisor.l","Upper medial incisor.r","Upper second molar tooth.l","Upper second molar tooth.r","Upper second premolar.l","Upper second premolar.r","Zygomatic bone.l","Zygomatic bone.r"],"transfer":{"url":"assets/overview-colored-skull.fe96275faa40adceac5b.bin","bytes":1368197,"originalBytes":1503368}}

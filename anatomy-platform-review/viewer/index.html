@@ -256,7 +256,9 @@
 
     <div id="loadingOverlay" role="status" aria-live="polite">
       <div class="spinner"></div>
-      <span id="loadingText">Loading specimen&hellip;</span>
+      <span id="loadingText">Opening model&hellip;</span>
+      <progress id="modelProgress" aria-live="off" aria-label="Model download" max="100" hidden></progress>
+      <span id="modelPercent" aria-hidden="true"></span>
     </div>
     </div>
     <div class="stage__hint" id="stageHint">Click any bone to select it</div>
@@ -267,8 +269,9 @@
 
 <link rel="stylesheet" href="layered-controls.css?v=4">
 <script src="mesh-visibility.js?v=2"></script>
-<script src="accessibility.js?v=22"></script>
-<script src="app.js?v=20261209-study18-search51-groups1"></script>
+<script src="accessibility.js?v=23"></script>
+<script src="model-transfer.js?v=2"></script>
+<script src="app.js?v=20261209-study18-perf52-groups1"></script>
 <script src="sidebar-layout.js?v=8"></script>
 <script src="layered-controls.js?v=5"></script>
 <script src="mobile-layout.js?v=3"></script>

@@ -327,6 +327,11 @@
       });
       button.addEventListener("click", function (event) {
         source.dispatchEvent(new MouseEvent("click", { bubbles: true, ctrlKey: event.ctrlKey }));
+        if (!modelLoaded) {
+          count.textContent = document.getElementById("searchStatus").textContent;
+          announce(count.textContent);
+          return;
+        }
         list.querySelectorAll("button[data-study-key]").forEach(function (b) {
           var key = b.getAttribute("data-study-key").slice("structure:".length);
           var original = Array.prototype.find.call(document.querySelectorAll("#boneList button"), function (item) { return item.dataset.mat === key; });
@@ -392,6 +397,7 @@
     if (studyReturnFocus && studyReturnFocus.isConnected) studyReturnFocus.focus();
   });
   search.addEventListener("input", function () {
+    if (!modelLoaded) document.dispatchEvent(new Event("anatomy-cancel-pending"));
     window.clearTimeout(searchTimer);
     searchTimer = window.setTimeout(function () {
       searchTimer = null;
