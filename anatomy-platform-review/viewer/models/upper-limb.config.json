@@ -3,7 +3,7 @@
   "alt": "Interactive anterior view of the left and right upper-limb skeletons, including the pectoral girdles and hand bones",
   "glb": "assets/overview-upper-limb.glb?v=1",
   "defaultPreset": 0,
-  "annotationScope": "Right shoulder, elbow, wrist, and hand: major bone landmarks plus selected muscle origins and insertions",
+  "annotationScope": "Right shoulder, arm, elbow, forearm, wrist, and hand: major bone landmarks plus selected muscle origins and insertions",
   "annotationSources": [
     {
       "title": "OpenStax Anatomy and Physiology 2e — Muscles of the Pectoral Girdle and Upper Limbs",
@@ -28,6 +28,18 @@
     {
       "title": "NCBI Bookshelf — Forearm muscles and distal attachment sites",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK536975/"
+    },
+    {
+      "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+    },
+    {
+      "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+    },
+    {
+      "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
     }
   ],
 
@@ -408,6 +420,150 @@
       "description": "Insertion on the dorsal base of the fifth metacarpal.",
       "position": "-0.246 0.833 0.016",
       "normal": "0.081 0.228 -0.970"
+    },
+    {
+      "id": "landmark-right-suprascapular-notch",
+      "type": "landmark",
+      "label": "Suprascapular notch (right)",
+      "description": "This notch in the upper edge of the scapula provides a path for the suprascapular nerve.",
+      "position": "-0.11572082 1.38789690 -0.05180321",
+      "normal": "-0.11414000 0.94998217 -0.29069912"
+    },
+    {
+      "id": "landmark-right-scapular-medial-border",
+      "type": "landmark",
+      "label": "Vertebral (medial) border of scapula (right)",
+      "description": "Muscles attach along the edge of the scapula nearest the spine.",
+      "position": "-0.06188079 1.33638394 -0.10865208",
+      "normal": "0.41962764 0.20790480 -0.88356566"
+    },
+    {
+      "id": "landmark-right-scapular-superior-angle",
+      "type": "landmark",
+      "label": "Superior angle of scapula (right)",
+      "description": "This is the upper inner corner of the scapula.",
+      "position": "-0.08046914 1.40916800 -0.08233716",
+      "normal": "0.24623081 0.96516508 -0.08846861"
+    },
+    {
+      "id": "landmark-right-subscapular-fossa",
+      "type": "landmark",
+      "label": "Subscapular fossa (right)",
+      "description": "The subscapularis muscle begins on this front surface of the scapula.",
+      "position": "-0.09039667 1.33344150 -0.09528683",
+      "normal": "0.43587345 -0.26530385 0.86001641"
+    },
+    {
+      "id": "landmark-right-scapular-lateral-border",
+      "type": "landmark",
+      "label": "Axillary (lateral) border of scapula (right)",
+      "description": "This edge runs from the armpit side of the scapula toward its inferior angle.",
+      "position": "-0.12431182 1.31060433 -0.08300210",
+      "normal": "-0.84951115 -0.52745581 -0.01100943"
+    },
+    {
+      "id": "landmark-right-clavicular-acromial-end",
+      "type": "landmark",
+      "label": "Acromial (lateral) end of clavicle (right)",
+      "description": "The outer end of the clavicle forms part of the acromioclavicular joint.",
+      "position": "-0.14931360 1.41611969 -0.04025225",
+      "normal": "-0.98812199 -0.06622225 -0.13867088"
+    },
+    {
+      "id": "landmark-right-clavicular-sternal-end",
+      "type": "landmark",
+      "label": "Sternal (medial) end of clavicle (right)",
+      "description": "The inner end of the clavicle forms part of the sternoclavicular joint.",
+      "position": "-0.01165846 1.39818156 0.03152950",
+      "normal": "0.86800772 -0.00926359 0.49646428"
+    },
+    {
+      "id": "landmark-right-humeral-head",
+      "type": "landmark",
+      "label": "Head of humerus (right)",
+      "description": "This rounded surface at the upper end of the humerus meets the glenoid cavity.",
+      "position": "-0.14690125 1.39072967 -0.02885008",
+      "normal": "0.91752887 0.39236549 0.06473046"
+    },
+    {
+      "id": "landmark-right-humeral-anatomical-neck",
+      "type": "landmark",
+      "label": "Anatomical neck of humerus (right)",
+      "description": "This margin lies just below the joint surface of the humeral head.",
+      "position": "-0.15550000 1.37400000 -0.01843247",
+      "normal": "-0.04736227 -0.72040596 0.69193357"
+    },
+    {
+      "id": "landmark-right-humeral-surgical-neck",
+      "type": "landmark",
+      "label": "Surgical neck of humerus (right)",
+      "description": "The region below the humeral tubercles is a common fracture site.",
+      "position": "-0.19492705 1.35508788 -0.02277103",
+      "normal": "-0.88562989 0.08557392 0.45643923"
+    },
+    {
+      "id": "landmark-right-intertubercular-groove",
+      "type": "landmark",
+      "label": "Intertubercular groove of humerus (right)",
+      "description": "A tendon passes through this groove between the humeral tubercles.",
+      "position": "-0.18116204 1.38608313 -0.01647257",
+      "normal": "0.10777555 -0.22523496 0.96832514"
+    },
+    {
+      "id": "landmark-right-deltoid-tuberosity",
+      "type": "landmark",
+      "label": "Deltoid tuberosity of humerus (right)",
+      "description": "The deltoid attaches to this rough area on the outer side of the humeral shaft.",
+      "position": "-0.21175738 1.26269531 -0.03066993",
+      "normal": "-0.93698645 0.05017232 0.34574455"
+    },
+    {
+      "id": "landmark-right-humeral-olecranon-fossa",
+      "type": "landmark",
+      "label": "Olecranon fossa of humerus (right)",
+      "description": "This hollow at the back of the lower humerus accommodates the olecranon as the elbow straightens.",
+      "position": "-0.21673286 1.11835337 -0.04381539",
+      "normal": "0.13836461 0.09248324 -0.98605382"
+    },
+    {
+      "id": "landmark-right-humeral-coronoid-fossa",
+      "type": "landmark",
+      "label": "Coronoid fossa of humerus (right)",
+      "description": "This hollow at the front of the lower humerus receives the coronoid process as the elbow bends.",
+      "position": "-0.21511309 1.11654639 -0.03852365",
+      "normal": "-0.23118572 0.10168888 0.96758074"
+    },
+    {
+      "id": "landmark-right-radial-neck",
+      "type": "landmark",
+      "label": "Neck of radius (right)",
+      "description": "The radius narrows just below its head.",
+      "position": "-0.24582905 1.08396590 -0.03209623",
+      "normal": "-0.91180670 -0.13536628 0.38766527"
+    },
+    {
+      "id": "landmark-right-radial-shaft",
+      "type": "landmark",
+      "label": "Shaft of radius (right)",
+      "description": "Muscles attach along the middle part of the radius.",
+      "position": "-0.25866741 0.97724754 -0.01389638",
+      "normal": "0.05684561 0.12280541 0.99080139"
+    },
+    {
+      "id": "landmark-right-ulnar-trochlear-notch",
+      "type": "landmark",
+      "label": "Trochlear notch of ulna (right)",
+      "description": "This curved surface on the front of the upper ulna receives the trochlea of the humerus.",
+      "position": "-0.21399689 1.10438168 -0.04930167",
+      "normal": "0.05034297 0.02183295 0.99849331"
+    },
+    {
+      "id": "landmark-right-ulnar-head",
+      "type": "landmark",
+      "label": "Head of ulna (right)",
+      "description": "This rounded joint surface lies at the lower end of the ulna.",
+      "position": "-0.24214919 0.86728144 0.01492776",
+      "normal": "0.78507942 -0.01102328 0.61929691"
     }
   ]
 }

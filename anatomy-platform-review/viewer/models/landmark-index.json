@@ -1,0 +1,2053 @@
+{
+ "pins": [
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-iliac-crest",
+   "label": "Iliac crest (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-asis",
+   "label": "Anterior superior iliac spine (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-aiis",
+   "label": "Anterior inferior iliac spine (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-acetabular-rim",
+   "label": "Acetabulum (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-ischial-tuberosity",
+   "label": "Ischial tuberosity (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-femoral-neck",
+   "label": "Neck of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-greater-trochanter",
+   "label": "Greater trochanter of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-lesser-trochanter",
+   "label": "Lesser trochanter of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-gluteus-minimus",
+   "label": "Anterior facet of greater trochanter (Gluteus minimus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-gluteus-medius",
+   "label": "Lateral and superoposterior facets of greater trochanter (Gluteus medius)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-iliopsoas",
+   "label": "Lesser trochanter (Iliopsoas)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-gluteus-maximus",
+   "label": "Gluteal tuberosity (Gluteus maximus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-medial-femoral-epicondyle",
+   "label": "Medial epicondyle of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-lateral-femoral-epicondyle",
+   "label": "Lateral epicondyle of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-medial-femoral-condyle",
+   "label": "Medial condyle of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-lateral-femoral-condyle",
+   "label": "Lateral condyle of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-patella-base",
+   "label": "Base of patella (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-patella-apex",
+   "label": "Apex of patella (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-lateral-tibial-condyle",
+   "label": "Lateral condyle of tibia (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-medial-tibial-condyle",
+   "label": "Medial condyle of tibia (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-tibial-tuberosity",
+   "label": "Tibial tuberosity (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-fibular-head",
+   "label": "Head of fibula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-quadriceps-femoris",
+   "label": "Base of patella (Quadriceps femoris)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-pes-anserinus",
+   "label": "Pes anserinus on anteromedial proximal tibia (Sartorius, gracilis, and semitendinosus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-semimembranosus",
+   "label": "Posterior medial tibial condyle (Semimembranosus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-biceps-femoris",
+   "label": "Head of fibula (Biceps femoris)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-medial-malleolus",
+   "label": "Medial malleolus of tibia (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-lateral-malleolus",
+   "label": "Lateral malleolus of fibula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-talar-trochlea",
+   "label": "Trochlea (dome) of talus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-talar-head",
+   "label": "Head of talus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-calcaneal-tuberosity",
+   "label": "Calcaneal tuberosity (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-sustentaculum-tali",
+   "label": "Sustentaculum tali (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-navicular-tuberosity",
+   "label": "Navicular tuberosity (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-fifth-metatarsal-tuberosity",
+   "label": "Tuberosity of fifth metatarsal (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-triceps-surae",
+   "label": "Posterior calcaneus via calcaneal tendon (Gastrocnemius and soleus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-tibialis-posterior",
+   "label": "Navicular tuberosity (Tibialis posterior)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-tibialis-anterior",
+   "label": "Medial cuneiform and base of first metatarsal (Tibialis anterior)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "insertion-right-fibularis-brevis",
+   "label": "Tuberosity at base of fifth metatarsal (Fibularis brevis)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-psis",
+   "label": "Posterior superior iliac spine (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-piis",
+   "label": "Posterior inferior iliac spine (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-iliac-fossa",
+   "label": "Iliac fossa (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-greater-sciatic-notch",
+   "label": "Greater sciatic notch (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-ischial-spine",
+   "label": "Ischial spine (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-lesser-sciatic-notch",
+   "label": "Lesser sciatic notch (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-pubic-symphysis",
+   "label": "Pubic symphysis",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-obturator-foramen",
+   "label": "Obturator foramen (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-femoral-head",
+   "label": "Head of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-femoral-shaft",
+   "label": "Shaft of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-linea-aspera",
+   "label": "Linea aspera of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-intercondylar-fossa",
+   "label": "Intercondylar fossa of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-patellar-surface",
+   "label": "Patellar surface of femur (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-intercondylar-eminence",
+   "label": "Intercondylar eminence of tibia (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-tibial-shaft",
+   "label": "Shaft of tibia (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-tibial-anterior-border",
+   "label": "Anterior border of tibia (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "lower-limb",
+   "modelLabel": "Lower Limbs",
+   "id": "landmark-right-fibular-shaft",
+   "label": "Shaft of fibula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "regions",
+   "modelLabel": "Body Regions & Anatomical Terms",
+   "id": "region-acromial",
+   "label": "Acromial region (point of shoulder) (right)",
+   "kind": "Region note"
+  },
+  {
+   "model": "regions",
+   "modelLabel": "Body Regions & Anatomical Terms",
+   "id": "region-axillary",
+   "label": "Axillary region (armpit) (right)",
+   "kind": "Region note"
+  },
+  {
+   "model": "regions",
+   "modelLabel": "Body Regions & Anatomical Terms",
+   "id": "region-pollex",
+   "label": "Pollex (thumb) (right)",
+   "kind": "Region note"
+  },
+  {
+   "model": "regions",
+   "modelLabel": "Body Regions & Anatomical Terms",
+   "id": "region-hallux",
+   "label": "Hallux (great toe) (right)",
+   "kind": "Region note"
+  },
+  {
+   "model": "regions",
+   "modelLabel": "Body Regions & Anatomical Terms",
+   "id": "region-fibular",
+   "label": "Fibular (peroneal) region (lateral leg) (right)",
+   "kind": "Region note"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-foramen-magnum",
+   "label": "Foramen magnum",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-occipital-condyle",
+   "label": "Occipital condyle (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-occipital-condyle",
+   "label": "Occipital condyle (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-foramen-ovale",
+   "label": "Foramen ovale (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-foramen-ovale",
+   "label": "Foramen ovale (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-foramen-spinosum",
+   "label": "Foramen spinosum (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-foramen-spinosum",
+   "label": "Foramen spinosum (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-palatine-process-maxilla",
+   "label": "Palatine process of maxilla",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-horizontal-plate-palatine",
+   "label": "Horizontal plate of palatine bone",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-vomer",
+   "label": "Vomer",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-mastoid-process",
+   "label": "Mastoid process (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-styloid-process",
+   "label": "Styloid process (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-external-acoustic-meatus",
+   "label": "External acoustic meatus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-mandibular-fossa",
+   "label": "Mandibular fossa (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-stylomastoid-foramen",
+   "label": "Stylomastoid foramen (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-carotid-canal-entrance",
+   "label": "Carotid canal entrance (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-right-jugular-foramen",
+   "label": "Jugular foramen (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-mastoid-process",
+   "label": "Mastoid process (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-styloid-process",
+   "label": "Styloid process (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-external-acoustic-meatus",
+   "label": "External acoustic meatus (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-mandibular-fossa",
+   "label": "Mandibular fossa (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-stylomastoid-foramen",
+   "label": "Stylomastoid foramen (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-carotid-canal-entrance",
+   "label": "Carotid canal entrance (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "skull-base",
+   "modelLabel": "Base of Skull",
+   "id": "landmark-left-jugular-foramen",
+   "label": "Jugular foramen (left)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-acromion",
+   "label": "Acromion (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-coracoid",
+   "label": "Coracoid process (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-glenoid",
+   "label": "Glenoid cavity (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-inferior-angle",
+   "label": "Inferior angle of scapula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-greater-tubercle",
+   "label": "Greater tubercle of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-lesser-tubercle",
+   "label": "Lesser tubercle of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-scapular-spine",
+   "label": "Spine of scapula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-supraspinous-fossa",
+   "label": "Supraspinous fossa (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-infraspinous-fossa",
+   "label": "Infraspinous fossa (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "origin-right-subscapularis",
+   "label": "Subscapular fossa (Subscapularis)",
+   "kind": "Muscle origin"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "origin-right-supraspinatus",
+   "label": "Supraspinous fossa (Supraspinatus)",
+   "kind": "Muscle origin"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "origin-right-infraspinatus",
+   "label": "Infraspinous fossa (Infraspinatus)",
+   "kind": "Muscle origin"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "origin-right-teres-minor",
+   "label": "Lateral border of scapula (Teres minor)",
+   "kind": "Muscle origin"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "origin-right-deltoid-acromial",
+   "label": "Acromion — acromial part (Deltoid)",
+   "kind": "Muscle origin"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-supraspinatus",
+   "label": "Superior facet of greater tubercle (Supraspinatus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-infraspinatus",
+   "label": "Middle facet of greater tubercle (Infraspinatus)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-teres-minor",
+   "label": "Inferior facet of greater tubercle (Teres minor)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-subscapularis",
+   "label": "Lesser tubercle (Subscapularis)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-deltoid",
+   "label": "Deltoid tuberosity (Deltoid)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-lateral-epicondyle",
+   "label": "Lateral epicondyle of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-medial-epicondyle",
+   "label": "Medial epicondyle of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-capitulum",
+   "label": "Capitulum of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-trochlea",
+   "label": "Trochlea of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-olecranon",
+   "label": "Olecranon (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-coronoid-process",
+   "label": "Coronoid process of ulna (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-radial-head",
+   "label": "Head of radius (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-radial-tuberosity",
+   "label": "Radial tuberosity (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "origin-right-brachioradialis",
+   "label": "Lateral supracondylar ridge (Brachioradialis)",
+   "kind": "Muscle origin"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-biceps-brachii",
+   "label": "Radial tuberosity (Biceps brachii)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-brachialis",
+   "label": "Coronoid process and ulnar tuberosity (Brachialis)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-triceps-brachii",
+   "label": "Olecranon (Triceps brachii)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-ulnar-styloid",
+   "label": "Styloid process of ulna (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-radial-styloid",
+   "label": "Styloid process of radius (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-dorsal-tubercle-radius",
+   "label": "Dorsal tubercle of radius (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-capitate",
+   "label": "Capitate (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-pisiform",
+   "label": "Pisiform (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-hook-hamate",
+   "label": "Hook of hamate (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-scaphoid-tubercle",
+   "label": "Tubercle of scaphoid (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-trapezium-tubercle",
+   "label": "Tubercle of trapezium (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-brachioradialis",
+   "label": "Lateral distal radius near the styloid process (Brachioradialis)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-flexor-carpi-radialis",
+   "label": "Base of second metacarpal (Flexor carpi radialis)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-flexor-carpi-ulnaris",
+   "label": "Pisiform (Flexor carpi ulnaris)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "insertion-right-extensor-carpi-ulnaris",
+   "label": "Dorsal base of fifth metacarpal (Extensor carpi ulnaris)",
+   "kind": "Muscle insertion"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-suprascapular-notch",
+   "label": "Suprascapular notch (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-scapular-medial-border",
+   "label": "Vertebral (medial) border of scapula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-scapular-superior-angle",
+   "label": "Superior angle of scapula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-subscapular-fossa",
+   "label": "Subscapular fossa (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-scapular-lateral-border",
+   "label": "Axillary (lateral) border of scapula (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-clavicular-acromial-end",
+   "label": "Acromial (lateral) end of clavicle (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-clavicular-sternal-end",
+   "label": "Sternal (medial) end of clavicle (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-humeral-head",
+   "label": "Head of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-humeral-anatomical-neck",
+   "label": "Anatomical neck of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-humeral-surgical-neck",
+   "label": "Surgical neck of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-intertubercular-groove",
+   "label": "Intertubercular groove of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-deltoid-tuberosity",
+   "label": "Deltoid tuberosity of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-humeral-olecranon-fossa",
+   "label": "Olecranon fossa of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-humeral-coronoid-fossa",
+   "label": "Coronoid fossa of humerus (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-radial-neck",
+   "label": "Neck of radius (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-radial-shaft",
+   "label": "Shaft of radius (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-ulnar-trochlear-notch",
+   "label": "Trochlear notch of ulna (right)",
+   "kind": "Bone landmark"
+  },
+  {
+   "model": "upper-limb",
+   "modelLabel": "Upper Limbs",
+   "id": "landmark-right-ulnar-head",
+   "label": "Head of ulna (right)",
+   "kind": "Bone landmark"
+  }
+ ],
+ "references": [
+  {
+   "id": "atlas_c1",
+   "title": "Atlas (C1)"
+  },
+  {
+   "id": "axis_c2",
+   "title": "Axis (C2)"
+  },
+  {
+   "id": "cervical_vertebrae",
+   "title": "Cervical vertebrae (C3–C7)"
+  },
+  {
+   "id": "thoracic_vertebrae",
+   "title": "Thoracic vertebrae (T1–T12)"
+  },
+  {
+   "id": "lumbar_vertebrae",
+   "title": "Lumbar vertebrae (L1–L5)"
+  },
+  {
+   "id": "sacrum",
+   "title": "Sacrum"
+  },
+  {
+   "id": "coccyx",
+   "title": "Coccyx"
+  },
+  {
+   "id": "sternal_manubrium",
+   "title": "Manubrium of sternum"
+  },
+  {
+   "id": "sternal_body",
+   "title": "Body of sternum"
+  },
+  {
+   "id": "midbrain",
+   "title": "Midbrain"
+  },
+  {
+   "id": "pons",
+   "title": "Pons"
+  },
+  {
+   "id": "medulla_oblongata",
+   "title": "Medulla oblongata"
+  },
+  {
+   "id": "thalamus",
+   "title": "Thalamus"
+  },
+  {
+   "id": "corpus_callosum",
+   "title": "Corpus callosum"
+  },
+  {
+   "id": "cranial_i",
+   "title": "Olfactory nerve (I)"
+  },
+  {
+   "id": "cranial_ii",
+   "title": "Optic nerve (II)"
+  },
+  {
+   "id": "cranial_iii",
+   "title": "Oculomotor nerve (III)"
+  },
+  {
+   "id": "cranial_iv",
+   "title": "Trochlear nerve (IV)"
+  },
+  {
+   "id": "cranial_v",
+   "title": "Trigeminal nerve (V)"
+  },
+  {
+   "id": "cranial_vi",
+   "title": "Abducens nerve (VI)"
+  },
+  {
+   "id": "cranial_vii",
+   "title": "Facial nerve (VII)"
+  },
+  {
+   "id": "cranial_viii",
+   "title": "Vestibulocochlear nerve (VIII)"
+  },
+  {
+   "id": "cranial_ix",
+   "title": "Glossopharyngeal nerve (IX)"
+  },
+  {
+   "id": "cranial_x",
+   "title": "Vagus nerve (X)"
+  },
+  {
+   "id": "cranial_xi",
+   "title": "Accessory nerve (XI)"
+  },
+  {
+   "id": "cranial_xii",
+   "title": "Hypoglossal nerve (XII)"
+  },
+  {
+   "id": "lateral_ventricle",
+   "title": "Lateral ventricle"
+  },
+  {
+   "id": "third_ventricle",
+   "title": "Third ventricle"
+  },
+  {
+   "id": "fourth_ventricle",
+   "title": "Fourth ventricle"
+  },
+  {
+   "id": "cerebral_aqueduct",
+   "title": "Cerebral aqueduct"
+  },
+  {
+   "id": "choroid_plexus",
+   "title": "Choroid plexus"
+  },
+  {
+   "id": "central_canal",
+   "title": "Central canal"
+  },
+  {
+   "id": "anterior_spinal_horn",
+   "title": "Anterior horn of spinal cord"
+  },
+  {
+   "id": "posterior_spinal_horn",
+   "title": "Posterior horn of spinal cord"
+  },
+  {
+   "id": "spinal_white_matter",
+   "title": "White matter of spinal cord"
+  },
+  {
+   "id": "cauda_equina",
+   "title": "Cauda equina"
+  },
+  {
+   "id": "spinal_dura",
+   "title": "Spinal dura"
+  },
+  {
+   "id": "falx_cerebri",
+   "title": "Falx cerebri"
+  },
+  {
+   "id": "tentorium_cerebelli",
+   "title": "Tentorium cerebelli"
+  },
+  {
+   "id": "meninges_overview",
+   "title": "Meninges: three-layer overview"
+  },
+  {
+   "id": "subarachnoid_space",
+   "title": "Subarachnoid space"
+  },
+  {
+   "id": "spinal_gray_horns",
+   "title": "Spinal gray-matter horns"
+  },
+  {
+   "id": "caudate_nucleus",
+   "title": "Caudate nucleus"
+  },
+  {
+   "id": "putamen",
+   "title": "Putamen"
+  },
+  {
+   "id": "globus_pallidus",
+   "title": "Globus pallidus"
+  },
+  {
+   "id": "cerebral_white_matter",
+   "title": "Cerebral white matter"
+  },
+  {
+   "id": "basal_nuclei_overview",
+   "title": "Basal nuclei: group overview"
+  },
+  {
+   "id": "internal_capsule",
+   "title": "Internal capsule"
+  },
+  {
+   "id": "cerebrum_overview",
+   "title": "Cerebrum: hemispheres and cortex"
+  },
+  {
+   "id": "frontal_lobe",
+   "title": "Frontal lobe"
+  },
+  {
+   "id": "parietal_lobe",
+   "title": "Parietal lobe"
+  },
+  {
+   "id": "temporal_lobe",
+   "title": "Temporal lobe"
+  },
+  {
+   "id": "occipital_lobe",
+   "title": "Occipital lobe"
+  },
+  {
+   "id": "insula_overview",
+   "title": "Insula"
+  },
+  {
+   "id": "precentral_gyrus",
+   "title": "Precentral gyrus"
+  },
+  {
+   "id": "postcentral_gyrus",
+   "title": "Postcentral gyrus"
+  },
+  {
+   "id": "broca_area",
+   "title": "Broca’s area: language study overview"
+  },
+  {
+   "id": "wernicke_area",
+   "title": "Wernicke’s area: language study overview"
+  },
+  {
+   "id": "cerebellum_overview",
+   "title": "Cerebellum"
+  },
+  {
+   "id": "cerebellar_hemispheres",
+   "title": "Cerebellar hemispheres"
+  },
+  {
+   "id": "vermis_overview",
+   "title": "Cerebellar vermis"
+  },
+  {
+   "id": "arbor_vitae",
+   "title": "Arbor vitae"
+  },
+  {
+   "id": "diencephalon_overview",
+   "title": "Diencephalon"
+  },
+  {
+   "id": "epithalamus_overview",
+   "title": "Epithalamus and pineal gland"
+  },
+  {
+   "id": "spinal_regions_overview",
+   "title": "Spinal cord regions and segments"
+  },
+  {
+   "id": "spinal_roots_overview",
+   "title": "Spinal nerve roots: sensory and motor pathways"
+  },
+  {
+   "id": "posterior_spinal_root",
+   "title": "Posterior root of spinal nerve"
+  },
+  {
+   "id": "anterior_spinal_root",
+   "title": "Anterior root of spinal nerve"
+  },
+  {
+   "id": "filum_terminale",
+   "title": "Filum terminale"
+  },
+  {
+   "id": "scapular_spine",
+   "title": "Scapular spine"
+  },
+  {
+   "id": "acromion",
+   "title": "Acromion"
+  },
+  {
+   "id": "coracoid_process",
+   "title": "Coracoid process"
+  },
+  {
+   "id": "glenoid_cavity",
+   "title": "Glenoid cavity"
+  },
+  {
+   "id": "supraspinous_fossa",
+   "title": "Supraspinous fossa"
+  },
+  {
+   "id": "infraspinous_fossa",
+   "title": "Infraspinous fossa"
+  },
+  {
+   "id": "humeral_head",
+   "title": "Humeral head"
+  },
+  {
+   "id": "greater_tubercle",
+   "title": "Greater tubercle of humerus"
+  },
+  {
+   "id": "lesser_tubercle",
+   "title": "Lesser tubercle of humerus"
+  },
+  {
+   "id": "deltoid_tuberosity",
+   "title": "Deltoid tuberosity"
+  },
+  {
+   "id": "humeral_trochlea",
+   "title": "Humeral trochlea"
+  },
+  {
+   "id": "humeral_capitulum",
+   "title": "Humeral capitulum"
+  },
+  {
+   "id": "subscapular_fossa",
+   "title": "Subscapular fossa"
+  },
+  {
+   "id": "suprascapular_notch",
+   "title": "Suprascapular notch"
+  },
+  {
+   "id": "scapular_medial_border",
+   "title": "Medial border of scapula"
+  },
+  {
+   "id": "scapular_lateral_border",
+   "title": "Lateral border of scapula"
+  },
+  {
+   "id": "scapular_inferior_angle",
+   "title": "Inferior angle of scapula"
+  },
+  {
+   "id": "scapular_superior_angle",
+   "title": "Superior angle of scapula"
+  },
+  {
+   "id": "clavicular_acromial_end",
+   "title": "Acromial end of clavicle"
+  },
+  {
+   "id": "clavicular_sternal_end",
+   "title": "Sternal end of clavicle"
+  },
+  {
+   "id": "humeral_anatomical_neck",
+   "title": "Anatomical neck of humerus"
+  },
+  {
+   "id": "humeral_surgical_neck",
+   "title": "Surgical neck of humerus"
+  },
+  {
+   "id": "intertubercular_groove",
+   "title": "Intertubercular groove of humerus"
+  },
+  {
+   "id": "humeral_medial_epicondyle",
+   "title": "Medial epicondyle of humerus"
+  },
+  {
+   "id": "humeral_lateral_epicondyle",
+   "title": "Lateral epicondyle of humerus"
+  },
+  {
+   "id": "humeral_olecranon_fossa",
+   "title": "Olecranon fossa of humerus"
+  },
+  {
+   "id": "humeral_coronoid_fossa",
+   "title": "Coronoid fossa of humerus"
+  },
+  {
+   "id": "radial_head",
+   "title": "Head of radius"
+  },
+  {
+   "id": "radial_neck",
+   "title": "Neck of radius"
+  },
+  {
+   "id": "radial_shaft",
+   "title": "Shaft of radius"
+  },
+  {
+   "id": "radial_styloid",
+   "title": "Styloid process of radius"
+  },
+  {
+   "id": "radial_tuberosity",
+   "title": "Radial tuberosity"
+  },
+  {
+   "id": "ulnar_olecranon",
+   "title": "Olecranon process of ulna"
+  },
+  {
+   "id": "ulnar_trochlear_notch",
+   "title": "Trochlear notch of ulna"
+  },
+  {
+   "id": "ulnar_coronoid_process",
+   "title": "Coronoid process of ulna"
+  },
+  {
+   "id": "ulnar_head",
+   "title": "Head of ulna"
+  },
+  {
+   "id": "ulnar_styloid",
+   "title": "Styloid process of ulna"
+  },
+  {
+   "id": "hand_scaphoid",
+   "title": "Scaphoid"
+  },
+  {
+   "id": "hand_lunate",
+   "title": "Lunate"
+  },
+  {
+   "id": "hand_triquetrum",
+   "title": "Triquetrum"
+  },
+  {
+   "id": "hand_pisiform",
+   "title": "Pisiform"
+  },
+  {
+   "id": "hand_trapezium",
+   "title": "Trapezium"
+  },
+  {
+   "id": "hand_trapezoid",
+   "title": "Trapezoid"
+  },
+  {
+   "id": "hand_capitate",
+   "title": "Capitate"
+  },
+  {
+   "id": "hand_hamate",
+   "title": "Hamate"
+  },
+  {
+   "id": "hand_metacarpals",
+   "title": "Metacarpals of hand"
+  },
+  {
+   "id": "hand_proximal_phalanges",
+   "title": "Proximal phalanges of hand"
+  },
+  {
+   "id": "hand_middle_phalanges",
+   "title": "Middle phalanges of hand"
+  },
+  {
+   "id": "hand_distal_phalanges",
+   "title": "Distal phalanges of hand"
+  },
+  {
+   "id": "hand_layout",
+   "title": "Wrist and hand: study layout"
+  },
+  {
+   "id": "pelvic_ilium",
+   "title": "Ilium"
+  },
+  {
+   "id": "pelvic_iliac_crest",
+   "title": "Iliac crest"
+  },
+  {
+   "id": "pelvic_asis",
+   "title": "Anterior superior iliac spine (ASIS)"
+  },
+  {
+   "id": "pelvic_aiis",
+   "title": "Anterior inferior iliac spine (AIIS)"
+  },
+  {
+   "id": "pelvic_psis",
+   "title": "Posterior superior iliac spine (PSIS)"
+  },
+  {
+   "id": "pelvic_piis",
+   "title": "Posterior inferior iliac spine (PIIS)"
+  },
+  {
+   "id": "pelvic_iliac_fossa",
+   "title": "Iliac fossa"
+  },
+  {
+   "id": "pelvic_sacroiliac_joint",
+   "title": "Sacroiliac joint"
+  },
+  {
+   "id": "pelvic_greater_sciatic_notch",
+   "title": "Greater sciatic notch"
+  },
+  {
+   "id": "pelvic_ischium",
+   "title": "Ischium"
+  },
+  {
+   "id": "pelvic_ischial_spine",
+   "title": "Ischial spine"
+  },
+  {
+   "id": "pelvic_lesser_sciatic_notch",
+   "title": "Lesser sciatic notch"
+  },
+  {
+   "id": "pelvic_ischial_tuberosity",
+   "title": "Ischial tuberosity"
+  },
+  {
+   "id": "pelvic_pubis",
+   "title": "Pubis"
+  },
+  {
+   "id": "pelvic_pubis_symphysis",
+   "title": "Pubic symphysis"
+  },
+  {
+   "id": "pelvic_obturator_foramen",
+   "title": "Obturator foramen"
+  },
+  {
+   "id": "pelvic_acetabulum",
+   "title": "Acetabulum"
+  },
+  {
+   "id": "pelvic_acetabular_fossa",
+   "title": "Acetabular fossa"
+  },
+  {
+   "id": "femoral_head",
+   "title": "Femoral head"
+  },
+  {
+   "id": "femoral_neck",
+   "title": "Femoral neck"
+  },
+  {
+   "id": "femoral_greater_trochanter",
+   "title": "Greater trochanter of femur"
+  },
+  {
+   "id": "femoral_lesser_trochanter",
+   "title": "Lesser trochanter of femur"
+  },
+  {
+   "id": "femoral_shaft",
+   "title": "Femoral shaft"
+  },
+  {
+   "id": "femoral_linea_aspera",
+   "title": "Linea aspera of femur"
+  },
+  {
+   "id": "femoral_medial_epicondyle",
+   "title": "Medial epicondyle of femur"
+  },
+  {
+   "id": "femoral_lateral_epicondyle",
+   "title": "Lateral epicondyle of femur"
+  },
+  {
+   "id": "femoral_medial_condyle",
+   "title": "Medial condyle of femur"
+  },
+  {
+   "id": "femoral_lateral_condyle",
+   "title": "Lateral condyle of femur"
+  },
+  {
+   "id": "femoral_intercondylar_fossa",
+   "title": "Intercondylar fossa of femur"
+  },
+  {
+   "id": "femoral_patellar_surface",
+   "title": "Patellar surface of femur"
+  },
+  {
+   "id": "tibial_medial_condyle",
+   "title": "Medial condyle of tibia"
+  },
+  {
+   "id": "tibial_lateral_condyle",
+   "title": "Lateral condyle of tibia"
+  },
+  {
+   "id": "tibial_intercondylar_eminence",
+   "title": "Intercondylar eminence of tibia"
+  },
+  {
+   "id": "tibial_tuberosity",
+   "title": "Tibial tuberosity"
+  },
+  {
+   "id": "tibial_shaft",
+   "title": "Tibial shaft"
+  },
+  {
+   "id": "tibial_anterior_border",
+   "title": "Anterior border of tibia"
+  },
+  {
+   "id": "tibial_medial_malleolus",
+   "title": "Medial malleolus of tibia"
+  },
+  {
+   "id": "fibular_head",
+   "title": "Head of fibula"
+  },
+  {
+   "id": "fibular_shaft",
+   "title": "Fibular shaft"
+  },
+  {
+   "id": "fibular_lateral_malleolus",
+   "title": "Lateral malleolus of fibula"
+  },
+  {
+   "id": "foot_talus",
+   "title": "Talus"
+  },
+  {
+   "id": "foot_calcaneus",
+   "title": "Calcaneus"
+  },
+  {
+   "id": "foot_navicular",
+   "title": "Navicular of foot"
+  },
+  {
+   "id": "foot_cuboid",
+   "title": "Cuboid"
+  },
+  {
+   "id": "foot_medial_cuneiform",
+   "title": "Medial cuneiform"
+  },
+  {
+   "id": "foot_intermediate_cuneiform",
+   "title": "Intermediate cuneiform"
+  },
+  {
+   "id": "foot_lateral_cuneiform",
+   "title": "Lateral cuneiform"
+  },
+  {
+   "id": "foot_metatarsals",
+   "title": "Metatarsals of foot"
+  },
+  {
+   "id": "foot_proximal_phalanges",
+   "title": "Proximal phalanges of toes"
+  },
+  {
+   "id": "foot_middle_phalanges",
+   "title": "Middle phalanges of toes"
+  },
+  {
+   "id": "foot_distal_phalanges",
+   "title": "Distal phalanges of toes"
+  },
+  {
+   "id": "foot_layout",
+   "title": "Foot: study layout"
+  },
+  {
+   "id": "thoracic_layout",
+   "title": "Thoracic cage: study layout"
+  },
+  {
+   "id": "ribs_true",
+   "title": "True ribs (1–7)"
+  },
+  {
+   "id": "ribs_indirect",
+   "title": "Indirectly attached false ribs (8–10)"
+  },
+  {
+   "id": "ribs_floating",
+   "title": "Floating ribs (11–12)"
+  },
+  {
+   "id": "ribs_false",
+   "title": "False ribs: classification (8–12)"
+  },
+  {
+   "id": "sternal_jugular_notch",
+   "title": "Jugular notch of sternum"
+  },
+  {
+   "id": "sternal_clavicular_notch",
+   "title": "Clavicular notch of sternum"
+  },
+  {
+   "id": "sternal_xiphoid",
+   "title": "Xiphoid process"
+  },
+  {
+   "id": "spinal_layout",
+   "title": "Vertebral column: study layout"
+  },
+  {
+   "id": "vertebral_body",
+   "title": "Vertebral body"
+  },
+  {
+   "id": "vertebral_spinous_process",
+   "title": "Vertebral spinous process"
+  },
+  {
+   "id": "vertebral_articular_processes",
+   "title": "Superior and inferior articular processes"
+  },
+  {
+   "id": "vertebral_transverse_process",
+   "title": "Vertebral transverse process"
+  },
+  {
+   "id": "vertebral_foramen",
+   "title": "Vertebral foramen"
+  },
+  {
+   "id": "intervertebral_foramen",
+   "title": "Intervertebral foramen"
+  },
+  {
+   "id": "cervical_transverse_foramina",
+   "title": "Cervical transverse foramina"
+  },
+  {
+   "id": "cervical_bifid_spinous",
+   "title": "Bifid cervical spinous process"
+  },
+  {
+   "id": "axis_dens",
+   "title": "Dens of axis"
+  },
+  {
+   "id": "thoracic_spinous_process",
+   "title": "Typical thoracic spinous process"
+  },
+  {
+   "id": "thoracic_body_facets",
+   "title": "Thoracic body costal facets"
+  },
+  {
+   "id": "thoracic_transverse_facets",
+   "title": "Thoracic transverse costal facets"
+  },
+  {
+   "id": "lumbar_large_body",
+   "title": "Large lumbar vertebral body"
+  },
+  {
+   "id": "lumbar_spinous_process",
+   "title": "Lumbar spinous process"
+  },
+  {
+   "id": "spinal_primary_curves",
+   "title": "Primary spinal curves"
+  },
+  {
+   "id": "spinal_secondary_curves",
+   "title": "Secondary spinal curves"
+  },
+  {
+   "id": "spinal_abnormal_curves",
+   "title": "Abnormal spinal curvature: terminology"
+  },
+  {
+   "id": "sacral_median_crest",
+   "title": "Median sacral crest"
+  },
+  {
+   "id": "sacral_apex",
+   "title": "Sacral apex"
+  },
+  {
+   "id": "sacral_ala",
+   "title": "Sacral ala"
+  },
+  {
+   "id": "cranial_layout",
+   "title": "Cranial bones: study layout"
+  },
+  {
+   "id": "frontal_sinus",
+   "title": "Frontal sinus"
+  },
+  {
+   "id": "supraorbital_margin",
+   "title": "Supraorbital margin"
+  },
+  {
+   "id": "supraorbital_opening",
+   "title": "Supraorbital foramen or notch"
+  },
+  {
+   "id": "glabella",
+   "title": "Glabella"
+  },
+  {
+   "id": "sagittal_suture",
+   "title": "Sagittal suture"
+  },
+  {
+   "id": "coronal_suture",
+   "title": "Coronal suture"
+  },
+  {
+   "id": "lambdoid_suture",
+   "title": "Lambdoid suture"
+  },
+  {
+   "id": "occipital_condyles",
+   "title": "Occipital condyles"
+  },
+  {
+   "id": "foramen_magnum",
+   "title": "Foramen magnum"
+  },
+  {
+   "id": "external_occipital_protuberance",
+   "title": "External occipital protuberance"
+  },
+  {
+   "id": "squamous_suture",
+   "title": "Squamous suture"
+  },
+  {
+   "id": "external_acoustic_meatus",
+   "title": "External acoustic meatus"
+  },
+  {
+   "id": "mastoid_process",
+   "title": "Mastoid process"
+  },
+  {
+   "id": "temporal_styloid_process",
+   "title": "Styloid process of temporal bone"
+  },
+  {
+   "id": "temporal_zygomatic_process",
+   "title": "Zygomatic process of temporal bone"
+  },
+  {
+   "id": "jugular_foramen",
+   "title": "Jugular foramen"
+  },
+  {
+   "id": "carotid_canal",
+   "title": "Carotid canal"
+  },
+  {
+   "id": "internal_acoustic_meatus",
+   "title": "Internal acoustic meatus"
+  },
+  {
+   "id": "sphenoid_greater_wings",
+   "title": "Greater wings of sphenoid"
+  },
+  {
+   "id": "sphenoid_lesser_wings",
+   "title": "Lesser wings of sphenoid"
+  },
+  {
+   "id": "pterygoid_processes",
+   "title": "Pterygoid processes"
+  },
+  {
+   "id": "sella_turcica",
+   "title": "Sella turcica"
+  },
+  {
+   "id": "optic_canal",
+   "title": "Optic canal"
+  },
+  {
+   "id": "superior_orbital_fissure",
+   "title": "Superior orbital fissure"
+  },
+  {
+   "id": "ethmoid_perpendicular_plate",
+   "title": "Perpendicular plate of ethmoid"
+  },
+  {
+   "id": "crista_galli",
+   "title": "Crista galli"
+  },
+  {
+   "id": "cribriform_plate",
+   "title": "Cribriform plate"
+  },
+  {
+   "id": "middle_nasal_concha",
+   "title": "Middle nasal concha"
+  },
+  {
+   "id": "facial_layout",
+   "title": "Facial bones: study layout"
+  },
+  {
+   "id": "zygomatic_orbital_region",
+   "title": "Zygomatic orbital region"
+  },
+  {
+   "id": "zygomatic_temporal_process",
+   "title": "Temporal process of zygomatic"
+  },
+  {
+   "id": "zygomatic_maxillary_process",
+   "title": "Maxillary process of zygomatic"
+  },
+  {
+   "id": "maxillary_alveolar_margin",
+   "title": "Maxillary alveolar margin"
+  },
+  {
+   "id": "infraorbital_foramen",
+   "title": "Infraorbital foramen"
+  },
+  {
+   "id": "inferior_orbital_fissure",
+   "title": "Inferior orbital fissure"
+  },
+  {
+   "id": "mandibular_ramus",
+   "title": "Mandibular ramus"
+  },
+  {
+   "id": "mandibular_condyle",
+   "title": "Mandibular condyle"
+  },
+  {
+   "id": "mandibular_angle",
+   "title": "Mandibular angle"
+  },
+  {
+   "id": "mandibular_body",
+   "title": "Mandibular body"
+  },
+  {
+   "id": "mandibular_coronoid_process",
+   "title": "Coronoid process of mandible"
+  },
+  {
+   "id": "mandibular_alveolar_margin",
+   "title": "Mandibular alveolar margin"
+  },
+  {
+   "id": "mental_foramen",
+   "title": "Mental foramen"
+  },
+  {
+   "id": "paranasal_sinus_layout",
+   "title": "Paranasal sinuses: study layout"
+  },
+  {
+   "id": "ethmoid_air_cells",
+   "title": "Ethmoid air cells"
+  },
+  {
+   "id": "sphenoid_sinus",
+   "title": "Sphenoid sinus"
+  },
+  {
+   "id": "maxillary_sinus",
+   "title": "Maxillary sinus"
+  },
+  {
+   "id": "hyoid_bone",
+   "title": "Hyoid bone"
+  },
+  {
+   "id": "auditory_ossicles",
+   "title": "Auditory ossicles: study layout"
+  },
+  {
+   "id": "malleus",
+   "title": "Malleus"
+  },
+  {
+   "id": "incus",
+   "title": "Incus"
+  },
+  {
+   "id": "stapes",
+   "title": "Stapes"
+  },
+  {
+   "id": "bone_osteon",
+   "title": "Osteon (Haversian system)"
+  },
+  {
+   "id": "bone_central_canal",
+   "title": "Central (Haversian) canal"
+  },
+  {
+   "id": "bone_concentric_lamellae",
+   "title": "Concentric lamellae"
+  },
+  {
+   "id": "bone_lacunae",
+   "title": "Lacunae"
+  },
+  {
+   "id": "bone_canaliculi",
+   "title": "Canaliculi"
+  },
+  {
+   "id": "bone_osteocyte",
+   "title": "Osteocyte"
+  }
+ ]
+}

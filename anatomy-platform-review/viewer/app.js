@@ -79,6 +79,8 @@
   var boneList       = document.getElementById("boneList");
   var boneSearch     = document.getElementById("boneSearch");
   var boneCount      = document.getElementById("boneCount");
+  var searchStatus   = document.getElementById("searchStatus");
+  setIndexState("loading", "Loading structures… You can type a search now.");
   var selectionName  = document.getElementById("selectionName");
   var isolateBtn     = document.getElementById("isolateBtn");
   var ghostBtn       = document.getElementById("ghostBtn");
@@ -250,6 +252,7 @@
   });
 
   function showFatalError(headline, detail) {
+    setIndexState("unavailable", "Structure search unavailable. Reload the page to try again.");
     resetBtn.disabled = true;
     downloadViewBtn.disabled = true;
     loadingOverlay.classList.remove("is-hidden");
@@ -506,6 +509,11 @@
       }
     }
     buildBoneList();
+    if (boneList.querySelector("button")) {
+      setIndexState("ready", "");
+    } else {
+      setIndexState("unavailable", "This model has no searchable structures.");
+    }
     restoreAll();
     if (respiratoryDepth >= 0 && new URLSearchParams(window.location.search).get("stage") === "respiratory") {
       applyLayerDepth(respiratoryDepth, true);
@@ -1792,7 +1800,17 @@
     renderSelectionPanels();
   }
 
+  function setIndexState(state, message) {
+    boneList.dataset.indexState = state;
+    boneList.setAttribute("aria-busy", String(state === "loading"));
+    boneCount.textContent = "";
+    searchStatus.classList.toggle("visually-hidden", state === "ready");
+    searchStatus.textContent = message;
+  }
+
   function filterStructureList() {
+    // The model load handler reapplies the current query after building the index.
+    if (boneList.dataset.indexState !== "ready") return;
     var q = boneSearch.value.trim().toLowerCase();
     var shown = 0;
 
@@ -1821,7 +1839,7 @@
     });
 
     boneCount.textContent = "(" + shown + ")";
-    document.getElementById("searchStatus").textContent = shown + " matching structures" + (q ? " for " + boneSearch.value.trim() : "") + ".";
+    searchStatus.textContent = shown + " matching structures" + (q ? " for " + boneSearch.value.trim() : "") + ".";
   }
   boneSearch.addEventListener("input", filterStructureList);
   document.getElementById("muscleInformationOnly").addEventListener("change", filterStructureList);

@@ -966,7 +966,7 @@ model-viewer {
 .loading__detail {
   font-family: var(--font-mono);
   font-size: 11px;
-  opacity: 0.7;
+  opacity: 1; /* a11y: full opacity */
   margin-top: 4px;
   text-transform: none;
   letter-spacing: 0;

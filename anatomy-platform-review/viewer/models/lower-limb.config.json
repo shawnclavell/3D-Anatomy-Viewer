@@ -3,7 +3,7 @@
   "alt": "Interactive anterior view of the left and right lower-limb skeletons, including the pelvic girdles and foot bones",
   "glb": "assets/overview-lower-limb.glb?v=1",
   "defaultPreset": 0,
-  "annotationScope": "Right hip, knee, ankle, and foot: major bone landmarks plus selected gluteal, iliopsoas, quadriceps, hamstring, triceps surae, tibialis, and fibularis insertions",
+  "annotationScope": "Right hip, thigh, knee, leg, ankle, and foot: major bone landmarks plus selected gluteal, iliopsoas, quadriceps, hamstring, triceps surae, tibialis, and fibularis insertions",
   "annotationSources": [
     {
       "title": "OpenStax Anatomy and Physiology 2e — Appendicular muscles of the pelvic girdle and lower limbs",
@@ -44,6 +44,18 @@
     {
       "title": "NCBI Bookshelf — Tibialis posterior anatomy and insertions",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK539913/"
+    },
+    {
+      "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+    },
+    {
+      "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+      "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+    },
+    {
+      "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
     }
   ],
 
@@ -92,8 +104,8 @@
     {
       "id": "landmark-right-acetabular-rim",
       "type": "landmark",
-      "label": "Acetabular rim (right)",
-      "description": "Bony margin of the hip socket surrounding the head of the femur.",
+      "label": "Acetabulum (right)",
+      "description": "Hip socket where the ilium, ischium, and pubis meet.",
       "position": "-0.086 0.863 0.018",
       "normal": "-0.067 0.182 0.981"
     },
@@ -380,6 +392,142 @@
       "description": "Insertion on the lateral tuberosity at the base of the fifth metatarsal.",
       "position": "-0.109 0.045 0.022",
       "normal": "-0.254 0.846 0.468"
+    },
+    {
+      "id": "landmark-right-psis",
+      "type": "landmark",
+      "label": "Posterior superior iliac spine (right)",
+      "description": "This projection marks the back end of the iliac crest.",
+      "position": "-0.04746205 0.95639020 -0.08562180",
+      "normal": "-0.00038052 -0.14599195 -0.98928571"
+    },
+    {
+      "id": "landmark-right-piis",
+      "type": "landmark",
+      "label": "Posterior inferior iliac spine (right)",
+      "description": "This projection lies below the posterior superior iliac spine near the sacroiliac joint.",
+      "position": "-0.05100838 0.91653854 -0.05826686",
+      "normal": "-0.07332800 -0.79387474 -0.60364377"
+    },
+    {
+      "id": "landmark-right-iliac-fossa",
+      "type": "landmark",
+      "label": "Iliac fossa (right)",
+      "description": "This broad, shallow hollow lies on the inner surface of the upper ilium.",
+      "position": "-0.09606460 0.96011889 -0.01253784",
+      "normal": "0.55001700 0.21981433 0.80570656"
+    },
+    {
+      "id": "landmark-right-greater-sciatic-notch",
+      "type": "landmark",
+      "label": "Greater sciatic notch (right)",
+      "description": "This large indentation lies along the back edge of the hip bone.",
+      "position": "-0.06593597 0.90745783 -0.03221846",
+      "normal": "0.06486707 0.02079574 -0.99767721"
+    },
+    {
+      "id": "landmark-right-ischial-spine",
+      "type": "landmark",
+      "label": "Ischial spine (right)",
+      "description": "The sacrospinous ligament attaches to this projection at the back of the ischium.",
+      "position": "-0.04523095 0.86822248 -0.05217689",
+      "normal": "-0.14323379 0.21667002 -0.96568018"
+    },
+    {
+      "id": "landmark-right-lesser-sciatic-notch",
+      "type": "landmark",
+      "label": "Lesser sciatic notch (right)",
+      "description": "This notch lies between the ischial spine and the ischial tuberosity.",
+      "position": "-0.05398609 0.85556072 -0.04816611",
+      "normal": "0.23381351 -0.00170935 -0.97227991"
+    },
+    {
+      "id": "landmark-right-pubic-symphysis",
+      "type": "landmark",
+      "label": "Pubic symphysis",
+      "description": "This joint connects the two hip bones at the front of the pelvis.",
+      "position": "-0.00412000 0.84500000 0.04138969",
+      "normal": "0.96471095 -0.16314774 0.20667753"
+    },
+    {
+      "id": "landmark-right-obturator-foramen",
+      "type": "landmark",
+      "label": "Obturator foramen (right)",
+      "description": "The obturator membrane covers most of this opening between the pubis and ischium.",
+      "position": "-0.04542627 0.82779765 -0.02563800",
+      "normal": "0.82868701 0.30217916 0.47113225"
+    },
+    {
+      "id": "landmark-right-femoral-head",
+      "type": "landmark",
+      "label": "Head of femur (right)",
+      "description": "This rounded surface at the upper end of the femur forms part of the hip joint.",
+      "position": "-0.07333934 0.86487764 0.01543689",
+      "normal": "0.35913312 0.18947394 0.91385072"
+    },
+    {
+      "id": "landmark-right-femoral-shaft",
+      "type": "landmark",
+      "label": "Shaft of femur (right)",
+      "description": "The long middle part of the femur curves slightly forward.",
+      "position": "-0.09966604 0.65666145 0.01134917",
+      "normal": "-0.15153784 -0.01704827 0.98830444"
+    },
+    {
+      "id": "landmark-right-linea-aspera",
+      "type": "landmark",
+      "label": "Linea aspera of femur (right)",
+      "description": "Muscles attach to this rough ridge on the back of the femoral shaft.",
+      "position": "-0.09895874 0.66004187 -0.01835793",
+      "normal": "0.00293920 -0.02498315 -0.99968350"
+    },
+    {
+      "id": "landmark-right-intercondylar-fossa",
+      "type": "landmark",
+      "label": "Intercondylar fossa of femur (right)",
+      "description": "This deep hollow lies between the condyles at the back of the lower femur.",
+      "position": "-0.07536942 0.45354345 -0.03445159",
+      "normal": "0.00241751 -0.55908233 -0.82910860"
+    },
+    {
+      "id": "landmark-right-patellar-surface",
+      "type": "landmark",
+      "label": "Patellar surface of femur (right)",
+      "description": "This groove connects the front surfaces of the femoral condyles.",
+      "position": "-0.07955000 0.44900000 -0.00479099",
+      "normal": "0.14319331 -0.64371673 0.75174759"
+    },
+    {
+      "id": "landmark-right-intercondylar-eminence",
+      "type": "landmark",
+      "label": "Intercondylar eminence of tibia (right)",
+      "description": "This raised area lies near the center of the upper surface of the tibia.",
+      "position": "-0.08137622 0.43386939 -0.03615512",
+      "normal": "-0.39256531 0.91854203 -0.04661498"
+    },
+    {
+      "id": "landmark-right-tibial-shaft",
+      "type": "landmark",
+      "label": "Shaft of tibia (right)",
+      "description": "The triangular middle part of the tibia supports body weight.",
+      "position": "-0.07259087 0.25413507 -0.01746614",
+      "normal": "0.83497906 -0.10391963 0.54038006"
+    },
+    {
+      "id": "landmark-right-tibial-anterior-border",
+      "type": "landmark",
+      "label": "Anterior border of tibia (right)",
+      "description": "You can feel this ridge along the front of the shin.",
+      "position": "-0.08685793 0.30638677 -0.00091868",
+      "normal": "-0.30945224 -0.02428138 0.95060486"
+    },
+    {
+      "id": "landmark-right-fibular-shaft",
+      "type": "landmark",
+      "label": "Shaft of fibula (right)",
+      "description": "The interosseous membrane attaches along the inner edge of the fibular shaft.",
+      "position": "-0.11092786 0.23570080 -0.04442131",
+      "normal": "-0.96206635 -0.10839922 0.25035578"
     }
   ]
 }
