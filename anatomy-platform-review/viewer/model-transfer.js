@@ -64,15 +64,20 @@
       }
     }
     phase("Loading original model");
-    viewer.addEventListener("error", onError, {once: true});
     bar.setAttribute("aria-label", "Model loading");
-    viewer.addEventListener("progress", function update(event) {
+    function update(event) {
       const value = event.detail.totalProgress;
       if (value >= 1) {
         viewer.removeEventListener("progress", update);
         phase("Preparing 3D view…");
       } else if (Number.isFinite(value)) progress(value);
-    });
+    }
+    viewer.addEventListener("progress", update);
+    viewer.addEventListener("error", function (event) {
+      // The viewer can report final progress after a failed GLB request.
+      viewer.removeEventListener("progress", update);
+      onError(event);
+    }, {once: true});
     viewer.src = config.glb;
   };
 

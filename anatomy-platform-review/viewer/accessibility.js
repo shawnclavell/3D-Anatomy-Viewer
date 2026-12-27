@@ -290,7 +290,13 @@
   }
   var detailsPanel = document.getElementById("muscleDetails");
   if (detailsPanel) new MutationObserver(function () { if (dialog.open) updateSelectedDetails(); }).observe(detailsPanel, {childList:true,subtree:true,attributes:true});
+  var studyList = document.getElementById("boneList");
+  new MutationObserver(function () {
+    if (dialog.open) renderStudy();
+  }).observe(studyList, {attributes: true, attributeFilter: ["data-index-state"]});
+
   function renderStudy() {
+    var indexState = studyList.dataset.indexState;
     var oldFocus = document.activeElement;
     var hadResultFocus = content.contains(oldFocus);
     var focusKey = hadResultFocus ? oldFocus.getAttribute("data-study-key") : null;
@@ -299,7 +305,7 @@
     var matches = 0;
     el("h3", "Structures", content);
     var list = el("ul", "", content);
-    var buttons = Array.prototype.slice.call(document.querySelectorAll("#boneList .bone-btn"));
+    var buttons = indexState === "ready" ? Array.from(studyList.querySelectorAll(".bone-btn")) : [];
     if (query && window.rankAnatomyStructureQuery) buttons.sort(function (a, b) {
       return window.rankAnatomyStructureQuery(a.textContent, query) -
         window.rankAnatomyStructureQuery(b.textContent, query);
@@ -343,7 +349,9 @@
         updateSelectedDetails();
       });
     });
-    if (!buttons.length) el("p", "Structure names become available when the model loads. Teaching notes below do not require the 3D file.", content);
+    if (indexState !== "ready" && indexState !== "unavailable") {
+      el("p", "Structure names become available when the model loads. Teaching notes below do not require the 3D file.", content);
+    }
     el("h3", "Teaching annotations", content);
     var notes = config && config.hotspots || [];
     notes.forEach(function (note) {
@@ -366,7 +374,13 @@
       });
     });
     if (!notes.length) el("p", "No teaching annotations have been added for this model.", content);
-    count.textContent = matches + " matching structures and teaching annotations.";
+    if (indexState === "ready") {
+      count.textContent = matches + " matching structures and teaching annotations.";
+    } else {
+      count.textContent = indexState === "unavailable"
+        ? "Structures are unavailable. Reload the page to try again."
+        : "Structures are still loading.";
+    }
     updateSelectedDetails();
     // A delayed search rebuild must not strand focus on a removed result.
     if (hadResultFocus && dialog.open) {

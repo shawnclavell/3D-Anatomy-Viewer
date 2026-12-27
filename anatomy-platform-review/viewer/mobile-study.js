@@ -191,6 +191,13 @@
   const searchButton = trigger('Search', searchPanel);
   const layerButton = trigger('Layers', layerPanel);
 
+  // Bubble after the button acts. The last undo can disable itself during that click.
+  history.addEventListener('click', event => {
+    if (!enabled || !tools.open || !event.target.closest('[data-model-reset], [data-viewer-undo]')) return;
+    tools.open = false;
+    tools.querySelector('summary').focus({preventScroll: true});
+  });
+
   function sync() {
     const active = document.activeElement;
     enabled = media.matches;

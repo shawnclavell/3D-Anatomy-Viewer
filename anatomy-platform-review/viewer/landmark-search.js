@@ -32,17 +32,36 @@
     return Array.from(viewer.querySelectorAll('.hotspot')).find(pin => pin.dataset.hotspotId === id);
   }
 
+  function modelUnavailable() {
+    if (list.dataset.indexState !== 'unavailable') return false;
+    pending = null;
+    status.classList.remove('visually-hidden');
+    status.textContent = 'The model could not load. Reload the page to try again.';
+    return true;
+  }
+
+  new MutationObserver(() => {
+    if (pending) modelUnavailable();
+  }).observe(list, {attributes: true, attributeFilter: ['data-index-state']});
+
+  viewer.addEventListener('load', () => {
+    if (pending) setTimeout(() => {
+      if (pending) showLandmark(pending);
+    }, 300);
+  });
+
   /* Face the landmark along its surface normal so the bone does not hide it. */
   function showLandmark(id) {
-    const pin = pinFor(id);
-    if (!pin) return;
+    if (modelUnavailable()) return;
     if (!viewer.loaded) {
       status.textContent = 'The model is still loading. The landmark will open when it is ready.';
       // Only the latest request opens once the model has loaded.
-      if (!pending) viewer.addEventListener('load', () => setTimeout(() => { const next = pending; pending = null; showLandmark(next); }, 300), {once: true});
       pending = id;
       return;
     }
+    pending = null;
+    const pin = pinFor(id);
+    if (!pin) return;
     const dialog = list.closest('dialog');
     if (dialog && dialog.open) dialog.close();
     pin.click();
@@ -67,18 +86,21 @@
     if (pin && !pin.classList.contains('is-found')) clearFound();
   });
   /* Reset and Go back return to another view, so the chosen landmark's label must not stay open. */
-  function closeLandmark() {
+  function closeLandmark(actionButton) {
     if (viewer.inert) return; // Frozen for markup: these controls act on the drawing.
     // The pin may hide again as crowded, so hand its keyboard focus to the model.
     if (document.activeElement && document.activeElement.matches('.hotspot.is-found')) viewer.focus({preventScroll: true});
     viewer.querySelectorAll('.hotspot.is-found').forEach(pin => pin.classList.add('is-label-dismissed'));
     clearFound();
-    update();
+    // Refresh results after the existing button handler clears or restores the query.
+    if (actionButton) actionButton.addEventListener('click', update, {once: true});
+    else update();
   }
-  document.getElementById('resetBtn').addEventListener('click', closeLandmark);
+  document.getElementById('resetBtn').addEventListener('click', () => closeLandmark());
   document.addEventListener('click', event => {
-    if (event.target.closest('[data-model-reset], [data-viewer-undo]')) closeLandmark();
-  });
+    const button = event.target.closest('[data-model-reset], [data-viewer-undo]');
+    if (button && !button.disabled) closeLandmark(button);
+  }, true);
   document.addEventListener('keydown', event => {
     const undo = (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey && event.key.toLowerCase() === 'z';
     if (undo && !event.target.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"])')) closeLandmark();
@@ -106,6 +128,7 @@
   function update() {
     const query = search.value.trim();
     items.textContent = '';
+    status.classList.add('visually-hidden');
     status.textContent = '';
     const matches = window.matchesAnatomyStructureQuery;
     if (query.length < 2 || !index || !matches || search.disabled) {
@@ -113,7 +136,9 @@
       return;
     }
     const rows = [];
-    const pins = index.pins.filter(pin => matches(pin.label, query));
+    // Bone landmarks come before muscle attachments that share a name, such as the deltoid tuberosity.
+    const pins = index.pins.filter(pin => matches(pin.label, query))
+      .sort((a, b) => (b.kind === 'Bone landmark') - (a.kind === 'Bone landmark'));
     pins.filter(pin => pin.model === model).forEach(pin => {
       const button = document.createElement('button');
       button.type = 'button';

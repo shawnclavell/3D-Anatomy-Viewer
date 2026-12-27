@@ -9,7 +9,7 @@
   panel.className = 'skin-tools';
   var previewNote = document.createElement('p');
   previewNote.className = 'empty-note';
-  previewNote.textContent = 'Review preview. Region names and boundaries are pending instructor review. Some finger and toe surfaces are grouped.';
+  previewNote.textContent = 'Review preview. The instructor reviewed the region names and edges. Some finger and toe surfaces are grouped.';
   var toggle = document.createElement('button');
   toggle.type = 'button'; toggle.className = 'btn btn--wide';
   toggle.textContent = 'Skin surface layers';

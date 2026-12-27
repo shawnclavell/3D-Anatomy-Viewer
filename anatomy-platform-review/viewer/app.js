@@ -262,7 +262,8 @@
     resetBtn.disabled = true;
     downloadViewBtn.disabled = true;
     loadingOverlay.classList.remove("is-hidden");
-    loadingText.textContent = headline;
+    loadingOverlay.querySelector(".spinner").hidden = true;
+    loadingText.textContent = headline + " Reload the page to try again.";
     modelTitle.textContent = "Error";
     var detailEl = document.createElement("div");
     detailEl.className = "loading__detail";
@@ -362,6 +363,8 @@
   var respiratoryDepth = -1;
 
   function depthOpacity(group, depth) {
+    // On the combined model the eyes also fade with the outer skin.
+    if (unifiedDepth && group === "senses" && depth < 1) return 1 - depth;
     var stage = depthGroups.findIndex(function (groups) { return groups.indexOf(group) !== -1; });
     if (group === "respiratory-pleura") return 0;
     if (group === "endocrine" || group === "respiratory" || group === "respiratory-lungs") {
@@ -2112,7 +2115,6 @@
   function addHotspotToScene(h) {
     var wrapper = document.createElement("button");
     wrapper.type = "button";
-    wrapper.setAttribute("aria-label", annotationTypeLabel(h.type) + ": " + h.label + (h.description ? ". " + h.description : ""));
     wrapper.className = "hotspot hotspot--" + h.type;
     wrapper.dataset.hotspotId = h.id;
     wrapper.dataset.annotationType = h.type;
@@ -2135,22 +2137,26 @@
     title.textContent = h.label;
 
     label.appendChild(type);
-    label.appendChild(title);
+    label.append(" ", title);
 
     if (h.muscle) {
       var muscle = document.createElement("span");
       muscle.className = "hotspot__detail";
       muscle.textContent = h.muscle;
-      label.appendChild(muscle);
+      label.append(" ", muscle);
     }
 
     if (h.description) {
       var description = document.createElement("span");
       description.className = "hotspot__detail";
       description.textContent = h.description;
-      label.appendChild(description);
+      label.append(" ", description);
     }
 
+    // Keep the same ordered name when the visible label is closed.
+    wrapper.setAttribute("aria-label", Array.from(label.children, function (part) {
+      return part.textContent;
+    }).join(". "));
     wrapper.appendChild(pin);
     wrapper.appendChild(label);
     wrapper.addEventListener("click", function () { focusHotspot(h.id); });

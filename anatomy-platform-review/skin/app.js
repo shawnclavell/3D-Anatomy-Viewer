@@ -79,6 +79,17 @@
   var boneList       = document.getElementById("boneList");
   var boneSearch     = document.getElementById("boneSearch");
   var boneCount      = document.getElementById("boneCount");
+  var searchStatus = document.getElementById("searchStatus");
+  boneSearch.setAttribute("aria-describedby", "searchStatus");
+  setIndexState("loading", "Loading structures… You can type a search now.");
+
+  function setIndexState(state, message) {
+    boneList.dataset.indexState = state;
+    boneList.setAttribute("aria-busy", String(state === "loading"));
+    boneCount.textContent = "";
+    searchStatus.classList.toggle("visually-hidden", state === "ready");
+    searchStatus.textContent = message;
+  }
   var selectionName  = document.getElementById("selectionName");
   var isolateBtn     = document.getElementById("isolateBtn");
   var ghostBtn       = document.getElementById("ghostBtn");
@@ -238,10 +249,12 @@
   });
 
   function showFatalError(headline, detail) {
+    setIndexState("unavailable", "Structure search unavailable. Reload the page to try again.");
     resetBtn.disabled = true;
     downloadViewBtn.disabled = true;
     loadingOverlay.classList.remove("is-hidden");
-    loadingText.textContent = headline;
+    loadingOverlay.querySelector(".spinner").hidden = true;
+    loadingText.textContent = headline + " Reload the page to try again.";
     modelTitle.textContent = "Error";
     var detailEl = document.createElement("div");
     detailEl.className = "loading__detail";
@@ -324,6 +337,7 @@
     }
     buildBoneList();
     restoreAll();
+    setIndexState("ready", "");
     filterStructureList();
 
     markupModeBtn.disabled = false;
@@ -1331,6 +1345,7 @@
   }
 
   function filterStructureList() {
+    if (boneList.dataset.indexState !== "ready") return;
     var q = boneSearch.value.trim().toLowerCase();
     var shown = 0;
 

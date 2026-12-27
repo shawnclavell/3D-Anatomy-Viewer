@@ -109,7 +109,7 @@
       "route": "skin-regions",
       "base": "skin",
       "label": "Skin & Body Regions — Review Preview",
-      "structures": 2119
+      "structures": 2129
     },
     {
       "route": "skull-base",
@@ -1068,6 +1068,14 @@
           "groupLabel": "Sense organs (40)",
           "sourceName": "Nervous::Iris.l",
           "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
+          "sourceName": "Nervous::Iris.l",
+          "indexed": true
         }
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
@@ -1109,6 +1117,14 @@
           "model": "nervous",
           "group": "senses",
           "groupLabel": "Sense organs (40)",
+          "sourceName": "Nervous::Iris.r",
+          "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
           "sourceName": "Nervous::Iris.r",
           "indexed": true
         }
@@ -1412,6 +1428,14 @@
           "groupLabel": "Sense organs (40)",
           "sourceName": "Nervous::Lens.l",
           "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
+          "sourceName": "Nervous::Lens.l",
+          "indexed": true
         }
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
@@ -1453,6 +1477,14 @@
           "model": "nervous",
           "group": "senses",
           "groupLabel": "Sense organs (40)",
+          "sourceName": "Nervous::Lens.r",
+          "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
           "sourceName": "Nervous::Lens.r",
           "indexed": true
         }
@@ -1702,6 +1734,14 @@
           "groupLabel": "Sense organs (40)",
           "sourceName": "Nervous::Posterior segment of eyeball.l",
           "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
+          "sourceName": "Nervous::Posterior segment of eyeball.l",
+          "indexed": true
         }
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
@@ -1743,6 +1783,14 @@
           "model": "nervous",
           "group": "senses",
           "groupLabel": "Sense organs (40)",
+          "sourceName": "Nervous::Posterior segment of eyeball.r",
+          "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
           "sourceName": "Nervous::Posterior segment of eyeball.r",
           "indexed": true
         }
@@ -1874,6 +1922,14 @@
           "groupLabel": "Sense organs (40)",
           "sourceName": "Nervous::Sclera.l",
           "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
+          "sourceName": "Nervous::Sclera.l",
+          "indexed": true
         }
       ],
       "reviewStatus": "Instructor anatomy and course mapping review pending",
@@ -1915,6 +1971,14 @@
           "model": "nervous",
           "group": "senses",
           "groupLabel": "Sense organs (40)",
+          "sourceName": "Nervous::Sclera.r",
+          "indexed": true
+        },
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "eyes",
+          "groupLabel": "Eyes (8)",
           "sourceName": "Nervous::Sclera.r",
           "indexed": true
         }
@@ -129912,7 +129976,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of arm.l",
           "indexed": true
         }
@@ -129931,7 +129995,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of arm.r",
           "indexed": true
         }
@@ -129950,7 +130014,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of elbow.l",
           "indexed": true
         }
@@ -129969,7 +130033,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of elbow.r",
           "indexed": true
         }
@@ -129988,7 +130052,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of forearm.l",
           "indexed": true
         }
@@ -130007,7 +130071,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of forearm.r",
           "indexed": true
         }
@@ -130140,7 +130204,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of wrist.l",
           "indexed": true
         }
@@ -130159,7 +130223,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Anterior region of wrist.r",
           "indexed": true
         }
@@ -130558,7 +130622,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Cubital fossa.l",
           "indexed": true
         }
@@ -130577,7 +130641,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Cubital fossa.r",
           "indexed": true
         }
@@ -130627,14 +130691,14 @@
     {
       "id": "structure-b6d9ef7ac7730a35",
       "sourceName": "Surface::Deltoid region.l",
-      "label": "Deltoid region — Acromial / deltoid region (point of shoulder) (left)",
+      "label": "Deltoid region — Deltoid region (shoulder) (left)",
       "side": "left",
       "representations": [
         {
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Deltoid region.l",
           "indexed": true
         }
@@ -130646,14 +130710,14 @@
     {
       "id": "structure-d9d0c900e375fab8",
       "sourceName": "Surface::Deltoid region.r",
-      "label": "Deltoid region — Acromial / deltoid region (point of shoulder) (right)",
+      "label": "Deltoid region — Deltoid region (shoulder) (right)",
       "side": "right",
       "representations": [
         {
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Deltoid region.r",
           "indexed": true
         }
@@ -130786,7 +130850,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Dorsal surfaces of digits of hand.l",
           "indexed": true
         }
@@ -130805,7 +130869,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Dorsal surfaces of digits of hand.r",
           "indexed": true
         }
@@ -130862,7 +130926,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Dorsum of hand.l",
           "indexed": true
         }
@@ -130881,7 +130945,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Dorsum of hand.r",
           "indexed": true
         }
@@ -131159,7 +131223,7 @@
     {
       "id": "structure-ce2652f3c6f4eae6",
       "sourceName": "Surface::Frontal region.l",
-      "label": "Frontal region — Facial region (face) (left)",
+      "label": "Frontal region — Frontal region (forehead) (left)",
       "side": "left",
       "representations": [
         {
@@ -131178,7 +131242,7 @@
     {
       "id": "structure-40f86ab1f4cd4d9c",
       "sourceName": "Surface::Frontal region.r",
-      "label": "Frontal region — Facial region (face) (right)",
+      "label": "Frontal region — Frontal region (forehead) (right)",
       "side": "right",
       "representations": [
         {
@@ -131850,7 +131914,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Lateral bicipital groove.l",
           "indexed": true
         }
@@ -131869,7 +131933,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Lateral bicipital groove.r",
           "indexed": true
         }
@@ -131926,7 +131990,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Lateral border of forearm.l",
           "indexed": true
         }
@@ -131945,7 +132009,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Lateral border of forearm.r",
           "indexed": true
         }
@@ -132109,7 +132173,7 @@
     {
       "id": "structure-19e1e5c045b97669",
       "sourceName": "Surface::Lateral region of thorax.l",
-      "label": "Lateral region of thorax — Thoracic region (lateral chest wall) (left)",
+      "label": "Lateral region of thorax — Lateral thoracic region; its top is the axillary region (armpit) (left)",
       "side": "left",
       "representations": [
         {
@@ -132128,7 +132192,7 @@
     {
       "id": "structure-db9a7412e5ebf8dd",
       "sourceName": "Surface::Lateral region of thorax.r",
-      "label": "Lateral region of thorax — Thoracic region (lateral chest wall) (right)",
+      "label": "Lateral region of thorax — Lateral thoracic region; its top is the axillary region (armpit) (right)",
       "side": "right",
       "representations": [
         {
@@ -132382,7 +132446,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Medial bicipital groove.l",
           "indexed": true
         }
@@ -132401,7 +132465,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Medial bicipital groove.r",
           "indexed": true
         }
@@ -132458,7 +132522,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Medial border of forearm.l",
           "indexed": true
         }
@@ -132477,7 +132541,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Medial border of forearm.r",
           "indexed": true
         }
@@ -132800,7 +132864,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Nail plate.l",
           "indexed": true
         }
@@ -132819,7 +132883,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Nail plate.r",
           "indexed": true
         }
@@ -133028,7 +133092,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Palm.l",
           "indexed": true
         }
@@ -133047,7 +133111,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Palm.r",
           "indexed": true
         }
@@ -133066,7 +133130,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Palmar surfaces of digits of hand.l",
           "indexed": true
         }
@@ -133085,7 +133149,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Palmar surfaces of digits of hand.r",
           "indexed": true
         }
@@ -133256,7 +133320,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Perionyx.l",
           "indexed": true
         }
@@ -133275,7 +133339,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Perionyx.r",
           "indexed": true
         }
@@ -133446,7 +133510,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of arm.l",
           "indexed": true
         }
@@ -133465,7 +133529,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of arm.r",
           "indexed": true
         }
@@ -133484,7 +133548,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of elbow.l",
           "indexed": true
         }
@@ -133503,7 +133567,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of elbow.r",
           "indexed": true
         }
@@ -133522,7 +133586,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of forearm.l",
           "indexed": true
         }
@@ -133541,7 +133605,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of forearm.r",
           "indexed": true
         }
@@ -133712,7 +133776,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of wrist.l",
           "indexed": true
         }
@@ -133731,7 +133795,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Posterior region of wrist.r",
           "indexed": true
         }
@@ -133826,7 +133890,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Radial foveola.l",
           "indexed": true
         }
@@ -133845,7 +133909,7 @@
           "base": "skin",
           "model": "skin-regions",
           "group": "upper",
-          "groupLabel": "Upper limb regions (42)",
+          "groupLabel": "Upper limb regions (44)",
           "sourceName": "Surface::Radial foveola.r",
           "indexed": true
         }
@@ -134493,6 +134557,44 @@
           "group": "head",
           "groupLabel": "Head & neck regions (100)",
           "sourceName": "Surface::Zygomatic region.r",
+          "indexed": true
+        }
+      ],
+      "reviewStatus": "Instructor anatomy and course mapping review pending",
+      "muscleDetails": null,
+      "referenceCard": null
+    },
+    {
+      "id": "structure-0338340cd69b499a",
+      "sourceName": "Surface::Acromial region.l",
+      "label": "Acromial region — Acromial region (point of shoulder) (left)",
+      "side": "left",
+      "representations": [
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "upper",
+          "groupLabel": "Upper limb regions (44)",
+          "sourceName": "Surface::Acromial region.l",
+          "indexed": true
+        }
+      ],
+      "reviewStatus": "Instructor anatomy and course mapping review pending",
+      "muscleDetails": null,
+      "referenceCard": null
+    },
+    {
+      "id": "structure-fc00962bc8ca2b12",
+      "sourceName": "Surface::Acromial region.r",
+      "label": "Acromial region — Acromial region (point of shoulder) (right)",
+      "side": "right",
+      "representations": [
+        {
+          "base": "skin",
+          "model": "skin-regions",
+          "group": "upper",
+          "groupLabel": "Upper limb regions (44)",
+          "sourceName": "Surface::Acromial region.r",
           "indexed": true
         }
       ],
