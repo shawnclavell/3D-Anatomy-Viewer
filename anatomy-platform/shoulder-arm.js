@@ -90,7 +90,7 @@ function renderTarget() {
         const guide = document.createElement('p');
         text(guide, 'a', 'Read the shoulder movement sequence and practice answers').href = 'movements/study.html#shoulder';
         activity.append(guide);
-        text(activity, 'p', 'The joint-motion prototype keeps the scapula fixed and rotates the arm from the source-rest pose. Muscle deformation and full shoulder-girdle motion require further modeling.');
+        text(activity, 'p', 'The joint-motion demonstration keeps the scapula fixed and rotates the arm from the source-rest pose. Muscle deformation and full shoulder-girdle motion require further modeling.');
       } else {
         text(activity, 'p', 'Use the anatomy model and text references for this action. Its corresponding movement animation is in preparation.');
       }

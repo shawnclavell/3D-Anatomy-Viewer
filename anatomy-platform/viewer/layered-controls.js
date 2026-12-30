@@ -6,12 +6,16 @@
   if (!host) return;
   var groups = [
     ['Skin', ['skin']],
-    ['Connective coverings', ['fascia', 'bursae', 'sheaths']],
-    ['Muscles and attachments', ['muscles', 'tendons', 'origin', 'insertion']],
-    ['Skeleton and nervous system', ['skeleton', 'central', 'peripheral', 'meninges', 'senses']]
+    ['Fascia', ['fascia']],
+    ['Tendon sheaths and bursae', ['sheaths', 'bursae']],
+    ['Muscles and tendons', ['muscles', 'tendons']],
+    ['Endocrine', ['endocrine']],
+    ['Respiratory system', ['respiratory', 'respiratory-lungs', 'respiratory-pleura']],
+    ['Skeleton and attachments', ['skeleton', 'origin', 'insertion']],
+    ['Nervous system', [ 'central', 'peripheral', 'meninges', 'senses']]
   ];
   function arrange() {
-    if (host.querySelectorAll('button[data-layer]').length !== 13) return false;
+    if (host.querySelectorAll('button[data-layer]').length === 0) return false;
     host.classList.add('layered-groups');
     groups.forEach(function (group) {
       var field = document.createElement('fieldset');
@@ -25,6 +29,7 @@
         var button = host.querySelector('button[data-layer="' + id + '"]');
         if (button) row.appendChild(button);
       });
+      if (!row.childElementCount) return;
       field.appendChild(row);
       host.appendChild(field);
     });

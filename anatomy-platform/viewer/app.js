@@ -79,6 +79,11 @@
   var boneList       = document.getElementById("boneList");
   var boneSearch     = document.getElementById("boneSearch");
   var boneCount      = document.getElementById("boneCount");
+  var searchStatus   = document.getElementById("searchStatus");
+  setIndexState("loading", "Opening the structure index… You can type now.");
+  var searchStates = new Map();
+  var pendingSelection = null;
+  var sceneReady = false;
   var selectionName  = document.getElementById("selectionName");
   var isolateBtn     = document.getElementById("isolateBtn");
   var ghostBtn       = document.getElementById("ghostBtn");
@@ -205,6 +210,10 @@
   function init() {
     var modelKey = getModelParam();
     modelPicker.value = modelKey;
+    var respiratoryGuide = document.getElementById("respiratoryGuide");
+    if (respiratoryGuide) respiratoryGuide.hidden = modelKey !== "respiratory" && modelKey !== "layered";
+    var endocrineGuide = document.getElementById("endocrineGuide");
+    if (endocrineGuide) endocrineGuide.hidden = modelKey !== "endocrine" && modelKey !== "layered";
 
     var configUrl = "models/" + modelKey + ".config.json";
 
@@ -246,10 +255,15 @@
   });
 
   function showFatalError(headline, detail) {
+    pendingSelection = null;
+    document.getElementById("modelProgress").hidden = true;
+    document.getElementById("modelPercent").textContent = "";
+    setIndexState("unavailable", "Structure search unavailable. Reload the page to try again.");
     resetBtn.disabled = true;
     downloadViewBtn.disabled = true;
     loadingOverlay.classList.remove("is-hidden");
-    loadingText.textContent = headline;
+    loadingOverlay.querySelector(".spinner").hidden = true;
+    loadingText.textContent = headline + " Reload the page to try again.";
     modelTitle.textContent = "Error";
     var detailEl = document.createElement("div");
     detailEl.className = "loading__detail";
@@ -264,8 +278,13 @@
     modelTitle.textContent = cfg.label || "Untitled Specimen";
     var hasMuscles = cfg.structureMembership && Object.keys(cfg.structureMembership).some(function (name) { return cfg.structureMembership[name] === "muscles"; });
     document.getElementById("muscleInformationCoverage").hidden = !hasMuscles;
-    if (hasMuscles) loadMuscleInformation();
-    if (document.documentElement.dataset.referenceCards === "review") loadReferenceInformation();
+    if (hasMuscles) {
+      var options = document.getElementById("muscleInformationCoverage").closest("details");
+      if (options) options.addEventListener("toggle", function () {
+        if (options.open) loadMuscleInformation();
+      });
+      if (!options || options.open) loadMuscleInformation();
+    }
     document.title = cfg.label ? cfg.label + " — Anatomy Viewer" : "Anatomy Viewer";
 
     viewer.setAttribute("alt", cfg.alt || (cfg.label || "Anatomy") + ": interactive 3D anatomy specimen. Select named structures using the structure index; use Text study & help for available descriptions.");
@@ -303,10 +322,15 @@
     }
 
     viewer.addEventListener("load", onModelLoaded, { once: true });
-    viewer.addEventListener("error", onModelError, { once: true });
-
-    if (cfg.preloadModel) viewer.setAttribute("loading", "eager");
-    viewer.src = cfg.glb;
+    window.loadAnatomyModel(viewer, cfg, onModelError);
+    // The config already names every material on grouped models. Keep these
+    // lightweight search records separate from the live WebGL materials.
+    var names = cfg.searchNames || Object.keys(cfg.structureMembership || {});
+    if (names.length) {
+      buildBoneList(names.map(function (name) { return {name:name}; }));
+      setIndexState("ready", "");
+      filterStructureList();
+    }
 
     buildPresetList(cfg.cameraPresets || []);
     buildHotspots(cfg.hotspots || []);
@@ -333,12 +357,28 @@
 
   var depthStages = ["Skin", "Fascia and connective tissue", "Bursae", "Tendon sheaths", "Muscles", "Tendons", "Skeleton with origins and insertions", "Nerves with skeleton"];
   var depthGroups = [];
+  var unifiedDepth = false;
   var skeletonDepth = 6;
   var nerveDepth = 7;
+  var respiratoryDepth = -1;
 
   function depthOpacity(group, depth) {
+    // On the combined model the eyes also fade with the outer skin.
+    if (unifiedDepth && group === "senses" && depth < 1) return 1 - depth;
     var stage = depthGroups.findIndex(function (groups) { return groups.indexOf(group) !== -1; });
+    if (group === "respiratory-pleura") return 0;
+    if (group === "endocrine" || group === "respiratory" || group === "respiratory-lungs") {
+      return stage === -1 ? 0 : Math.max(0, 1 - Math.abs(depth - stage));
+    }
     if (stage !== -1 && stage !== skeletonDepth && stage !== nerveDepth) return Math.max(0, Math.min(1, stage + 1 - depth));
+    if (unifiedDepth && (group === "skeleton" || isAttachmentGroup(group))) {
+      var boneOpacity = Math.max(0, Math.min(1, skeletonDepth + 1 - depth));
+      if (group === "skeleton") {
+        var respiratoryFocus = respiratoryDepth < 0 ? 0 : Math.max(0, 1 - Math.abs(depth - respiratoryDepth));
+        return boneOpacity * (1 - 0.72 * respiratoryFocus);
+      }
+      return boneOpacity * Math.max(0, Math.min(1, depth - skeletonDepth + 1));
+    }
     if (isAttachmentGroup(group)) return Math.max(0, Math.min(1, depth - (skeletonDepth - 1)));
     if (stage !== -1 && stage === nerveDepth) return Math.max(0, Math.min(1, depth - (nerveDepth - 1)));
     return 1;
@@ -372,7 +412,7 @@
     depthControls.range.setAttribute("aria-valuetext", description);
   }
 
-  function applyLayerDepth(value) {
+  function applyLayerDepth(value, frameStage) {
     if (!materialStates.length || markupModeOn) return;
     layerDepth = Math.max(0, Math.min(depthStages.length - 1, value));
     config.structureGroups.forEach(function (group) {
@@ -380,6 +420,12 @@
     });
     document.querySelectorAll('#layerButtons [data-layer]').forEach(syncLayerButton);
     applyLayerChange("", true);
+    if (frameStage && layerDepth === respiratoryDepth && config.respiratoryStageView) {
+      var viewIndex = config.cameraPresets.findIndex(function (preset) {
+        return preset.name === config.respiratoryStageView;
+      });
+      if (viewIndex >= 0) presetList.querySelectorAll(".preset-btn")[viewIndex].click();
+    }
     updateLayerDepthControls();
   }
 
@@ -394,22 +440,33 @@
   }
 
   function buildLayerDepth() {
+    unifiedDepth = getModelParam() === "layered";
+    var softTissues = unifiedDepth ? [
+      ["Tendon sheaths and bursae", ["sheaths", "bursae"]],
+      ["Muscles and tendons", ["muscles", "tendons"]],
+      ["Endocrine system", ["endocrine"]],
+      ["Respiratory system", ["respiratory", "respiratory-lungs"]]
+    ] : [
+      ["Bursae", ["bursae"]], ["Tendon sheaths", ["sheaths"]],
+      ["Muscles", ["muscles"]], ["Endocrine system", ["endocrine"]], ["Tendons", ["tendons"]]
+    ];
     var candidates = [
       ["Skin", ["skin", "head", "trunk", "upper", "lower"]],
-      ["Fascia and connective tissue", ["fascia"]], ["Bursae", ["bursae"]],
-      ["Tendon sheaths", ["sheaths"]], ["Muscles", ["muscles"]], ["Tendons", ["tendons"]],
+      ["Fascia and connective tissue", ["fascia"]]
+    ].concat(softTissues, [
       ["Skeleton with origins and insertions", ["skeleton"]],
-      ["Nerves with skeleton", ["central", "peripheral", "meninges", "senses", "eyes"]]
-    ].filter(function (stage) {
+      [unifiedDepth ? "Nervous system" : "Nerves with skeleton", ["central", "peripheral", "meninges", "senses", "eyes"]]
+    ]).filter(function (stage) {
       return config.structureGroups.some(function (group) { return stage[1].indexOf(group.id) !== -1; });
     });
     depthStages = candidates.map(function (stage) { return stage[0]; });
     depthGroups = candidates.map(function (stage) { return stage[1]; });
+    respiratoryDepth = depthGroups.findIndex(function (groups) { return groups.indexOf("respiratory") !== -1; });
     skeletonDepth = depthGroups.findIndex(function (groups) { return groups.indexOf("skeleton") !== -1; });
     nerveDepth = depthGroups.findIndex(function (groups) { return groups.indexOf("central") !== -1; });
     var field = document.createElement("fieldset");
     field.className = "layer-depth";
-    var help = "Slide to fade skin, fascia and connective tissue, bursae, tendon sheaths, muscles, and tendons. The skeleton shows linked origins in red and insertions in blue; placement review is pending. Unmatched surfaces stay hidden. Arrow keys adjust depth. Individual switches customize the layers. Removed structures stay removed.";
+    var help = "Slide to fade skin, fascia and connective tissue, bursae, tendon sheaths, muscles, and tendons. Available stages appear in the Go to stage menu. The skeleton shows linked origins in red and insertions in blue; placement review is pending. Unmatched surfaces stay hidden. Arrow keys adjust depth. Individual switches customize the layers. Removed structures stay removed.";
     field.innerHTML = '<legend title="' + help + '">Layer depth</legend>' +
       '<p id="layerDepthHelp" class="visually-hidden">' + help + '</p>' +
       '<label for="layerDepth" class="visually-hidden">Surface to deeper anatomy</label>' +
@@ -434,15 +491,15 @@
     depthControls.range.addEventListener("change", commitLayerDepth);
     depthControls.select.addEventListener("change", function () {
       depthBefore = viewerSnapshot();
-      applyLayerDepth(Number(depthControls.select.value));
+      applyLayerDepth(Number(depthControls.select.value), true);
       commitLayerDepth();
     });
     depthControls.back.addEventListener("click", function () {
-      applyLayerDepth(layerDepth === null ? 0 : Math.max(0, Math.ceil(layerDepth) - 1));
+      applyLayerDepth(layerDepth === null ? 0 : Math.max(0, Math.ceil(layerDepth) - 1), true);
       if (layerDepth !== null) visibilityChanged("Layer depth: " + depthDescription(layerDepth) + ".");
     });
     depthControls.next.addEventListener("click", function () {
-      applyLayerDepth(layerDepth === null ? 0 : Math.min(depthStages.length - 1, Math.floor(layerDepth) + 1));
+      applyLayerDepth(layerDepth === null ? 0 : Math.min(depthStages.length - 1, Math.floor(layerDepth) + 1), true);
       if (layerDepth !== null) visibilityChanged("Layer depth: " + depthDescription(layerDepth) + ".");
     });
     document.addEventListener("anatomy-visibility", updateLayerDepthControls);
@@ -470,8 +527,23 @@
         document.getElementById("modelReviewNote").textContent += " Surface selection adapter unavailable; use the structure index.";
       }
     }
-    buildBoneList();
+    sceneReady = true;
+    // Reuse the same buttons to preserve focus when the model arrives.
+    if (!searchStates.size || searchStates.size !== materialStates.length ||
+        materialStates.some(function (state) { return !searchStates.has(state.name); })) {
+      buildBoneList(materialStates);
+    } else {
+      materialStates.forEach(function (state) { searchStates.set(state.name, state); });
+    }
+    if (boneList.querySelector("button")) {
+      setIndexState("ready", "");
+    } else {
+      setIndexState("unavailable", "This model has no searchable structures.");
+    }
     restoreAll();
+    if (respiratoryDepth >= 0 && new URLSearchParams(window.location.search).get("stage") === "respiratory") {
+      applyLayerDepth(respiratoryDepth, true);
+    }
     filterStructureList();
 
     markupModeBtn.disabled = false;
@@ -479,6 +551,22 @@
     loadingOverlay.classList.add("is-hidden");
     if (window.AnatomyAccessibility) window.AnatomyAccessibility.loaded();
     visibilityChanged();
+    if (pendingSelection) {
+      var pending = pendingSelection;
+      pendingSelection = null;
+      var target = findState(pending.name);
+      if (target && isIndexedStructure(target)) {
+        selectIndexedStructure(target, pending.additive);
+        // The platform link can fire while the camera picker is still disabled.
+        var query = new URLSearchParams(location.search);
+        if (query.get("structure") === pending.name && query.has("view")) {
+          var index = (config.cameraPresets || []).findIndex(function (preset) {
+            return preset.name === query.get("view");
+          });
+          if (index >= 0) presetList.querySelectorAll(".preset-btn")[index].click();
+        }
+      } else searchStatus.textContent = "That structure is unavailable on this model.";
+    }
   }
 
   function onModelError() {
@@ -1143,6 +1231,8 @@
 
   function structureGroupId(state) {
     if (!state || !config || !config.structureMembership) return null;
+    var shared = config.sharedLayerMembership && config.sharedLayerMembership[state.name];
+    if (shared && layerVisibility[shared] === true) return shared;
     return config.structureMembership[state.name] || null;
   }
 
@@ -1226,6 +1316,7 @@
   }
 
   var referenceInformation = null;
+  var referenceLoading = false;
   var referenceInformationFailed = false;
 
   function referenceKey(label) {
@@ -1233,7 +1324,9 @@
   }
 
   function loadReferenceInformation() {
-    fetch("models/structure.details.json?v=2").then(function (response) {
+    if (referenceInformation || referenceInformationFailed || referenceLoading) return;
+    referenceLoading = true;
+    fetch("models/structure.details.json?v=20261209-study18").then(function (response) {
       if (!response.ok) throw new Error("Reference descriptions unavailable");
       return response.json();
     }).then(function (data) {
@@ -1245,7 +1338,7 @@
     }).catch(function () {
       referenceInformationFailed = true;
       updateMuscleDetails(selectedName);
-    });
+    }).finally(function () { referenceLoading = false; });
   }
 
   function updateMuscleDetails(name) {
@@ -1258,10 +1351,21 @@
     panel.hidden = !name || !config || (!muscle && !referencePreview);
     fields.textContent = "";
     sources.textContent = "";
+    var closeUpButton = document.getElementById("endocrineCloseUp");
+    if (closeUpButton) closeUpButton.hidden = true;
     if (panel.hidden) return;
     if (muscle) loadMuscleInformation();
+    else if (referencePreview) loadReferenceInformation();
     var entry = muscle ? muscleDetailsData && muscleDetailsData[name]
       : referenceInformation && referenceInformation[referenceKey(prettifyName(name))];
+    if (closeUpButton) {
+      closeUpButton.hidden = !(entry && entry.closeUp);
+      closeUpButton.onclick = closeUpButton.hidden ? null : function () {
+        applyIsolate(true);
+        applyCamera(entry.closeUp.orbit, entry.closeUp.target);
+        visibilityChanged("Close-up of " + prettifyName(name) + ". Nearby structures are faded.");
+      };
+    }
     var informationFields = muscle ? [["Name", prettifyName(name)], ["Origin", entry && entry.origin],
      ["Insertion", entry && entry.insertion], ["Action", entry && entry.action],
      ["Innervation", entry && entry.innervation]] : entry ? [["Name", prettifyName(name)],
@@ -1298,6 +1402,8 @@
 
   /* -------------------------------------------------------- Selection API */
 
+/* Platform multi-structure selection, 2026-12-08. */
+  var keepSelections = false;
   var selectionPanels = [];
   function refreshSelection() {
     selectedName = Array.from(selectedNames).pop() || null;
@@ -1307,30 +1413,42 @@
   function buildSelectionPanel(parent, id) {
     if (!parent) return;
     var panel = document.createElement("section");
-    panel.setAttribute("aria-label", "Multiple muscle selection");
+    panel.setAttribute("aria-label", "Multiple structure selection");
     panel.hidden = true;
     var help = document.createElement("p");
     help.id = id + "Help"; help.className = "empty-note";
-    help.textContent = "Click to select one muscle. Hold Ctrl while clicking to add or deselect muscles. Keyboard: Ctrl+Enter or Ctrl+Space on a named result or Select structure button. Isolate and Ghost Others apply to the group; details and Remove apply to the active muscle. Selecting a bone replaces the group. Clear selection does not restore removed anatomy.";
+    help.textContent = "Select one structure, or enable Keep multiple selections to add or deselect structures with each click. You can also hold Ctrl while clicking, or use Ctrl+Enter or Ctrl+Space on a named result or Select structure button. Isolate and Ghost Others apply to the group; details and Remove apply to the active structure. Clear selection does not restore removed anatomy.";
     var clear = document.createElement("button");
     clear.type = "button"; clear.className = "btn"; clear.textContent = "Clear selection";
     var list = document.createElement("ul");
-    list.setAttribute("aria-label", "Selected muscles and structures");
-    panel.append(help, clear, list);
+    list.setAttribute("aria-label", "Selected structures");
+    var toggleLabel = document.createElement("label");
+    toggleLabel.className = "multi-selection-toggle";
+    var toggle = document.createElement("input");
+    toggle.type = "checkbox";
+    toggle.setAttribute("aria-describedby", help.id);
+    toggleLabel.append(toggle, document.createTextNode("Keep multiple selections"));
+    panel.append(toggleLabel, help, clear, list);
+    toggle.addEventListener("change", function () {
+      keepSelections = toggle.checked;
+      selectionPanels.forEach(function (ui) { ui.toggle.checked = keepSelections; });
+    });
     // Keep group controls ahead of the potentially long Text Study result list.
     var tips = parent.querySelector("#screenReaderTipsTitle");
     if (tips) parent.insertBefore(panel, tips.closest("section"));
     else parent.appendChild(panel);
-    selectionPanels.push({panel:panel,clear:clear,list:list});
+    selectionPanels.push({panel:panel,clear:clear,list:list,toggle:toggle});
     clear.addEventListener("click", function () {
       clearSelection(); visibilityChanged("Selection cleared.", true);
       document.getElementById(panel.closest('dialog') ? 'studySearch' : 'boneSearch').focus();
     });
   }
   function renderSelectionPanels() {
-    var hasMuscles = config && config.structureMembership && Object.keys(config.structureMembership).some(function (name) { return config.structureMembership[name] === "muscles"; });
+
     selectionPanels.forEach(function (ui) {
-      ui.panel.hidden = !hasMuscles;
+      ui.panel.hidden = !config;
+      ui.toggle.checked = keepSelections;
+      ui.toggle.disabled = markupModeOn || !materialStates.length;
       ui.clear.disabled = !selectedNames.size || markupModeOn;
       ui.list.replaceChildren();
       selectedNames.forEach(function (name) {
@@ -1367,9 +1485,7 @@
     var selectable = findState(name);
     if (!selectable || !isStructureVisible(selectable)) return;
     if (!options.refresh) {
-      var muscle = config && config.structureMembership && config.structureMembership[name] === "muscles";
-      if (options.additive && muscle) {
-        selectedNames.forEach(function (item) { if (config.structureMembership[item] !== "muscles") selectedNames.delete(item); });
+      if (options.additive || keepSelections) {
         if (selectedNames.has(name)) {
           selectedNames.delete(name);
           refreshSelection();
@@ -1394,7 +1510,7 @@
 
     updateMuscleDetails(name);
     selectionName.textContent = selectedNames.size > 1
-      ? selectedNames.size + " muscles selected. Active: " + prettifyName(state.name)
+      ? selectedNames.size + " structures selected. Active: " + prettifyName(state.name)
       : prettifyName(state.name);
     selectionName.classList.remove("selection__name--empty");
 
@@ -1644,7 +1760,13 @@
   window.rankAnatomyStructureQuery = rankStructureQuery;
 
   function selectIndexedStructure(state, additive) {
+    additive = additive || keepSelections;
     if (markupModeOn || hiddenStructures.has(state.name)) return;
+    if (!sceneReady) {
+      pendingSelection = {name:state.name, additive:additive};
+      searchStatus.textContent = prettifyName(state.name) + " will open when the model is ready. Edit the search to cancel.";
+      return;
+    }
     var group = structureGroupId(state);
     var revealed = layerVisibility[group] === false;
     if (revealed) {
@@ -1673,10 +1795,12 @@
     }
   }
 
-  function buildBoneList() {
+  function buildBoneList(states) {
     boneList.innerHTML = "";
+    searchStates.clear();
+    states.forEach(function (state) { searchStates.set(state.name, state); });
 
-    if (!materialStates.length) {
+    if (!states.length) {
       boneList.innerHTML =
         '<li class="empty-note">No materials found in this model, so click-to-select is unavailable.</li>';
       boneCount.textContent = "";
@@ -1684,13 +1808,14 @@
       return;
     }
 
-    var indexed = materialStates.filter(isIndexedStructure);
+    var indexed = states.filter(isIndexedStructure);
     boneCount.textContent = "(" + indexed.length + ")";
 
     var sorted = indexed.slice().sort(function (a, b) {
       return prettifyName(a.name).localeCompare(prettifyName(b.name));
     });
 
+    var rows = document.createDocumentFragment();
     sorted.forEach(function (state) {
       var li = document.createElement("li");
       var btn = document.createElement("button");
@@ -1700,12 +1825,12 @@
       btn.setAttribute("aria-pressed", "false");
       btn.textContent = prettifyName(state.name);
       btn.addEventListener("click", function (event) {
-        selectIndexedStructure(state, event.ctrlKey);
+        selectIndexedStructure(searchStates.get(state.name), event.ctrlKey);
       });
       btn.addEventListener("keydown", function (event) {
         if (event.ctrlKey && (event.key === "Enter" || event.key === " ")) {
           event.preventDefault();
-          selectIndexedStructure(state, true);
+          selectIndexedStructure(searchStates.get(state.name), true);
         }
       });
       li.appendChild(btn);
@@ -1713,8 +1838,9 @@
       layerNote.className = "empty-note";
       layerNote.hidden = true;
       li.appendChild(layerNote);
-      boneList.appendChild(li);
+      rows.appendChild(li);
     });
+    boneList.appendChild(rows);
   }
 
   function markBoneListActive(name) {
@@ -1729,15 +1855,26 @@
     renderSelectionPanels();
   }
 
+  function setIndexState(state, message) {
+    boneList.dataset.indexState = state;
+    boneList.setAttribute("aria-busy", String(state === "loading"));
+    boneCount.textContent = "";
+    searchStatus.classList.toggle("visually-hidden", state === "ready" && sceneReady);
+    searchStatus.textContent = message;
+  }
+
   function filterStructureList() {
+    // The model load handler reapplies the current query after building the index.
+    if (boneList.dataset.indexState !== "ready") return;
     var q = boneSearch.value.trim().toLowerCase();
     var shown = 0;
 
     Array.prototype.forEach.call(boneList.children, function (li) {
       var btn = li.querySelector(".bone-btn");
       if (!btn) return;
-      btn.dataset.dissectionHidden = String(hiddenStructures.has(btn.dataset.mat));
-      var state = findState(btn.dataset.mat);
+      var hidden = String(hiddenStructures.has(btn.dataset.mat));
+      if (btn.dataset.dissectionHidden !== hidden) btn.dataset.dissectionHidden = hidden;
+      var state = searchStates.get(btn.dataset.mat);
       var group = state && structureGroupId(state);
       var layerHidden = layerVisibility[group] === false;
       var layer = layerHidden && config.structureGroups.find(function (entry) { return entry.id === group; });
@@ -1758,9 +1895,17 @@
     });
 
     boneCount.textContent = "(" + shown + ")";
-    document.getElementById("searchStatus").textContent = shown + " matching structures" + (q ? " for " + boneSearch.value.trim() : "") + ".";
+    if (!pendingSelection || sceneReady) {
+      searchStatus.textContent = shown + " matching structures" + (q ? " for " + boneSearch.value.trim() : "") + "." +
+        (sceneReady ? "" : " Choose a result to open it when the model is ready.");
+    }
   }
-  boneSearch.addEventListener("input", filterStructureList);
+  function cancelPendingSelection() {
+    pendingSelection = null;
+    filterStructureList();
+  }
+  boneSearch.addEventListener("input", cancelPendingSelection);
+  document.addEventListener("anatomy-cancel-pending", cancelPendingSelection);
   document.getElementById("muscleInformationOnly").addEventListener("change", filterStructureList);
 
   /* ------------------------------------------------- Click-to-select logic
@@ -1970,7 +2115,6 @@
   function addHotspotToScene(h) {
     var wrapper = document.createElement("button");
     wrapper.type = "button";
-    wrapper.setAttribute("aria-label", annotationTypeLabel(h.type) + ": " + h.label + (h.description ? ". " + h.description : ""));
     wrapper.className = "hotspot hotspot--" + h.type;
     wrapper.dataset.hotspotId = h.id;
     wrapper.dataset.annotationType = h.type;
@@ -1993,22 +2137,26 @@
     title.textContent = h.label;
 
     label.appendChild(type);
-    label.appendChild(title);
+    label.append(" ", title);
 
     if (h.muscle) {
       var muscle = document.createElement("span");
       muscle.className = "hotspot__detail";
       muscle.textContent = h.muscle;
-      label.appendChild(muscle);
+      label.append(" ", muscle);
     }
 
     if (h.description) {
       var description = document.createElement("span");
       description.className = "hotspot__detail";
       description.textContent = h.description;
-      label.appendChild(description);
+      label.append(" ", description);
     }
 
+    // Keep the same ordered name when the visible label is closed.
+    wrapper.setAttribute("aria-label", Array.from(label.children, function (part) {
+      return part.textContent;
+    }).join(". "));
     wrapper.appendChild(pin);
     wrapper.appendChild(label);
     wrapper.addEventListener("click", function () { focusHotspot(h.id); });

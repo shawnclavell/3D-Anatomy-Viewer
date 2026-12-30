@@ -40,7 +40,7 @@
   function syncResults() {
     var query = search.value.trim();
     var frozen = document.getElementById("markupModeBtn").getAttribute("aria-pressed") === "true";
-    list.hidden = !query || frozen;
+    list.hidden = !query || frozen || list.dataset.indexState !== "ready";
     var matches = Array.from(list.children).filter(function (li) { return li.querySelector("button") && li.style.display !== "none"; });
     if (query && window.rankAnatomyStructureQuery) {
       var previousOrder = matches.slice();
@@ -52,7 +52,7 @@
         matches.forEach(function (li) { list.appendChild(li); });
       }
     }
-    noResults.hidden = !query || matches.length > 0 || frozen;
+    noResults.hidden = list.hidden || matches.length > 0;
     noResults.textContent = "No matching structures.";
     list.querySelectorAll("button").forEach(function (button) {
       if (button.disabled !== frozen) button.disabled = frozen;
@@ -62,7 +62,7 @@
   document.addEventListener("anatomy-markup", syncResults);
   new MutationObserver(syncResults).observe(list, {
     childList:true, subtree:true, attributes:true,
-    attributeFilter:["data-hidden-layer", "data-dissection-hidden", "aria-pressed"]
+    attributeFilter:["data-index-state", "data-hidden-layer", "data-dissection-hidden", "aria-pressed"]
   });
   // Filtering changes li style. Read it after the search and visibility handlers finish.
   document.addEventListener("anatomy-visibility", syncResults);

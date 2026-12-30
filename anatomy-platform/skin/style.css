@@ -629,6 +629,12 @@ model-viewer {
 }
 
 #loadingOverlay.is-hidden { opacity: 0; }
+#loadingOverlay .spinner[hidden] ~ #loadingText {
+  max-width: calc(100% - 32px);
+  text-align: center;
+}
+#loadingOverlay .spinner[hidden] ~ #loadingText,
+#loadingOverlay .loading__detail { overflow-wrap: anywhere; }
 
 .spinner {
   width: 22px;
@@ -966,7 +972,7 @@ model-viewer {
 .loading__detail {
   font-family: var(--font-mono);
   font-size: 11px;
-  opacity: 0.7;
+  opacity: 1; /* a11y: full opacity */
   margin-top: 4px;
   text-transform: none;
   letter-spacing: 0;

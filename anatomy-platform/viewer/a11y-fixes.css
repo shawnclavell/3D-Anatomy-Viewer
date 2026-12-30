@@ -1,0 +1,9 @@
+/* Accessibility fixes layered on the shared viewer, 2026-12-25. Applied by a11y_fixes.py. */
+.platform-return { flex-shrink: 0; }
+.platform-return:not(:has(a)) { display: none; }
+/* Annotation list: show whole names at enlarged text and increased spacing (1.4.4, 1.4.12). */
+.hotspot-btn__label { overflow: visible; text-overflow: clip; white-space: normal; overflow-wrap: anywhere; }
+/* Pin labels: wrap, and move where a11y-fixes.js finds room, so none run off the model (1.4.10). */
+.hotspot .hotspot__label { box-sizing: border-box; width: max-content; max-width: min(260px, calc(100vw - 24px)); transform: translate(var(--label-x, 0px), calc(-50% + var(--label-y, 0px))); }
+.hotspot .hotspot__label span { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 760px) { .hotspot.is-found .hotspot__label { max-width: min(260px, calc(100vw - 24px)); } }

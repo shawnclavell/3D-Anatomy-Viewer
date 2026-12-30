@@ -12,6 +12,7 @@ input, select, textarea { border-color: #7d8992; }
 .btn { transition: none; }
 .btn--accent.btn--active:hover { background: var(--accent); }
 :focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
+#viewer:focus-visible { outline-offset: -4px; }
 .bone-list { padding: 5px; }
 .bone-btn[aria-pressed="true"]::before { content: "Selected: "; }
 .hotspot { font: inherit; text-align: left; color: inherit; background: transparent; border: 0; padding: 7px; min-width: 24px; min-height: 24px; }

@@ -15,6 +15,7 @@
   .mobile-study-layout .access-controls > button, .mobile-study-layout #viewerTools > summary { min-width: 0; min-height: 44px; font: inherit; font-size: .8rem; padding: 8px 3px; text-align: center; color: var(--ink); background: var(--panel); border: 1px solid #7d8992; border-radius: 4px; }
   .mobile-study-layout #viewerTools { min-width: 0; }
   .mobile-study-layout #viewerTools > summary { list-style: none; box-sizing: border-box; }
+  .mobile-study-layout #viewerTools > summary:focus { outline: 3px solid var(--focus-ring); outline-offset: -4px; }
   .mobile-study-layout #viewerTools > summary::-webkit-details-marker { display: none; }
   .mobile-study-layout .access-controls > #fullscreenBtn { position: static; width: 100%; }
   .mobile-study-layout .viewer-tools-body .reference-toolbar { display: flex; flex-wrap: wrap !important; }

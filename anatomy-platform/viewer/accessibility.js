@@ -51,7 +51,7 @@
   var controls = document.createElement("div");
   controls.className = "access-controls";
   controls.innerHTML = '<button type="button" id="openStudyBtn" aria-haspopup="dialog">Text study &amp; help</button>' +
-    '<details id="cameraControls"><summary>Camera controls</summary><div class="camera-controls" role="group" aria-label="Camera controls without dragging">' +
+    '<details id="cameraControls"><summary>Camera controls</summary><p>With the 3D model focused, use the arrow keys to rotate and W, A, S, D to pan.</p><div class="camera-controls" role="group" aria-label="Camera controls without dragging">' +
     '<button type="button" data-camera="left">Rotate left</button><button type="button" data-camera="right">Rotate right</button>' +
     '<button type="button" data-camera="up">Rotate up</button><button type="button" data-camera="down">Rotate down</button>' +
     '<button type="button" data-camera="in">Zoom in</button><button type="button" data-camera="out">Zoom out</button>' +
@@ -76,7 +76,7 @@
   var instructions = document.createElement("p");
   instructions.id = "viewerInstructions";
   instructions.className = "visually-hidden";
-  instructions.textContent = "Interactive anatomy model. Use the structure search and buttons to select anatomy without clicking the model. Camera controls provide rotation, pan and zoom without dragging. Text study and help contains the available teaching descriptions. Tab moves to the next control; Escape closes an open study dialog.";
+  instructions.textContent = "Interactive anatomy model. Use the structure search and buttons to select anatomy without clicking the model. Use the arrow keys to rotate. Use W to pan up, A left, S down, and D right. Camera buttons also provide rotation, pan and zoom without dragging. Text study and help contains the available teaching descriptions. Tab moves to the next control; Escape closes an open study dialog.";
   stage.appendChild(instructions);
 
   var dialog = document.createElement("dialog");
@@ -85,6 +85,7 @@
   dialog.setAttribute("aria-labelledby", "textStudyTitle");
   dialog.innerHTML = '<button type="button" id="closeStudyBtn">Close text study</button>' +
     '<h2 id="textStudyTitle">Text study and keyboard help</h2>' +
+    '<p id="studyRespiratoryGuide" hidden><a href="respiratory-study.html">Respiratory airflow and gas exchange study guide</a></p>' +
     '<section aria-labelledby="screenReaderTipsTitle"><h3 id="screenReaderTipsTitle">Screen-reader reading tips</h3>' +
     '<p>Tab visits controls; it does not read every paragraph. Use your screen reader to read the text and named structures below. The 3D image itself is not a complete text description.</p>' +
     '<p>In NVDA, use your configured NVDA modifier key: Insert, or Caps Lock if enabled. These are screen-reader commands, not viewer shortcuts.</p>' +
@@ -92,12 +93,14 @@
     '<li>Stop speech: Ctrl.</li><li>In browse mode, use the arrow keys to read content. NVDA+Space switches between browse and focus modes when needed.</li></ul>' +
     '<p>If navigating the Canvas embed is difficult, try the separate-tab viewer link provided below the embed. <a href="https://www.nvaccess.org/get-help/accessibility-testing-with-nvda-free-sample/" target="_blank" rel="noopener">NV Access reading and navigation guide (opens a new tab)</a>.</p></section>' +
     '<h3>Viewer keyboard controls</h3>' +
-    '<p>Use Tab and Shift+Tab to move between controls, and Enter or Space to activate buttons. Search the structure index to select anatomy. Camera buttons rotate, pan and zoom without dragging. In fullscreen, this text study view provides structure selection and the available teaching notes.</p>' +
+    '<p>Use Tab and Shift+Tab to move between controls, and Enter or Space to activate buttons. Search the structure index to select anatomy. Tab to the 3D model to use the arrow keys to rotate and W, A, S, or D to pan up, left, down, or right. Camera buttons rotate, pan and zoom without dragging. In fullscreen, this text study view provides structure selection and the available teaching notes.</p>' +
     '<p>Freeze &amp; Mark Up supports pen drawing and typed labels. Use the horizontal and vertical position fields with Place typed label to add text without a mouse. Download your work before Resume 3D clears it. Freehand drawing is visual; typed labels are also listed as text.</p>' +
     '<p id="studyCoverage">The available names and teaching notes are provided below. This is a text view of existing content; detailed spatial descriptions and an equivalent path for every course learning objective are still being reviewed.</p>' +
     '<label for="studySearch">Search text study</label><input id="studySearch" type="search" autocomplete="off" placeholder="Search names and teaching notes">' +
     '<p id="studyCount" role="status" aria-atomic="true"></p><section id="studySelectedDetails" aria-label="Selected structure information"></section><div id="studyContent"></div>';
   stage.appendChild(dialog);
+  document.getElementById("studyRespiratoryGuide").hidden =
+    !["respiratory", "layered"].includes(new URLSearchParams(window.location.search).get("model"));
   var dialogStatus = document.createElement("div");
   dialogStatus.id = "studyActionStatus";
   dialogStatus.className = "visually-hidden";
@@ -287,7 +290,13 @@
   }
   var detailsPanel = document.getElementById("muscleDetails");
   if (detailsPanel) new MutationObserver(function () { if (dialog.open) updateSelectedDetails(); }).observe(detailsPanel, {childList:true,subtree:true,attributes:true});
+  var studyList = document.getElementById("boneList");
+  new MutationObserver(function () {
+    if (dialog.open) renderStudy();
+  }).observe(studyList, {attributes: true, attributeFilter: ["data-index-state"]});
+
   function renderStudy() {
+    var indexState = studyList.dataset.indexState;
     var oldFocus = document.activeElement;
     var hadResultFocus = content.contains(oldFocus);
     var focusKey = hadResultFocus ? oldFocus.getAttribute("data-study-key") : null;
@@ -296,7 +305,7 @@
     var matches = 0;
     el("h3", "Structures", content);
     var list = el("ul", "", content);
-    var buttons = Array.prototype.slice.call(document.querySelectorAll("#boneList .bone-btn"));
+    var buttons = indexState === "ready" ? Array.from(studyList.querySelectorAll(".bone-btn")) : [];
     if (query && window.rankAnatomyStructureQuery) buttons.sort(function (a, b) {
       return window.rankAnatomyStructureQuery(a.textContent, query) -
         window.rankAnatomyStructureQuery(b.textContent, query);
@@ -324,6 +333,11 @@
       });
       button.addEventListener("click", function (event) {
         source.dispatchEvent(new MouseEvent("click", { bubbles: true, ctrlKey: event.ctrlKey }));
+        if (!modelLoaded) {
+          count.textContent = document.getElementById("searchStatus").textContent;
+          announce(count.textContent);
+          return;
+        }
         list.querySelectorAll("button[data-study-key]").forEach(function (b) {
           var key = b.getAttribute("data-study-key").slice("structure:".length);
           var original = Array.prototype.find.call(document.querySelectorAll("#boneList button"), function (item) { return item.dataset.mat === key; });
@@ -335,7 +349,9 @@
         updateSelectedDetails();
       });
     });
-    if (!buttons.length) el("p", "Structure names become available when the model loads. Teaching notes below do not require the 3D file.", content);
+    if (indexState !== "ready" && indexState !== "unavailable") {
+      el("p", "Structure names become available when the model loads. Teaching notes below do not require the 3D file.", content);
+    }
     el("h3", "Teaching annotations", content);
     var notes = config && config.hotspots || [];
     notes.forEach(function (note) {
@@ -358,7 +374,13 @@
       });
     });
     if (!notes.length) el("p", "No teaching annotations have been added for this model.", content);
-    count.textContent = matches + " matching structures and teaching annotations.";
+    if (indexState === "ready") {
+      count.textContent = matches + " matching structures and teaching annotations.";
+    } else {
+      count.textContent = indexState === "unavailable"
+        ? "Structures are unavailable. Reload the page to try again."
+        : "Structures are still loading.";
+    }
     updateSelectedDetails();
     // A delayed search rebuild must not strand focus on a removed result.
     if (hadResultFocus && dialog.open) {
@@ -389,6 +411,7 @@
     if (studyReturnFocus && studyReturnFocus.isConnected) studyReturnFocus.focus();
   });
   search.addEventListener("input", function () {
+    if (!modelLoaded) document.dispatchEvent(new Event("anatomy-cancel-pending"));
     window.clearTimeout(searchTimer);
     searchTimer = window.setTimeout(function () {
       searchTimer = null;
@@ -432,6 +455,21 @@
       }
       announce(button.textContent + ".");
     });
+  });
+  var cameraShortcuts = new Map([
+    ["ArrowLeft", "left"], ["ArrowRight", "right"],
+    ["ArrowUp", "up"], ["ArrowDown", "down"],
+    ["w", "pan-up"], ["a", "pan-left"], ["s", "pan-down"], ["d", "pan-right"]
+  ]);
+  viewer.setAttribute("aria-keyshortcuts", "ArrowLeft ArrowRight ArrowUp ArrowDown W A S D");
+  viewer.addEventListener("keydown", function (event) {
+    if (!modelLoaded || markupActive || dialog.open || event.defaultPrevented || event.target !== viewer ||
+        event.ctrlKey || event.altKey || event.metaKey || event.shiftKey || event.isComposing) return;
+    var key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
+    var direction = cameraShortcuts.get(key);
+    if (!direction) return;
+    event.preventDefault();
+    controls.querySelector('[data-camera="' + direction + '"]').click();
   });
   document.addEventListener("anatomy-markup", function (event) {
     var active = event.detail.active;

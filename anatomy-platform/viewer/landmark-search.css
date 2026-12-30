@@ -1,0 +1,14 @@
+.landmark-results { margin-top: 12px; }
+.landmark-results[hidden] { display: none; }
+.landmark-results h3 { margin: 0 0 6px; font-size: 1rem; }
+.landmark-results ul { margin: 0; padding: 0; list-style: none; }
+.landmark-results li { padding: 4px 0; }
+.landmark-results button, .landmark-results a { display: flex; align-items: center; box-sizing: border-box; width: 100%; min-height: 44px; padding: 6px 10px; border: 1px solid #7d8992; border-radius: 3px; background: #1b1f23; color: #e9e2d0; font: inherit; text-align: left; overflow-wrap: anywhere; }
+.landmark-results a { color: #9bdce5; }
+.landmark-results__note { display: block; padding: 2px 10px; color: #b8c1c7; font-size: 0.875rem; }
+@media (forced-colors: active) { .landmark-results button, .landmark-results a { border-color: ButtonText; } }
+.landmark-results:not([hidden]) + .empty-note { display: none; }
+.hotspot.is-found { visibility: visible; z-index: 2; }
+.hotspot.is-found .hotspot__label { opacity: 1; pointer-events: auto; }
+.hotspot.is-found.is-label-dismissed .hotspot__label { opacity: 0; pointer-events: none; }
+@media (max-width: 760px) { .hotspot.is-found .hotspot__label { box-sizing: border-box; width: max-content; max-width: calc(50vw - 28px); white-space: normal; overflow-wrap: anywhere; } .hotspot.is-found .hotspot__label span { white-space: normal; } }

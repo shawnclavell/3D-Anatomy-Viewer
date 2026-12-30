@@ -83,7 +83,7 @@ fetch('registry.json').then(response => {
   }
   renderResults();
 }).catch(() => {
-  document.getElementById('inventory').textContent = 'The registry could not load. Open this package through the local web server described in README.md, then reload.';
+  document.getElementById('inventory').textContent = 'The anatomy list could not load. Reload the page to try again.';
 });
 search.addEventListener('input', () => { visibleCount = 40; renderResults(); });
 model.addEventListener('change', () => { visibleCount = 40; renderResults(); });

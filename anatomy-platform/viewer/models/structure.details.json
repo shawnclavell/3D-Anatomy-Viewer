@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedDate": "2026-11-10",
-  "scope": "25 structure families: initial limb, nerve and skin cards plus eight skull bone families. Exact name matching only; displayed model labels retain side.",
+  "checkedDate": "2026-12-09",
+  "scope": "293 references, including 258 authored core BIO201 study entries and 185 text-only study topics without a verified whole-structure model link. Exact aliases only; numbered and sided model labels are retained. Instructor review pending.",
   "entries": [
     {
       "id": "humerus",
@@ -433,6 +433,4554 @@
         {
           "title": "OpenStax Anatomy and Physiology 2e — The Skull",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "endocrine-hypothalamus",
+      "aliases": [
+        "Hypothalamus"
+      ],
+      "type": "Neuroendocrine region",
+      "location": "Floor of the third ventricle.",
+      "relations": "The pituitary lies inferior to the hypothalamus.",
+      "description": "Controls anterior pituitary secretion and synthesizes ADH and oxytocin.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.06204m",
+        "target": "0.00000m 1.61414m 0.01239m"
+      }
+    },
+    {
+      "id": "endocrine-anterior-pituitary",
+      "aliases": [
+        "Anterior pituitary"
+      ],
+      "type": "Glandular lobe",
+      "location": "Anterior portion of the pituitary in the sella turcica.",
+      "relations": "The posterior pituitary lies behind it.",
+      "description": "Hypothalamic signals regulate release of hormones including TSH and ACTH.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "90deg 90deg 0.05500m",
+        "target": "0.00000m 1.60171m 0.01740m"
+      }
+    },
+    {
+      "id": "endocrine-posterior-pituitary",
+      "aliases": [
+        "Posterior pituitary"
+      ],
+      "type": "Neural lobe",
+      "location": "Posterior portion of the pituitary in the sella turcica.",
+      "relations": "Axons connect this lobe to the hypothalamus.",
+      "description": "Releases ADH and oxytocin synthesized in the hypothalamus.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "90deg 90deg 0.05500m",
+        "target": "0.00000m 1.60124m 0.01521m"
+      }
+    },
+    {
+      "id": "endocrine-pineal-gland",
+      "aliases": [
+        "Pineal gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "Near the posterior roof of the third ventricle.",
+      "relations": "Posterior to the hypothalamus.",
+      "description": "Secretes melatonin and helps coordinate circadian rhythms.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "90deg 90deg 0.05500m",
+        "target": "0.00000m 1.61599m -0.02289m"
+      }
+    },
+    {
+      "id": "endocrine-thyroid-gland",
+      "aliases": [
+        "Thyroid gland",
+        "Left Superior parathyroid gland",
+        "Right Superior parathyroid gland",
+        "Left Inferior parathyroid gland",
+        "Right Inferior parathyroid gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "Anterior neck below the larynx.",
+      "relations": "The lobes flank the trachea. The parathyroids lie on the posterior surface.",
+      "description": "Follicular cells produce T3 and T4, which regulate metabolic activity.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.15561m",
+        "target": "0.00000m 1.47172m 0.01624m"
+      }
+    },
+    {
+      "id": "endocrine-parathyroid-gland",
+      "aliases": [
+        "Left Superior parathyroid gland",
+        "Right Superior parathyroid gland",
+        "Left Inferior parathyroid gland",
+        "Right Inferior parathyroid gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "On the posterior surface of the thyroid.",
+      "relations": "The selected label identifies its side and superior or inferior position in this model.",
+      "description": "Falling blood calcium stimulates PTH release. The modeled surfaces are simplified.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "180deg 90deg 0.11721m",
+        "target": "0.00000m 1.47025m -0.00191m"
+      }
+    },
+    {
+      "id": "endocrine-lobe-of-thymus",
+      "aliases": [
+        "Left lobe of thymus",
+        "Right lobe of thymus"
+      ],
+      "type": "Lymphoid organ",
+      "location": "Upper anterior chest behind the sternum.",
+      "relations": "The two lobes lie anterior to the great vessels.",
+      "description": "Thymic epithelial signals support T-cell maturation.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.19720m",
+        "target": "0.01792m 1.34133m 0.05092m"
+      }
+    },
+    {
+      "id": "endocrine-pancreas",
+      "aliases": [
+        "Pancreas"
+      ],
+      "type": "Mixed endocrine and exocrine organ",
+      "location": "Upper abdomen behind the stomach.",
+      "relations": "The head lies near the duodenum and the tail extends toward the spleen.",
+      "description": "Within the islets, beta cells release insulin and alpha cells release glucagon. The mesh shows the whole organ.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.37805m",
+        "target": "0.01360m 1.11600m 0.02155m"
+      }
+    },
+    {
+      "id": "endocrine-adrenal-gland",
+      "aliases": [
+        "Left Adrenal gland",
+        "Right Adrenal gland"
+      ],
+      "type": "Endocrine gland",
+      "location": "Above the kidney on the indicated side.",
+      "relations": "The medulla lies deep to the surrounding cortex.",
+      "description": "The cortex secretes steroid hormones including cortisol and aldosterone. The medulla releases catecholamines.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.44168m",
+        "target": "0.00648m 1.15165m -0.01541m"
+      }
+    },
+    {
+      "id": "endocrine-testis",
+      "aliases": [
+        "Left Testis",
+        "Right Testis"
+      ],
+      "type": "Gonad",
+      "location": "Within the scrotum on the indicated side.",
+      "relations": "Leydig cells lie between seminiferous tubules.",
+      "description": "Leydig cells produce testosterone. Sertoli cells produce inhibin.",
+      "status": "Instructor review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e, chapter 17",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction"
+        }
+      ],
+      "closeUp": {
+        "orbit": "0deg 90deg 0.19984m",
+        "target": "0.00000m 0.74137m 0.05615m"
+      }
+    },
+    {
+      "id": "atlas_c1",
+      "aliases": [
+        "Atlas (C1)"
+      ],
+      "type": "Bone",
+      "location": "Uppermost vertebra, beneath the skull.",
+      "relations": "Occipital condyles above; axis below.",
+      "description": "A bony ring supporting the head.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "axis_c2",
+      "aliases": [
+        "Axis (C2)"
+      ],
+      "type": "Bone",
+      "location": "Second neck vertebra, below the atlas.",
+      "relations": "Its dens meets the atlas.",
+      "description": "Provides a pivot for head rotation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "cervical_vertebrae",
+      "aliases": [
+        "Cervical vertebrae (C3)",
+        "Cervical vertebrae (C4)",
+        "Cervical vertebrae (C5)",
+        "Cervical vertebrae (C6)",
+        "Cervical vertebrae (C7)"
+      ],
+      "type": "Bone",
+      "location": "Neck, between C2 and the thoracic region.",
+      "relations": "Neighboring vertebrae and intervertebral discs.",
+      "description": "Typical cervical vertebrae have small bodies and transverse foramina.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_vertebrae",
+      "aliases": [
+        "Thoracic vertebrae (T1)",
+        "Thoracic vertebrae (T2)",
+        "Thoracic vertebrae (T3)",
+        "Thoracic vertebrae (T4)",
+        "Thoracic vertebrae (T5)",
+        "Thoracic vertebrae (T6)",
+        "Thoracic vertebrae (T7)",
+        "Thoracic vertebrae (T8)",
+        "Thoracic vertebrae (T9)",
+        "Thoracic vertebrae (T10)",
+        "Thoracic vertebrae (T11)",
+        "Thoracic vertebrae (T12)"
+      ],
+      "type": "Bone",
+      "location": "Thoracic back, between cervical and lumbar regions.",
+      "relations": "Articulate with ribs and adjacent vertebrae.",
+      "description": "Rib facets distinguish this vertebral region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+        }
+      ]
+    },
+    {
+      "id": "lumbar_vertebrae",
+      "aliases": [
+        "Lumbar vertebrae (L1)",
+        "Lumbar vertebrae (L2)",
+        "Lumbar vertebrae (L3)",
+        "Lumbar vertebrae (L4)",
+        "Lumbar vertebrae (L5)"
+      ],
+      "type": "Bone",
+      "location": "Lower back, between T12 and the sacrum.",
+      "relations": "Adjacent vertebrae and intervertebral discs.",
+      "description": "Large vertebral bodies support substantial body weight.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Axial Skeleton Chapter Review",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review"
+        }
+      ]
+    },
+    {
+      "id": "sacrum",
+      "aliases": [
+        "Sacrum"
+      ],
+      "type": "Bone",
+      "location": "Posterior pelvis, below L5.",
+      "relations": "Joins the hip bones and coccyx.",
+      "description": "Triangular bone formed from fused sacral vertebrae.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "coccyx",
+      "aliases": [
+        "Coccyx"
+      ],
+      "type": "Bone",
+      "location": "Inferior end of the vertebral column.",
+      "relations": "Meets the sacrum above.",
+      "description": "The tailbone consists of small fused vertebrae.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sternal_manubrium",
+      "aliases": [
+        "Manubrium of sternum"
+      ],
+      "type": "Bone part",
+      "location": "Superior portion of the sternum.",
+      "relations": "Clavicles, first ribs, and sternal body.",
+      "description": "Its junction with the body forms the sternal angle.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_body",
+      "aliases": [
+        "Body of sternum"
+      ],
+      "type": "Bone part",
+      "location": "Central, elongated portion of the sternum.",
+      "relations": "Manubrium above; xiphoid process below; costal cartilages laterally.",
+      "description": "Contributes to the anterior thoracic cage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "midbrain",
+      "aliases": [
+        "Midbrain"
+      ],
+      "type": "Central nervous system",
+      "location": "Brainstem between the thalamus and pons.",
+      "relations": "The cerebral aqueduct passes through it.",
+      "description": "Includes centers involved in orienting to sensory stimuli.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "pons",
+      "aliases": [
+        "Pons"
+      ],
+      "type": "Central nervous system",
+      "location": "Brainstem between midbrain and medulla.",
+      "relations": "Connects strongly with the cerebellum.",
+      "description": "Relays information and helps regulate vital functions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "medulla_oblongata",
+      "aliases": [
+        "Medulla oblongata"
+      ],
+      "type": "Central nervous system",
+      "location": "Lowest brainstem region, above the spinal cord.",
+      "relations": "Pons above; spinal cord below.",
+      "description": "Contains pathways and centers regulating breathing and cardiovascular activity.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "thalamus",
+      "aliases": [
+        "Thalamus"
+      ],
+      "type": "Central nervous system",
+      "location": "Diencephalon, deep beneath the cerebrum.",
+      "relations": "Paired masses border the third ventricle.",
+      "description": "Processes and relays most sensory information toward cerebral cortex.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "corpus_callosum",
+      "aliases": [
+        "Corpus callosum"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep within the cerebrum.",
+      "relations": "Links the two cerebral hemispheres.",
+      "description": "A major white-matter route for communication between hemispheres.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cranial_i",
+      "aliases": [
+        "Olfactory nerve (I)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Nasal cavity toward anterior brain.",
+      "relations": "Olfactory epithelium and bulb.",
+      "description": "CN I: sensory pathway for smell.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cranial_ii",
+      "aliases": [
+        "Optic nerve (II)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Orbit toward the diencephalon.",
+      "relations": "Retina and optic chiasm.",
+      "description": "CN II: sensory pathway for vision.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "cranial_iii",
+      "aliases": [
+        "Oculomotor nerve (III)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Midbrain to orbit.",
+      "relations": "Most extraocular muscles and upper-eyelid elevator.",
+      "description": "CN III: motor control of eye movement; also carries parasympathetic fibers.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cranial_iv",
+      "aliases": [
+        "Trochlear nerve (IV)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Midbrain to orbit.",
+      "relations": "Superior oblique muscle.",
+      "description": "CN IV: motor pathway for eye movement.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cranial_v",
+      "aliases": [
+        "Trigeminal nerve (V)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Brainstem to face.",
+      "relations": "Facial sensory territories and chewing muscles.",
+      "description": "CN V: mixed sensory and motor nerve.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cranial_vi",
+      "aliases": [
+        "Abducens nerve (VI)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Brainstem to orbit.",
+      "relations": "Lateral rectus muscle.",
+      "description": "CN VI: motor pathway that turns the eye outward.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Peripheral Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cranial_vii",
+      "aliases": [
+        "Facial nerve (VII)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Brainstem toward face.",
+      "relations": "Facial-expression muscles and taste pathways.",
+      "description": "CN VII: mixed nerve; facial movement, taste and parasympathetic functions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "cranial_viii",
+      "aliases": [
+        "Vestibulocochlear nerve (VIII)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Inner ear to brainstem.",
+      "relations": "Cochlear and vestibular divisions.",
+      "description": "CN VIII: sensory signals for hearing and balance.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "cranial_ix",
+      "aliases": [
+        "Glossopharyngeal nerve (IX)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Brainstem toward tongue and throat.",
+      "relations": "Posterior tongue and swallowing pathways.",
+      "description": "CN IX: mixed nerve with taste, sensory, motor and parasympathetic roles.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "cranial_x",
+      "aliases": [
+        "Vagus nerve (X)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Brainstem toward neck, thorax and abdomen.",
+      "relations": "Throat and visceral targets.",
+      "description": "CN X: mixed nerve; includes parasympathetic control of many internal organs.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "cranial_xi",
+      "aliases": [
+        "Accessory nerve (XI)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Upper spinal cord toward neck muscles.",
+      "relations": "Trapezius and sternocleidomastoid.",
+      "description": "CN XI: motor supply supporting shoulder and head movements.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "cranial_xii",
+      "aliases": [
+        "Hypoglossal nerve (XII)"
+      ],
+      "type": "Cranial nerve",
+      "location": "Medulla toward tongue.",
+      "relations": "Most tongue muscles.",
+      "description": "CN XII: motor supply for tongue movement.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — Cranial Nerve Functions",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-3-the-cranial-nerve-exam"
+        }
+      ]
+    },
+    {
+      "id": "lateral_ventricle",
+      "aliases": [
+        "Lateral ventricle"
+      ],
+      "type": "Central nervous system",
+      "location": "In each cerebral hemisphere.",
+      "relations": "Connects to the third ventricle.",
+      "description": "Paired CSF-filled cavities.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "third_ventricle",
+      "aliases": [
+        "Third ventricle"
+      ],
+      "type": "Central nervous system",
+      "location": "Midline diencephalon.",
+      "relations": "Between lateral ventricles and cerebral aqueduct.",
+      "description": "Part of the CSF pathway.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "fourth_ventricle",
+      "aliases": [
+        "Fourth ventricle"
+      ],
+      "type": "Central nervous system",
+      "location": "Between brainstem and cerebellum.",
+      "relations": "Receives the cerebral aqueduct.",
+      "description": "Opens toward the subarachnoid space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cerebral_aqueduct",
+      "aliases": [
+        "Cerebral aqueduct",
+        "Aqueduct of midbrain"
+      ],
+      "type": "Central nervous system",
+      "location": "Within the midbrain.",
+      "relations": "Joins third and fourth ventricles.",
+      "description": "Narrow CSF channel.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "choroid_plexus",
+      "aliases": [
+        "Choroid plexus"
+      ],
+      "type": "Central nervous system",
+      "location": "Within ventricles.",
+      "relations": "Vascular tissue with specialized ependymal cells.",
+      "description": "Produces CSF.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "central_canal",
+      "aliases": [
+        "Central canal"
+      ],
+      "type": "Spinal cord",
+      "location": "Central spinal gray matter.",
+      "relations": "Continuous with fourth ventricle.",
+      "description": "Small CSF-containing channel.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "anterior_spinal_horn",
+      "aliases": [
+        "Anterior horn of spinal cord",
+        "Ventral horn"
+      ],
+      "type": "Spinal cord",
+      "location": "Anterior spinal gray matter.",
+      "relations": "Axons exit through ventral roots.",
+      "description": "Contains somatic motor neuron cell bodies.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "posterior_spinal_horn",
+      "aliases": [
+        "Posterior horn of spinal cord",
+        "Dorsal horn"
+      ],
+      "type": "Spinal cord",
+      "location": "Posterior spinal gray matter.",
+      "relations": "Receives input from dorsal roots.",
+      "description": "Processes sensory information.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "spinal_white_matter",
+      "aliases": [
+        "White matter of spinal cord"
+      ],
+      "type": "Spinal cord",
+      "location": "Outside spinal gray matter.",
+      "relations": "Organized into columns and tracts.",
+      "description": "Carries ascending and descending signals.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "cauda_equina",
+      "aliases": [
+        "Cauda equina"
+      ],
+      "type": "Spinal nerve roots",
+      "location": "Below the end of spinal cord.",
+      "relations": "Descending spinal nerve roots.",
+      "description": "Connects lower cord segments with exit levels.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "spinal_dura",
+      "aliases": [
+        "Spinal dura"
+      ],
+      "type": "Meninges",
+      "location": "Outer covering of spinal cord.",
+      "relations": "Outside arachnoid; inside spinal epidural space.",
+      "description": "Tough protective meninx.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "falx_cerebri",
+      "aliases": [
+        "Falx cerebri"
+      ],
+      "type": "Meninges",
+      "location": "Between cerebral hemispheres.",
+      "relations": "Dural fold in longitudinal fissure.",
+      "description": "Helps support brain position.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "tentorium_cerebelli",
+      "aliases": [
+        "Tentorium cerebelli"
+      ],
+      "type": "Meninges",
+      "location": "Above cerebellum.",
+      "relations": "Below occipital lobes.",
+      "description": "Dural partition separating these regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "meninges_overview",
+      "title": "Meninges: three-layer overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Around brain and spinal cord.",
+      "relations": "Dura outside, arachnoid middle, pia against CNS.",
+      "description": "Three connective-tissue coverings.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "subarachnoid_space",
+      "title": "Subarachnoid space",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Between arachnoid and pia.",
+      "relations": "Surrounds brain and spinal cord.",
+      "description": "Contains CSF and vessels.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — CNS Coverings and CSF Circulation",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "spinal_gray_horns",
+      "title": "Spinal gray-matter horns",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Inner spinal cord.",
+      "relations": "Dorsal horns process sensory input; ventral horns contain somatic motor neurons.",
+      "description": "Lateral horns include autonomic neurons.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Central Nervous System",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+        }
+      ]
+    },
+    {
+      "id": "caudate_nucleus",
+      "aliases": [
+        "Caudate nucleus"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep in each cerebral hemisphere.",
+      "relations": "Curves alongside the lateral ventricle.",
+      "description": "With the putamen, forms the dorsal striatum, an input region of basal-ganglia circuits.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "putamen",
+      "aliases": [
+        "Putamen"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep in each cerebral hemisphere.",
+      "relations": "Separated from the caudate by the anterior internal capsule; joins globus pallidus in the lentiform nucleus.",
+      "description": "Receives cortical input for basal-ganglia processing, including motor information.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "globus_pallidus",
+      "aliases": [
+        "Globus pallidus"
+      ],
+      "type": "Central nervous system",
+      "location": "Deep forebrain, within the lentiform nucleus.",
+      "relations": "Grouped anatomically with the putamen; has internal and external segments.",
+      "description": "Its internal segment is a major basal-ganglia output to the thalamus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "cerebral_white_matter",
+      "aliases": [
+        "White matter of telencephalon"
+      ],
+      "title": "Cerebral white matter",
+      "type": "Central nervous system",
+      "location": "Within the cerebral hemispheres.",
+      "relations": "Connects cortical areas with one another and with deeper structures.",
+      "description": "Axon pathways support communication among distributed brain regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Schmahmann et al. — Cerebral White Matter",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3753195/"
+        }
+      ]
+    },
+    {
+      "id": "basal_nuclei_overview",
+      "title": "Basal nuclei: group overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Several deep brain regions.",
+      "relations": "Includes caudate, putamen and globus pallidus; related motor circuitry also involves substantia nigra and subthalamic nucleus.",
+      "description": "Modulates movement through circuits linked with cortex and thalamus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Basal Ganglia, sections 4.2–4.4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter04.html"
+        }
+      ]
+    },
+    {
+      "id": "internal_capsule",
+      "title": "Internal capsule",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Deep cerebral white matter, lateral to the diencephalon.",
+      "relations": "Part of it separates caudate from putamen.",
+      "description": "Carries pathways connecting cerebral cortex with deeper brain regions and spinal cord.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience, 2nd edition — Internal Anatomy of the Cerebral Hemispheres and Diencephalon",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK10889/"
+        }
+      ]
+    },
+    {
+      "id": "cerebrum_overview",
+      "title": "Cerebrum: hemispheres and cortex",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Large paired cerebral hemispheres.",
+      "relations": "Cortex outside; white matter and nuclei deeper; corpus callosum connects hemispheres.",
+      "description": "Folded cortex supports sensory, motor and association functions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "frontal_lobe",
+      "title": "Frontal lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Anterior to central sulcus.",
+      "relations": "Above lateral sulcus; includes precentral gyrus.",
+      "description": "Includes motor, planning and speech-related regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "parietal_lobe",
+      "title": "Parietal lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Behind central sulcus.",
+      "relations": "Above temporal lobe; includes postcentral gyrus.",
+      "description": "Processes body sensation and spatial information.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "temporal_lobe",
+      "title": "Temporal lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Below lateral sulcus.",
+      "relations": "Adjoins frontal, parietal and occipital regions.",
+      "description": "Includes auditory cortex and language-related regions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        }
+      ]
+    },
+    {
+      "id": "occipital_lobe",
+      "title": "Occipital lobe",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior cerebrum.",
+      "relations": "Behind parietal and temporal regions.",
+      "description": "Contains primary visual cortex.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+        }
+      ]
+    },
+    {
+      "id": "insula_overview",
+      "title": "Insula",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Deep within lateral sulcus.",
+      "relations": "Covered by adjoining frontal, parietal and temporal cortex.",
+      "description": "Participates in taste and internal-body sensory processing.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        },
+        {
+          "title": "Simmons et al. — A common gustatory and interoceptive representation in the human mid-insula",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25950427/"
+        }
+      ]
+    },
+    {
+      "id": "precentral_gyrus",
+      "aliases": [
+        "Precentral gyrus"
+      ],
+      "type": "Central nervous system",
+      "location": "Frontal lobe, just anterior to central sulcus.",
+      "relations": "Across the sulcus from postcentral gyrus.",
+      "description": "Contains primary motor cortex for voluntary movement.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+        }
+      ]
+    },
+    {
+      "id": "postcentral_gyrus",
+      "aliases": [
+        "Postcentral gyrus"
+      ],
+      "type": "Central nervous system",
+      "location": "Parietal lobe, just posterior to central sulcus.",
+      "relations": "Across the sulcus from precentral gyrus.",
+      "description": "Contains primary somatosensory cortex for body sensation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+        }
+      ]
+    },
+    {
+      "id": "broca_area",
+      "title": "Broca’s area: language study overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Inferior frontal region, usually in the language-dominant left hemisphere.",
+      "relations": "Associated with opercular and triangular inferior frontal regions.",
+      "description": "Supports speech production within a wider language network; functional boundaries vary.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Higher Cortical Functions: Language",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter08.html"
+        }
+      ]
+    },
+    {
+      "id": "wernicke_area",
+      "title": "Wernicke’s area: language study overview",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior temporal and adjoining association cortex, usually left-dominant.",
+      "relations": "Near the temporal-parietal-occipital junction.",
+      "description": "Classically associated with language comprehension; comprehension depends on a distributed network.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Higher Cortical Functions: Language",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter08.html"
+        }
+      ]
+    },
+    {
+      "id": "cerebellum_overview",
+      "title": "Cerebellum",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior brain, beneath occipital and temporal lobes.",
+      "relations": "Connects to brainstem through cerebellar peduncles.",
+      "description": "Adjusts movement coordination, balance, posture and motor learning.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebellum",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+        }
+      ]
+    },
+    {
+      "id": "cerebellar_hemispheres",
+      "title": "Cerebellar hemispheres",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Paired lateral portions of cerebellum.",
+      "relations": "Vermis lies medially; intermediate zones lie beside it.",
+      "description": "Lateral regions participate in planning and coordinating movements.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebellum",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+        }
+      ]
+    },
+    {
+      "id": "vermis_overview",
+      "title": "Cerebellar vermis",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Midline cerebellum.",
+      "relations": "Between paired cerebellar sides, beside intermediate zones.",
+      "description": "Contributes to posture and proximal-body movement control.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebellum",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter05.html"
+        }
+      ]
+    },
+    {
+      "id": "arbor_vitae",
+      "title": "Arbor vitae",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Internal cerebellar white matter.",
+      "relations": "Deep to cerebellar cortex; surrounds deep nuclei.",
+      "description": "Branching appearance is evident in a cerebellar section.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Cerebellum — NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/"
+        }
+      ]
+    },
+    {
+      "id": "diencephalon_overview",
+      "title": "Diencephalon",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Deep forebrain around the third ventricle.",
+      "relations": "Includes thalamus, hypothalamus, epithalamus and subthalamus.",
+      "description": "Contains regions for sensory relay and homeostatic/endocrine regulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online — Cerebral Hemispheres",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter01.html"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pituitary Gland and Hypothalamus",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Nervous System Key Terms",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-key-terms"
+        }
+      ]
+    },
+    {
+      "id": "epithalamus_overview",
+      "title": "Epithalamus and pineal gland",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Posterior diencephalon, near the third ventricle.",
+      "relations": "Epithalamus includes the pineal gland.",
+      "description": "Pineal melatonin secretion helps coordinate circadian rhythms.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Nervous System Key Terms",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-key-terms"
+        },
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pineal Gland",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland"
+        }
+      ]
+    },
+    {
+      "id": "spinal_regions_overview",
+      "title": "Spinal cord regions and segments",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Within the vertebral canal.",
+      "relations": "Cervical, thoracic, lumbar and sacral segments follow in sequence; one coccygeal segment also exists.",
+      "description": "Cord segments are defined by paired spinal nerves; segment names do not mark matching vertebral heights.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "spinal_roots_overview",
+      "title": "Spinal nerve roots: sensory and motor pathways",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Between spinal cord and mixed spinal nerves.",
+      "relations": "Dorsal roots bring sensory input in; ventral roots carry motor output out.",
+      "description": "The roots join to form mixed nerves; sensory neuron cell bodies lie in dorsal root ganglia.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "posterior_spinal_root",
+      "aliases": [
+        "Posterior root of spinal nerve",
+        "Dorsal root of spinal nerve"
+      ],
+      "type": "Spinal nerve root",
+      "location": "Dorsal side of spinal cord.",
+      "relations": "Associated dorsal root ganglion contains sensory cell bodies.",
+      "description": "Carries afferent sensory signals toward the cord.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "anterior_spinal_root",
+      "aliases": [
+        "Anterior root of spinal nerve",
+        "Ventral root of spinal nerve"
+      ],
+      "type": "Spinal nerve root",
+      "location": "Ventral side of spinal cord.",
+      "relations": "Joins the dorsal root to form a mixed spinal nerve.",
+      "description": "Carries efferent motor signals, including somatic and autonomic output.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroscience Online - Anatomy of the Spinal Cord",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s2/chapter03.html"
+        }
+      ]
+    },
+    {
+      "id": "filum_terminale",
+      "title": "Filum terminale",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Extends inferiorly from the conus medullaris toward the coccyx.",
+      "relations": "Pia continues into this slender fibrous strand, among descending cauda equina roots.",
+      "description": "Helps anchor the lower spinal cord; distinguish it from the surrounding nerve roots.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Neuroanatomy, Conus Medullaris - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK545227/"
+        }
+      ]
+    },
+    {
+      "id": "scapular_spine",
+      "title": "Scapular spine",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior scapular ridge.",
+      "relations": "Separates supra- and infraspinous fossae.",
+      "description": "Continues laterally into acromion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "acromion",
+      "title": "Acromion",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral extension of scapular spine.",
+      "relations": "Meets clavicle.",
+      "description": "Forms bony shoulder tip.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "coracoid_process",
+      "title": "Coracoid process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior scapular projection.",
+      "relations": "Below lateral clavicle, near glenoid.",
+      "description": "Muscle and ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "glenoid_cavity",
+      "title": "Glenoid cavity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral scapular socket.",
+      "relations": "Receives humeral head.",
+      "description": "Articular surface of shoulder joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "supraspinous_fossa",
+      "title": "Supraspinous fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior scapula, above spine.",
+      "relations": "Superior to infraspinous fossa.",
+      "description": "Origin area for supraspinatus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        },
+        {
+          "title": "Advanced Anatomy 2nd Ed. - Muscles of the Shoulder",
+          "url": "https://pressbooks.bccampus.ca/advancedanatomy1sted/chapter/muscles-4/"
+        }
+      ]
+    },
+    {
+      "id": "infraspinous_fossa",
+      "title": "Infraspinous fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior scapula, below spine.",
+      "relations": "Inferior to supraspinous fossa.",
+      "description": "Origin area for infraspinatus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        },
+        {
+          "title": "Advanced Anatomy 2nd Ed. - Muscles of the Shoulder",
+          "url": "https://pressbooks.bccampus.ca/advancedanatomy1sted/chapter/muscles-4/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_head",
+      "title": "Humeral head",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial proximal humerus.",
+      "relations": "Meets glenoid cavity.",
+      "description": "Rounded shoulder-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "greater_tubercle",
+      "title": "Greater tubercle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral proximal humerus.",
+      "relations": "Beside humeral head.",
+      "description": "Insertion area for supraspinatus, infraspinatus and teres minor.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        },
+        {
+          "title": "Anatomy, Rotator Cuff - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        }
+      ]
+    },
+    {
+      "id": "lesser_tubercle",
+      "title": "Lesser tubercle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal humerus.",
+      "relations": "Beside intertubercular groove.",
+      "description": "Insertion area for subscapularis.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        },
+        {
+          "title": "Anatomy, Rotator Cuff - NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        }
+      ]
+    },
+    {
+      "id": "deltoid_tuberosity",
+      "title": "Deltoid tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral humeral shaft.",
+      "relations": "Near shaft midpoint.",
+      "description": "Roughened deltoid attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "humeral_trochlea",
+      "title": "Humeral trochlea",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal humerus.",
+      "relations": "Articulates with ulna.",
+      "description": "Pulley-shaped elbow surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "humeral_capitulum",
+      "title": "Humeral capitulum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal humerus.",
+      "relations": "Articulates with radial head.",
+      "description": "Rounded elbow surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Upper Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+        }
+      ]
+    },
+    {
+      "id": "subscapular_fossa",
+      "title": "Subscapular fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior scapular surface.",
+      "relations": "Faces ribs.",
+      "description": "Subscapularis origin.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        },
+        {
+          "title": "Advanced Anatomy 2nd Ed. - Muscles of the Shoulder",
+          "url": "https://pressbooks.bccampus.ca/advancedanatomy1sted/chapter/muscles-4/"
+        }
+      ]
+    },
+    {
+      "id": "suprascapular_notch",
+      "title": "Suprascapular notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superior scapular border.",
+      "relations": "Near coracoid.",
+      "description": "Suprascapular nerve pathway.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "scapular_medial_border",
+      "title": "Medial border of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Vertebral-side scapular edge.",
+      "relations": "Between superior/inferior angles.",
+      "description": "Muscle attachment border.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapular_lateral_border",
+      "title": "Lateral border of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Axillary-side scapular edge.",
+      "relations": "Below glenoid.",
+      "description": "Runs toward inferior angle.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapular_inferior_angle",
+      "title": "Inferior angle of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lowest scapular corner.",
+      "relations": "Medial/lateral borders meet.",
+      "description": "Orientation landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "scapular_superior_angle",
+      "title": "Superior angle of scapula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper medial scapular corner.",
+      "relations": "Medial/superior borders meet.",
+      "description": "Orientation landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "clavicular_acromial_end",
+      "title": "Acromial end of clavicle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral clavicular end.",
+      "relations": "Meets acromion.",
+      "description": "Acromioclavicular joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "clavicular_sternal_end",
+      "title": "Sternal end of clavicle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial clavicular end.",
+      "relations": "Meets manubrium.",
+      "description": "Sternoclavicular joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pectoral Girdle",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+        }
+      ]
+    },
+    {
+      "id": "humeral_anatomical_neck",
+      "title": "Anatomical neck of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below humeral head.",
+      "relations": "Beside tubercles.",
+      "description": "Articular-surface margin.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_surgical_neck",
+      "title": "Surgical neck of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below humeral tubercles.",
+      "relations": "Above shaft.",
+      "description": "Common fracture site.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "intertubercular_groove",
+      "title": "Intertubercular groove of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Between humeral tubercles.",
+      "relations": "Long-head biceps tendon.",
+      "description": "Tendon passage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_medial_epicondyle",
+      "title": "Medial epicondyle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal humerus.",
+      "relations": "Above trochlea.",
+      "description": "Common flexor attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_lateral_epicondyle",
+      "title": "Lateral epicondyle of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal humerus.",
+      "relations": "Above capitulum.",
+      "description": "Common extensor attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_olecranon_fossa",
+      "title": "Olecranon fossa of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior distal humerus.",
+      "relations": "Receives olecranon.",
+      "description": "Accommodates elbow extension.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "humeral_coronoid_fossa",
+      "title": "Coronoid fossa of humerus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior distal humerus.",
+      "relations": "Receives ulnar coronoid.",
+      "description": "Accommodates elbow flexion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_head",
+      "title": "Head of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal radius.",
+      "relations": "Meets humeral capitulum.",
+      "description": "Disc-shaped articular surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_neck",
+      "title": "Neck of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below radial head.",
+      "relations": "Above tuberosity.",
+      "description": "Narrowed region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_shaft",
+      "title": "Shaft of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle radius.",
+      "relations": "Along ulna.",
+      "description": "Muscle attachment surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_styloid",
+      "title": "Styloid process of radius",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal lateral radius.",
+      "relations": "Beside carpus.",
+      "description": "Lateral wrist projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "radial_tuberosity",
+      "title": "Radial tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anteromedial proximal radius.",
+      "relations": "Below neck.",
+      "description": "Biceps insertion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_olecranon",
+      "title": "Olecranon process of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior proximal ulna.",
+      "relations": "Forms elbow tip.",
+      "description": "Triceps insertion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_trochlear_notch",
+      "title": "Trochlear notch of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal ulna.",
+      "relations": "Receives humeral trochlea.",
+      "description": "Curved articular surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_coronoid_process",
+      "title": "Coronoid process of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal ulna.",
+      "relations": "Below trochlear notch.",
+      "description": "Brachialis insertion.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_head",
+      "title": "Head of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal ulna.",
+      "relations": "Meets distal radius.",
+      "description": "Rounded articular end.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "ulnar_styloid",
+      "title": "Styloid process of ulna",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal ulna.",
+      "relations": "Beside ulnar head.",
+      "description": "Articular-disc attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Upper Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-upper-limb/"
+        }
+      ]
+    },
+    {
+      "id": "hand_scaphoid",
+      "title": "Scaphoid",
+      "aliases": [
+        "Scaphoid"
+      ],
+      "type": "Bone",
+      "location": "Proximal wrist, thumb side.",
+      "relations": "Beside lunate.",
+      "description": "Meets radius.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_lunate",
+      "title": "Lunate",
+      "aliases": [
+        "Lunate bone",
+        "Lunate"
+      ],
+      "type": "Bone",
+      "location": "Central proximal wrist.",
+      "relations": "Beside scaphoid.",
+      "description": "Meets radius.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_triquetrum",
+      "title": "Triquetrum",
+      "aliases": [
+        "Triquetrum"
+      ],
+      "type": "Bone",
+      "location": "Proximal wrist, little-finger side.",
+      "relations": "Dorsal to pisiform.",
+      "description": "Adjacent carpal articulations.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_pisiform",
+      "title": "Pisiform",
+      "aliases": [
+        "Pisiform"
+      ],
+      "type": "Bone",
+      "location": "Palmar proximal wrist.",
+      "relations": "Anterior to triquetrum.",
+      "description": "Small sesamoid carpal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_trapezium",
+      "title": "Trapezium",
+      "aliases": [
+        "Trapezium"
+      ],
+      "type": "Bone",
+      "location": "Distal wrist, thumb side.",
+      "relations": "Meets first metacarpal.",
+      "description": "Thumb saddle joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_trapezoid",
+      "title": "Trapezoid",
+      "aliases": [
+        "Trapezoid"
+      ],
+      "type": "Bone",
+      "location": "Distal carpal row.",
+      "relations": "Beside trapezium.",
+      "description": "Meets second metacarpal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_capitate",
+      "title": "Capitate",
+      "aliases": [
+        "Capitate"
+      ],
+      "type": "Bone",
+      "location": "Central distal wrist.",
+      "relations": "Aligned with third metacarpal.",
+      "description": "Largest carpal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_hamate",
+      "title": "Hamate",
+      "aliases": [
+        "Hamate"
+      ],
+      "type": "Bone",
+      "location": "Distal wrist, little-finger side.",
+      "relations": "Beside capitate.",
+      "description": "Hook projects palmward.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_metacarpals",
+      "title": "Metacarpals of hand",
+      "aliases": [
+        "1st metacarpal bone",
+        "2nd metacarpal bone",
+        "3rd metacarpal bone",
+        "4th metacarpal bone",
+        "5th metacarpal bone"
+      ],
+      "type": "Bone",
+      "location": "Palm.",
+      "relations": "Between carpals and phalanges.",
+      "description": "Numbered 1-5 from thumb to little finger.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_proximal_phalanges",
+      "title": "Proximal phalanges of hand",
+      "aliases": [
+        "Proximal phalanx of 1st finger",
+        "Proximal phalanx of 2d finger",
+        "Proximal phalanx of 3rd finger",
+        "Proximal phalanx of 4th finger",
+        "Proximal phalanx of 5th finger"
+      ],
+      "type": "Bone",
+      "location": "Bases of digits.",
+      "relations": "Beyond metacarpals.",
+      "description": "First phalangeal row.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_middle_phalanges",
+      "title": "Middle phalanges of hand",
+      "aliases": [
+        "Middle phalanx of 2d finger",
+        "Middle phalanx of 3rd finger",
+        "Middle phalanx of 4th finger",
+        "Middle phalanx of 5th finger"
+      ],
+      "type": "Bone",
+      "location": "Middle of fingers.",
+      "relations": "Between proximal and distal phalanges.",
+      "description": "Absent in thumb.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_distal_phalanges",
+      "title": "Distal phalanges of hand",
+      "aliases": [
+        "Distal phalanx of 1st finger",
+        "Distal phalanx of 2d finger",
+        "Distal phalanx of 3d finger",
+        "Distal phalanx of 4th finger",
+        "Distal phalanx of 5th finger"
+      ],
+      "type": "Bone",
+      "location": "Fingertips and thumb tip.",
+      "relations": "Beyond proximal or middle phalanges.",
+      "description": "Terminal phalangeal row.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "hand_layout",
+      "title": "Wrist and hand: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Wrist, palm and digits.",
+      "relations": "Eight carpals form two rows; five metacarpals connect wrist to digits.",
+      "description": "Digits 1-5 run thumb to little finger. Thumb has two phalanges; other fingers have three.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - Bones of the Upper Limb, Carpus through Phalanges",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_2/chapter_6.html"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ilium",
+      "title": "Ilium",
+      "aliases": [],
+      "type": "Bone region study topic",
+      "location": "Upper hip-bone region.",
+      "relations": "Joins sacrum.",
+      "description": "Largest adult hip-bone region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_iliac_crest",
+      "title": "Iliac crest",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper iliac rim.",
+      "relations": "Between anterior and posterior superior spines.",
+      "description": "Curved palpable edge.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_asis",
+      "title": "Anterior superior iliac spine (ASIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Front end of iliac crest.",
+      "relations": "Above AIIS.",
+      "description": "Anterior iliac projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_aiis",
+      "title": "Anterior inferior iliac spine (AIIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior ilium.",
+      "relations": "Below ASIS.",
+      "description": "Thigh-muscle attachment landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_psis",
+      "title": "Posterior superior iliac spine (PSIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Back end of iliac crest.",
+      "relations": "Above PIIS.",
+      "description": "Posterior iliac projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_piis",
+      "title": "Posterior inferior iliac spine (PIIS)",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior ilium.",
+      "relations": "Below PSIS.",
+      "description": "Near sacroiliac articulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_iliac_fossa",
+      "title": "Iliac fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inner upper ilium.",
+      "relations": "Faces pelvic interior.",
+      "description": "Broad shallow concavity.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_sacroiliac_joint",
+      "title": "Sacroiliac joint",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Sacrum–ilium junction.",
+      "relations": "Links spine and hip bone.",
+      "description": "Paired weight-transfer articulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_greater_sciatic_notch",
+      "title": "Greater sciatic notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior hip-bone border.",
+      "relations": "Above ischial spine.",
+      "description": "Large bony indentation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ischium",
+      "title": "Ischium",
+      "aliases": [],
+      "type": "Bone region study topic",
+      "location": "Posteroinferior hip-bone region.",
+      "relations": "Contributes to acetabulum.",
+      "description": "Fuses with ilium and pubis.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ischial_spine",
+      "title": "Ischial spine",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior ischial projection.",
+      "relations": "Above lesser sciatic notch.",
+      "description": "Sacrospinous ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_lesser_sciatic_notch",
+      "title": "Lesser sciatic notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior ischium.",
+      "relations": "Between spine and tuberosity.",
+      "description": "Ligaments help form its foramen.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_ischial_tuberosity",
+      "title": "Ischial tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lower posterior ischium.",
+      "relations": "Below lesser sciatic notch.",
+      "description": "Hamstring attachment region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_pubis",
+      "title": "Pubis",
+      "aliases": [],
+      "type": "Bone region study topic",
+      "location": "Anterior hip-bone region.",
+      "relations": "Meets opposite pubis.",
+      "description": "Contributes to acetabulum.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_pubis_symphysis",
+      "title": "Pubic symphysis",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Anterior pelvic midline.",
+      "relations": "Between right and left pubic bodies.",
+      "description": "Joint linking paired hip bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_obturator_foramen",
+      "title": "Obturator foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anteroinferior hip-bone opening.",
+      "relations": "Bounded by pubis and ischium.",
+      "description": "Mostly closed by obturator membrane.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_acetabulum",
+      "title": "Acetabulum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral hip-bone socket.",
+      "relations": "Receives femoral head.",
+      "description": "Ilium, ischium and pubis meet here.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Pelvic Girdle and Pelvis",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+        }
+      ]
+    },
+    {
+      "id": "pelvic_acetabular_fossa",
+      "title": "Acetabular fossa",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Center of acetabulum.",
+      "relations": "Inside surrounding articular surface.",
+      "description": "Roughened depression, distinct from entire socket.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_head",
+      "title": "Femoral head",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal, medial femur.",
+      "relations": "Meets pelvic acetabulum.",
+      "description": "Rounded hip-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_neck",
+      "title": "Femoral neck",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below femoral head.",
+      "relations": "Connects head and shaft.",
+      "description": "Narrow proximal segment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_greater_trochanter",
+      "title": "Greater trochanter of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal lateral femur.",
+      "relations": "Beside neck–shaft junction.",
+      "description": "Hip-muscle attachment prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_lesser_trochanter",
+      "title": "Lesser trochanter of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal posteromedial femur.",
+      "relations": "Below neck.",
+      "description": "Iliopsoas tendon attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_shaft",
+      "title": "Femoral shaft",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Long middle femur.",
+      "relations": "Between proximal and distal ends.",
+      "description": "Slightly curves anteriorly.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_linea_aspera",
+      "title": "Linea aspera of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior femoral shaft.",
+      "relations": "Runs along middle shaft.",
+      "description": "Rough ridge for muscle attachments.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_medial_epicondyle",
+      "title": "Medial epicondyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal femur.",
+      "relations": "Above medial condyle.",
+      "description": "Tibial collateral ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_lateral_epicondyle",
+      "title": "Lateral epicondyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal femur.",
+      "relations": "Above lateral condyle.",
+      "description": "Fibular collateral ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_medial_condyle",
+      "title": "Medial condyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial distal femur.",
+      "relations": "Meets medial tibial condyle.",
+      "description": "Rounded knee-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_lateral_condyle",
+      "title": "Lateral condyle of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral distal femur.",
+      "relations": "Meets lateral tibial condyle.",
+      "description": "Rounded knee-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "femoral_intercondylar_fossa",
+      "title": "Intercondylar fossa of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior distal femur.",
+      "relations": "Between medial and lateral condyles.",
+      "description": "Deep posterior depression.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "femoral_patellar_surface",
+      "title": "Patellar surface of femur",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior distal femur.",
+      "relations": "Articulates with patella.",
+      "description": "Groove joining anterior condylar surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_medial_condyle",
+      "title": "Medial condyle of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal medial tibia.",
+      "relations": "Meets medial femoral condyle.",
+      "description": "Upper knee-joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_lateral_condyle",
+      "title": "Lateral condyle of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal lateral tibia.",
+      "relations": "Meets lateral femoral condyle.",
+      "description": "Fibular head articulates below it.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "tibial_intercondylar_eminence",
+      "title": "Intercondylar eminence of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Top of proximal tibia.",
+      "relations": "Between tibial condyles.",
+      "description": "Raised central region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_tuberosity",
+      "title": "Tibial tuberosity",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior proximal tibia.",
+      "relations": "Below tibial condyles.",
+      "description": "Patellar ligament attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "tibial_shaft",
+      "title": "Tibial shaft",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle of tibia.",
+      "relations": "Medial to fibular shaft.",
+      "description": "Triangular shaft supports body weight.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_anterior_border",
+      "title": "Anterior border of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Front edge of tibial shaft.",
+      "relations": "Runs below tibial tuberosity.",
+      "description": "Palpable shin ridge.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "tibial_medial_malleolus",
+      "title": "Medial malleolus of tibia",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal medial tibia.",
+      "relations": "Articulates with talus.",
+      "description": "Inner ankle prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibular_head",
+      "title": "Head of fibula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Proximal fibula.",
+      "relations": "Meets lateral tibial condyle.",
+      "description": "Proximal tibiofibular articulation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibular_shaft",
+      "title": "Fibular shaft",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Long middle fibula.",
+      "relations": "Lateral to tibial shaft.",
+      "description": "Interosseous membrane attaches along medial border.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "fibular_lateral_malleolus",
+      "title": "Lateral malleolus of fibula",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Distal lateral fibula.",
+      "relations": "Articulates with talus.",
+      "description": "Outer ankle prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_talus",
+      "title": "Talus",
+      "aliases": [
+        "Talus"
+      ],
+      "type": "Bone",
+      "location": "Superior hindfoot.",
+      "relations": "Meets tibia, fibula and calcaneus.",
+      "description": "Ankle weight-transfer bone.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_calcaneus",
+      "title": "Calcaneus",
+      "aliases": [
+        "Calcaneus"
+      ],
+      "type": "Bone",
+      "location": "Heel.",
+      "relations": "Below talus; behind cuboid.",
+      "description": "Largest tarsal bone.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_navicular",
+      "title": "Navicular of foot",
+      "aliases": [
+        "Navicular bone"
+      ],
+      "type": "Bone",
+      "location": "Medial foot.",
+      "relations": "Between talus and cuneiforms.",
+      "description": "Tarsal linking hindfoot and distal tarsals.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_cuboid",
+      "title": "Cuboid",
+      "aliases": [
+        "Cuboid bone"
+      ],
+      "type": "Bone",
+      "location": "Lateral foot.",
+      "relations": "Between calcaneus and fourth/fifth metatarsals.",
+      "description": "Lateral distal tarsal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_medial_cuneiform",
+      "title": "Medial cuneiform",
+      "aliases": [
+        "Medial cuneiform bone"
+      ],
+      "type": "Bone",
+      "location": "Medial distal tarsal row.",
+      "relations": "Between navicular and metatarsals.",
+      "description": "Most medial cuneiform.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_intermediate_cuneiform",
+      "title": "Intermediate cuneiform",
+      "aliases": [
+        "Intermediate cuneiform bone"
+      ],
+      "type": "Bone",
+      "location": "Central distal tarsal row.",
+      "relations": "Between medial and lateral cuneiforms.",
+      "description": "Middle cuneiform.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_lateral_cuneiform",
+      "title": "Lateral cuneiform",
+      "aliases": [
+        "Lateral cuneiform bone"
+      ],
+      "type": "Bone",
+      "location": "Distal tarsal row.",
+      "relations": "Between intermediate cuneiform and cuboid.",
+      "description": "Lateral member of three cuneiforms.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_metatarsals",
+      "title": "Metatarsals of foot",
+      "aliases": [
+        "First metatarsal bone",
+        "Second metatarsal bone",
+        "Third metatarsal bone",
+        "Fourth metatarsal bone",
+        "Fifth metatarsal bone"
+      ],
+      "type": "Bone",
+      "location": "Between tarsals and toes.",
+      "relations": "Meet proximal toe phalanges.",
+      "description": "Five per foot.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Lower Limb",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-lower-limb/"
+        }
+      ]
+    },
+    {
+      "id": "foot_proximal_phalanges",
+      "title": "Proximal phalanges of toes",
+      "aliases": [
+        "Proximal phalanx of first finger of foot",
+        "Proximal phalanx of second finger of foot",
+        "Proximal phalanx of third finger of foot",
+        "Proximal phalanx of fourth finger of foot",
+        "Proximal phalanx of fifth finger of foot"
+      ],
+      "type": "Bone",
+      "location": "Bases of toes.",
+      "relations": "Immediately beyond metatarsals.",
+      "description": "First phalangeal row.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_middle_phalanges",
+      "title": "Middle phalanges of toes",
+      "aliases": [
+        "Middle phalanx of second finger of foot",
+        "Middle phalanx of third finger of foot",
+        "Middle phalanx of fourth finger of foot",
+        "Middle phalanx of fifth finger of foot"
+      ],
+      "type": "Bone",
+      "location": "Middle of toes 2–5.",
+      "relations": "Between proximal and distal phalanges.",
+      "description": "Absent in great toe.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_distal_phalanges",
+      "title": "Distal phalanges of toes",
+      "aliases": [
+        "Distal phalanx of first finger of foot",
+        "Distal phalanx of second finger of foot",
+        "Distal phalanx of third finger of foot",
+        "Distal phalanx of fourth finger of foot",
+        "Distal phalanx of fifth finger of foot"
+      ],
+      "type": "Bone",
+      "location": "Toe tips.",
+      "relations": "Beyond preceding phalanges.",
+      "description": "Terminal phalangeal row.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "foot_layout",
+      "title": "Foot: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Tarsals, metatarsals and toes.",
+      "relations": "Seven tarsals connect to five metatarsals.",
+      "description": "Toes 1–5 run great-toe to little-toe side.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bones of the Lower Limb",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_layout",
+      "title": "Thoracic cage: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Chest skeleton.",
+      "relations": "Ribs, sternum and thoracic vertebrae.",
+      "description": "Protects heart and lungs.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_true",
+      "title": "True ribs (1–7)",
+      "aliases": [
+        "Rib (1st)",
+        "Rib (2nd)",
+        "Rib (3rd)",
+        "Rib (4th)",
+        "Rib (5th)",
+        "Rib (6th)",
+        "Rib (7th)"
+      ],
+      "type": "Bone",
+      "location": "Upper seven rib pairs.",
+      "relations": "Each cartilage meets sternum directly.",
+      "description": "True-rib group.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_indirect",
+      "title": "Indirectly attached false ribs (8–10)",
+      "aliases": [
+        "Rib (8th)",
+        "Rib (9th)",
+        "Rib (10th)"
+      ],
+      "type": "Bone",
+      "location": "Rib pairs 8–10.",
+      "relations": "Cartilages join those above.",
+      "description": "Indirect sternal attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_floating",
+      "title": "Floating ribs (11–12)",
+      "aliases": [
+        "Rib (11th)",
+        "Rib (12th)"
+      ],
+      "type": "Bone",
+      "location": "Lowest two rib pairs.",
+      "relations": "No sternal attachment.",
+      "description": "Floating subset of false ribs.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "ribs_false",
+      "title": "False ribs: classification (8–12)",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Rib pairs 8–12.",
+      "relations": "Includes indirectly attached and floating ribs.",
+      "description": "No direct cartilage-to-sternum attachment.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_jugular_notch",
+      "title": "Jugular notch of sternum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper manubrial border.",
+      "relations": "Between medial clavicular ends.",
+      "description": "Midline suprasternal notch.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_clavicular_notch",
+      "title": "Clavicular notch of sternum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superolateral manubrium.",
+      "relations": "Articulates with medial clavicle.",
+      "description": "Sternoclavicular joint surface.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "sternal_xiphoid",
+      "title": "Xiphoid process",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Inferior sternum.",
+      "relations": "Below sternal body.",
+      "description": "Small terminal sternal component.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Thoracic Cage",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+        }
+      ]
+    },
+    {
+      "id": "spinal_layout",
+      "title": "Vertebral column: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Spinal axis.",
+      "relations": "7 cervical, 12 thoracic, 5 lumbar vertebrae; sacrum and coccyx below.",
+      "description": "24 movable vertebrae plus fused terminal bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_body",
+      "title": "Vertebral body",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior typical vertebra.",
+      "relations": "Discs separate adjacent bodies.",
+      "description": "Atlas lacks this component.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_spinous_process",
+      "title": "Vertebral spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior vertebral midline.",
+      "relations": "Projects from vertebral arch.",
+      "description": "Muscle attachment; absent on atlas.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_articular_processes",
+      "title": "Superior and inferior articular processes",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Paired vertebral projections.",
+      "relations": "Meet adjacent articular processes.",
+      "description": "Facet-joint surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_transverse_process",
+      "title": "Vertebral transverse process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral vertebral projection.",
+      "relations": "Extends from vertebral arch.",
+      "description": "Muscle attachment site.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "vertebral_foramen",
+      "title": "Vertebral foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Between body and arch.",
+      "relations": "Successive openings form vertebral canal.",
+      "description": "Central opening of one vertebra.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "intervertebral_foramen",
+      "title": "Intervertebral foramen",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Between adjacent vertebrae.",
+      "relations": "Bounded by neighboring pedicles.",
+      "description": "Spinal nerve passage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Back and Spinal Cord Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "cervical_transverse_foramina",
+      "title": "Cervical transverse foramina",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Cervical transverse processes.",
+      "relations": "Vertebral artery usually traverses C1–C6.",
+      "description": "Paired openings.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "cervical_bifid_spinous",
+      "title": "Bifid cervical spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Often C2–C6.",
+      "relations": "C7 usually long and unsplit.",
+      "description": "Split spinous tip.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "axis_dens",
+      "title": "Dens of axis",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Above C2 body.",
+      "relations": "Meets anterior atlas arch.",
+      "description": "Pivot for head rotation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_spinous_process",
+      "title": "Typical thoracic spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior midthoracic vertebra.",
+      "relations": "Slopes toward vertebra below.",
+      "description": "Long downward projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_body_facets",
+      "title": "Thoracic body costal facets",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Typical thoracic bodies.",
+      "relations": "Meet rib heads.",
+      "description": "Facet arrangement varies by level.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "thoracic_transverse_facets",
+      "title": "Thoracic transverse costal facets",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "T1–T10 transverse processes.",
+      "relations": "Meet rib tubercles.",
+      "description": "Absent on T11–T12.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "lumbar_large_body",
+      "title": "Large lumbar vertebral body",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior lumbar vertebra.",
+      "relations": "Below thoracic region.",
+      "description": "Thick weight-bearing component.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "lumbar_spinous_process",
+      "title": "Lumbar spinous process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior lumbar vertebra.",
+      "relations": "Projects backward.",
+      "description": "Short, broad process.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "spinal_primary_curves",
+      "title": "Primary spinal curves",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Thoracic and sacral regions.",
+      "relations": "Convex posteriorly.",
+      "description": "Retain fetal curvature.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "spinal_secondary_curves",
+      "title": "Secondary spinal curves",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Cervical and lumbar regions.",
+      "relations": "Convex anteriorly.",
+      "description": "Accentuated with upright posture.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Dartmouth Human Anatomy - The Vertebral Column",
+          "url": "https://humananatomy.host.dartmouth.edu/BHA/public_html/part_7/chapter_39.html"
+        }
+      ]
+    },
+    {
+      "id": "spinal_abnormal_curves",
+      "title": "Abnormal spinal curvature: terminology",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Whole-column concepts.",
+      "relations": "Normal curves versus abnormal alignment.",
+      "description": "Excessive kyphosis/lordosis; scoliosis includes lateral curvature and rotation.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sacral_median_crest",
+      "title": "Median sacral crest",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior sacral midline.",
+      "relations": "Formed from fused spinous processes.",
+      "description": "Ridge along back of sacrum.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sacral_apex",
+      "title": "Sacral apex",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior sacral tip.",
+      "relations": "Meets coccyx.",
+      "description": "Tapered lower end.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e — The Vertebral Column",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+        }
+      ]
+    },
+    {
+      "id": "sacral_ala",
+      "title": "Sacral ala",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper lateral sacrum.",
+      "relations": "Lateral to S1 body.",
+      "description": "Paired winglike extensions.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones of the Pelvis and Perineum",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-of-the-pelvis-and-perineum/"
+        }
+      ]
+    },
+    {
+      "id": "cranial_layout",
+      "title": "Cranial bones: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Brain-case skeleton.",
+      "relations": "Parietal and temporal bones are paired.",
+      "description": "Frontal, occipital, sphenoid, ethmoid are unpaired.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "frontal_sinus",
+      "title": "Frontal sinus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inside frontal bone.",
+      "relations": "Above nasal bridge.",
+      "description": "Air-filled paranasal space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "supraorbital_margin",
+      "title": "Supraorbital margin",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper orbital rim.",
+      "relations": "Part of frontal bone.",
+      "description": "Bony eye-socket border.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "supraorbital_opening",
+      "title": "Supraorbital foramen or notch",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Supraorbital margin.",
+      "relations": "Supraorbital neurovascular passage.",
+      "description": "Opening varies between notch and foramen.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "glabella",
+      "title": "Glabella",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Frontal midline.",
+      "relations": "Between brow ridges.",
+      "description": "Smooth forehead landmark.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "sagittal_suture",
+      "title": "Sagittal suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Superior cranial midline.",
+      "relations": "Between parietal bones.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "coronal_suture",
+      "title": "Coronal suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Anterior cranial vault.",
+      "relations": "Frontal meets parietals.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "lambdoid_suture",
+      "title": "Lambdoid suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Posterior cranial vault.",
+      "relations": "Parietals meet occipital.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "occipital_condyles",
+      "title": "Occipital condyles",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Beside foramen magnum.",
+      "relations": "Articulate with atlas.",
+      "description": "Paired skull-supporting surfaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "foramen_magnum",
+      "title": "Foramen magnum",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior occipital bone.",
+      "relations": "Brainstem–spinal cord continuity.",
+      "description": "Large skull-base opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "external_occipital_protuberance",
+      "title": "External occipital protuberance",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior occipital midline.",
+      "relations": "Nuchal ligament attachment.",
+      "description": "Palpable bony prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "squamous_suture",
+      "title": "Squamous suture",
+      "aliases": [],
+      "type": "Joint study topic",
+      "location": "Lateral cranial vault.",
+      "relations": "Temporal meets parietal.",
+      "description": "Fibrous skull joint.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "external_acoustic_meatus",
+      "title": "External acoustic meatus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral temporal bone.",
+      "relations": "Leads toward tympanic membrane.",
+      "description": "Bony ear-canal opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "mastoid_process",
+      "title": "Mastoid process",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Behind ear canal.",
+      "relations": "Neck-muscle attachment.",
+      "description": "Inferior bony prominence.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "temporal_styloid_process",
+      "title": "Styloid process of temporal bone",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior temporal bone.",
+      "relations": "Muscle and ligament attachments.",
+      "description": "Slender downward projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "temporal_zygomatic_process",
+      "title": "Zygomatic process of temporal bone",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior temporal projection.",
+      "relations": "Meets zygomatic bone.",
+      "description": "Forms posterior zygomatic arch.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "jugular_foramen",
+      "title": "Jugular foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Temporal–occipital boundary.",
+      "relations": "Cranial nerve and venous passage.",
+      "description": "Shared skull-base opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "carotid_canal",
+      "title": "Carotid canal",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Petrous temporal bone.",
+      "relations": "Internal carotid artery passage.",
+      "description": "Skull-base tunnel.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "internal_acoustic_meatus",
+      "title": "Internal acoustic meatus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial petrous temporal bone.",
+      "relations": "Passage for CN VII/VIII.",
+      "description": "Internal cranial opening.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_greater_wings",
+      "title": "Greater wings of sphenoid",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral sphenoid.",
+      "relations": "Contribute to orbit and cranial floor.",
+      "description": "Broad paired projections.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_lesser_wings",
+      "title": "Lesser wings of sphenoid",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper sphenoid.",
+      "relations": "Border anterior cranial fossa.",
+      "description": "Thin paired projections.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "pterygoid_processes",
+      "title": "Pterygoid processes",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Below sphenoid body.",
+      "relations": "Medial and lateral plates.",
+      "description": "Chewing-muscle attachment region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "sella_turcica",
+      "title": "Sella turcica",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superior sphenoid body.",
+      "relations": "Surrounds hypophyseal fossa.",
+      "description": "Pituitary housing region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "optic_canal",
+      "title": "Optic canal",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior orbital apex.",
+      "relations": "Passage for CN II.",
+      "description": "Sphenoid canal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech University Health Sciences Center El Paso - Bone Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/anatomytables/bones_alpha.html"
+        }
+      ]
+    },
+    {
+      "id": "superior_orbital_fissure",
+      "title": "Superior orbital fissure",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Between sphenoid wings.",
+      "relations": "Opens into orbit.",
+      "description": "Ocular nerve passage.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "ethmoid_perpendicular_plate",
+      "title": "Perpendicular plate of ethmoid",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Upper bony nasal septum.",
+      "relations": "Above vomer.",
+      "description": "Vertical ethmoid plate.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "crista_galli",
+      "title": "Crista galli",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior cranial midline.",
+      "relations": "Anchors falx cerebri.",
+      "description": "Upward ethmoid projection.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "cribriform_plate",
+      "title": "Cribriform plate",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Beside crista galli.",
+      "relations": "CN I fibers pass through.",
+      "description": "Perforated ethmoid plate.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "middle_nasal_concha",
+      "title": "Middle nasal concha",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral nasal cavity.",
+      "relations": "Part of ethmoid.",
+      "description": "Curved bony shelf.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "facial_layout",
+      "title": "Facial bones: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Facial skeleton.",
+      "relations": "Paired bones plus mandible and vomer.",
+      "description": "Study nasal, lacrimal, zygomatic, maxillary, palatine and inferior nasal concha bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "zygomatic_orbital_region",
+      "title": "Zygomatic orbital region",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Orbital surface of zygomatic bone.",
+      "relations": "Contributes to orbital wall and floor.",
+      "description": "Study-list label: orbital process; terminology review pending.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "zygomatic_temporal_process",
+      "title": "Temporal process of zygomatic",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior zygomatic projection.",
+      "relations": "Meets temporal bone.",
+      "description": "Anterior part of zygomatic arch.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "zygomatic_maxillary_process",
+      "title": "Maxillary process of zygomatic",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial zygomatic projection.",
+      "relations": "Articulates with maxilla.",
+      "description": "Orbital margin region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "maxillary_alveolar_margin",
+      "title": "Maxillary alveolar margin",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior maxilla.",
+      "relations": "Sockets for upper teeth.",
+      "description": "Tooth-bearing alveolar process.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "infraorbital_foramen",
+      "title": "Infraorbital foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Maxilla below orbit.",
+      "relations": "Infraorbital neurovascular passage.",
+      "description": "Opening toward anterior face.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "inferior_orbital_fissure",
+      "title": "Inferior orbital fissure",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inferior orbital opening.",
+      "relations": "Between sphenoid and maxilla.",
+      "description": "Passage includes infraorbital nerve and vessels.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "Texas Tech El Paso - Eye Anatomy Tables",
+          "url": "https://anatomy.ttuhscep.edu/schemes/eye_tables.html"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_ramus",
+      "title": "Mandibular ramus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Vertical posterior mandible.",
+      "relations": "Above angle.",
+      "description": "Supports condylar and coronoid processes.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_condyle",
+      "title": "Mandibular condyle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posterior superior ramus.",
+      "relations": "Articulates with temporal bone.",
+      "description": "Articular head of condylar process.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_angle",
+      "title": "Mandibular angle",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Posteroinferior mandible.",
+      "relations": "Body meets ramus.",
+      "description": "Bony bend of lower jaw.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_body",
+      "title": "Mandibular body",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Horizontal mandibular portion.",
+      "relations": "Continues posteriorly into rami.",
+      "description": "Lower-jaw base.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_coronoid_process",
+      "title": "Coronoid process of mandible",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterior superior ramus.",
+      "relations": "Temporalis attachment.",
+      "description": "Distinguish from posterior articular condyle.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "mandibular_alveolar_margin",
+      "title": "Mandibular alveolar margin",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Superior mandibular body.",
+      "relations": "Sockets for lower teeth.",
+      "description": "Tooth-bearing alveolar region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "mental_foramen",
+      "title": "Mental foramen",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Anterolateral mandibular body.",
+      "relations": "Mental neurovascular exit.",
+      "description": "Opening near premolar region.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "paranasal_sinus_layout",
+      "title": "Paranasal sinuses: study layout",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Air spaces around nasal cavity.",
+      "relations": "Frontal, ethmoid, sphenoid and maxillary regions.",
+      "description": "Compare location with surrounding bones.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "ethmoid_air_cells",
+      "title": "Ethmoid air cells",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Ethmoid between orbits.",
+      "relations": "Communicate with nasal cavity.",
+      "description": "Paranasal air-cell spaces.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "sphenoid_sinus",
+      "title": "Sphenoid sinus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Inside sphenoid body.",
+      "relations": "Communicates with nasal cavity.",
+      "description": "Paranasal air space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "maxillary_sinus",
+      "title": "Maxillary sinus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Within maxilla.",
+      "relations": "Inferior to orbit.",
+      "description": "Paranasal air space.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "hyoid_bone",
+      "title": "Hyoid bone",
+      "aliases": [],
+      "type": "Study topic",
+      "location": "Upper anterior neck.",
+      "relations": "Supports tongue and muscle attachments.",
+      "description": "Does not articulate directly with another bone.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - The Skull",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+        }
+      ]
+    },
+    {
+      "id": "auditory_ossicles",
+      "title": "Auditory ossicles: study layout",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle ear.",
+      "relations": "Lateral to medial: malleus, incus, stapes.",
+      "description": "Transmit sound vibrations toward inner ear.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "malleus",
+      "title": "Malleus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Lateral ossicle.",
+      "relations": "Attached to tympanic membrane; meets incus.",
+      "description": "First bone in ossicular chain.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "incus",
+      "title": "Incus",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Middle ossicle.",
+      "relations": "Between malleus and stapes.",
+      "description": "Links neighboring ossicles.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "stapes",
+      "title": "Stapes",
+      "aliases": [],
+      "type": "Bone landmark study topic",
+      "location": "Medial ossicle.",
+      "relations": "Footplate at oval window.",
+      "description": "Receives vibrations from incus.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "UAMS Department of Neuroscience - Bones and Cartilages of the Head and Neck",
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/bone-tables/bones-and-cartilages-of-the-head-and-neck/"
+        }
+      ]
+    },
+    {
+      "id": "bone_osteon",
+      "title": "Osteon (Haversian system)",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Compact bone.",
+      "relations": "Concentric lamellae surround a central canal.",
+      "description": "Microscopic structural unit; lacunae hold osteocytes between lamellae.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_central_canal",
+      "title": "Central (Haversian) canal",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Center of an osteon.",
+      "relations": "Surrounded by concentric lamellae.",
+      "description": "Contains blood vessels and nerves; distinct from the spinal cord central canal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_concentric_lamellae",
+      "title": "Concentric lamellae",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Around an osteon central canal.",
+      "relations": "Lacunae lie between adjacent layers.",
+      "description": "Rings of mineralized matrix in cross-section; tubes along the osteon.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_lacunae",
+      "title": "Lacunae",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Small spaces in bone matrix.",
+      "relations": "House osteocytes between lamellae.",
+      "description": "A lacuna is the space; an osteocyte is the cell inside it.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_canaliculi",
+      "title": "Canaliculi",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Tiny channels through bone matrix.",
+      "relations": "Connect lacunae and communicate toward the central canal.",
+      "description": "Contain osteocyte processes; support nutrient exchange and waste removal.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
+        }
+      ]
+    },
+    {
+      "id": "bone_osteocyte",
+      "title": "Osteocyte",
+      "aliases": [],
+      "type": "Microscopic bone study topic",
+      "location": "Within a lacuna.",
+      "relations": "Cell processes extend through canaliculi.",
+      "description": "Mature bone cell that maintains surrounding matrix.",
+      "status": "Sourced study summary; instructor anatomy and learning-objective review pending.",
+      "sources": [
+        {
+          "title": "OpenStax Anatomy and Physiology 2e - Bone Structure",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure"
         }
       ]
     }

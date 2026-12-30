@@ -8,11 +8,13 @@
 <!-- Google's <model-viewer> web component -->
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 
-<link rel="stylesheet" href="style.css?v=13">
-<link rel="stylesheet" href="accessibility.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
+<link rel="stylesheet" href="accessibility.css?v=15">
 <link rel="stylesheet" href="sidebar-layout.css?v=2">
 <link rel="stylesheet" href="structure-actions.css?v=1">
 <link rel="stylesheet" href="mobile-layout.css?v=3">
+<link rel="stylesheet" href="colleague-fixes.css?v=1">
+<link rel="stylesheet" href="landmark-search.css?v=1">
 </head>
 <body>
 <nav class="skip-links" aria-label="Keyboard shortcuts">
@@ -38,6 +40,8 @@
           <option value="muscular">Muscular system</option>
           <option value="skeleton">Skeleton</option>
           <option value="nervous">Nervous system (review preview)</option>
+          <option value="endocrine">Endocrine system (review preview)</option>
+          <option value="respiratory">Respiratory system (review preview)</option>
           <option value="eyes">Eyes (review preview)</option>
           <option value="skull">Colored skull</option>
           <option value="skull-exploded">Exploded skull</option>
@@ -45,6 +49,8 @@
           <option value="upper-limb">Upper limbs</option>
           <option value="lower-limb">Lower limbs</option>
         </select>
+        <a id="respiratoryGuide" href="respiratory-study.html" hidden>Respiratory study guide</a>
+        <a id="endocrineGuide" href="endocrine-study.html" hidden>Endocrine study guide</a>
         <small id="modelPickerHelp">Choosing a model loads a new page.</small>
       </label>
     </div>
@@ -53,6 +59,7 @@
     <div class="sidebar__section selection">
       <h2>Selected</h2>
       <div class="selection__name selection__name--empty" id="selectionName" role="status" aria-live="polite" aria-atomic="true">Choose a structure in the model or index</div>
+        <button class="btn btn--sm" id="endocrineCloseUp" type="button" hidden>View endocrine close-up</button>
       <section id="muscleDetails" class="muscle-details" aria-label="Selected structure information" hidden>
         <h3>Muscle information</h3>
         <dl id="muscleDetailsFields"></dl>
@@ -249,7 +256,9 @@
 
     <div id="loadingOverlay" role="status" aria-live="polite">
       <div class="spinner"></div>
-      <span id="loadingText">Loading specimen&hellip;</span>
+      <span id="loadingText">Opening model&hellip;</span>
+      <progress id="modelProgress" aria-live="off" aria-label="Model download" max="100" hidden></progress>
+      <span id="modelPercent" aria-hidden="true"></span>
     </div>
     </div>
     <div class="stage__hint" id="stageHint">Click any bone to select it</div>
@@ -260,10 +269,11 @@
 
 <link rel="stylesheet" href="layered-controls.css?v=4">
 <script src="mesh-visibility.js?v=2"></script>
-<script src="accessibility.js?v=19"></script>
-<script src="app.js?v=20261118-bone-opacity"></script>
-<script src="sidebar-layout.js?v=7"></script>
-<script src="layered-controls.js?v=1"></script>
+<script src="accessibility.js?v=24"></script>
+<script src="model-transfer.js?v=3"></script>
+<script src="app.js?v=20261209-study18-perf54-groups1"></script>
+<script src="sidebar-layout.js?v=8"></script>
+<script src="layered-controls.js?v=5"></script>
 <script src="mobile-layout.js?v=3"></script>
-<script src="platform-link.js?v=20261202-assignment1"></script><link rel="stylesheet" href="fullscreen-tools.css?v=1"><script src="fullscreen-tools.js?v=3"></script><link rel="stylesheet" href="mobile-study.css?v=6"><script src="mobile-study.js?v=4"></script></body>
+<script src="platform-link.js?v=20261202-assignment1"></script><link rel="stylesheet" href="fullscreen-tools.css?v=1"><script src="fullscreen-tools.js?v=3"></script><link rel="stylesheet" href="mobile-study.css?v=7"><script src="mobile-study.js?v=5"></script><script src="study-references.js?v=20261209-study18"></script><script src="landmark-search.js?v=3"></script><link rel="stylesheet" href="a11y-fixes.css?v=1"><script src="a11y-fixes.js?v=1"></script></body>
 </html>

@@ -1,0 +1,34 @@
+/* Fit the desktop viewer below its return link, including in a Canvas frame. */
+body:has(> .app.reference-layout:not(.mobile-study-layout)) {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+}
+body:has(> .app.reference-layout:not(.mobile-study-layout)) > a {
+  flex-shrink: 0;
+}
+.app.reference-layout:not(.mobile-study-layout) {
+  flex: 1 1 0%;
+  height: auto;
+  min-height: 0;
+  width: 100%;
+}
+.app.reference-layout:not(.mobile-study-layout) .stage { min-height: 0; }
+.app.reference-layout:not(.mobile-study-layout) .access-controls {
+  max-height: 50dvh;
+  overflow-y: auto;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+  scroll-padding-block: 8px;
+}
+.multi-selection-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.multi-selection-toggle input { flex-shrink: 0; width: 20px; height: 20px; }

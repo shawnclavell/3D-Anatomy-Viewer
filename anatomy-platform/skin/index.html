@@ -9,7 +9,7 @@
 <script>window.ModelViewerElement = { dracoDecoderLocation: new URL('vendor/draco/', document.baseURI).href };</script>
 <script type="module" src="vendor/model-viewer.min.js"></script>
 
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <link rel="stylesheet" href="accessibility.css?v=10">
 <link rel="stylesheet" href="sidebar-layout.css?v=1">
 <link rel="stylesheet" href="structure-actions.css?v=1">
@@ -83,14 +83,14 @@
 
     <!-- ------------------------------------------------------- Bone index -->
     <div class="sidebar__section sidebar__section--grow">
-      <h2><span id="structureIndexLabel">Bone Index</span> <span class="count" id="boneCount"></span></h2>
+      <h2><span id="structureIndexLabel">Structure Index</span> <span class="count" id="boneCount"></span></h2>
       <input
         type="search"
         class="search"
         id="boneSearch"
-        placeholder="Search bones&hellip;"
+        placeholder="Search structures&hellip;"
         autocomplete="off"
-        aria-label="Search bones">
+        aria-label="Search structures">
       <p class="visually-hidden" id="searchStatus" role="status" aria-atomic="true"></p>
       <ul class="bone-list" id="boneList" aria-label="Anatomical structures"></ul>
     </div>
@@ -254,10 +254,10 @@
 </div>
 
 <script src="mesh-visibility.js?v=1"></script>
-<script src="accessibility.js?v=12"></script>
+<script src="accessibility.js?v=13"></script>
 <script src="muscle-information.js?v=1"></script>
-<script src="app.js?v=26-skin"></script>
+<script src="app.js?v=28-skin"></script>
 <script src="sidebar-layout.js?v=3"></script>
-<script src="skin-tools.js?v=3"></script>
+<script src="skin-tools.js?v=4"></script>
 </body>
 </html>

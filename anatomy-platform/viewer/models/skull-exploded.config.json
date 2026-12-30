@@ -1,14 +1,1 @@
-{
-  "label": "Exploded Skull",
-  "glb": "assets/overview-exploded-skull.glb?v=2",
-
-  "cameraPresets": [
-    { "name": "Anterior", "orbit": "0deg 90deg 1.30m", "target": "0m 1.58m 0.01m" },
-    { "name": "Posterior", "orbit": "180deg 90deg 1.30m", "target": "0m 1.58m 0.01m" },
-    { "name": "Left Lateral", "orbit": "90deg 90deg 1.40m", "target": "0m 1.58m 0.01m" },
-    { "name": "Right Lateral", "orbit": "-90deg 90deg 1.40m", "target": "0m 1.58m 0.01m" },
-    { "name": "Superior Oblique", "orbit": "35deg 40deg 1.40m", "target": "0m 1.58m 0.01m" }
-  ],
-
-  "hotspots": []
-}
+{"label":"Exploded Skull","glb":"assets/overview-exploded-skull.glb?v=2","cameraPresets":[{"name":"Anterior","orbit":"0deg 90deg 1.30m","target":"0m 1.58m 0.01m"},{"name":"Posterior","orbit":"180deg 90deg 1.30m","target":"0m 1.58m 0.01m"},{"name":"Left Lateral","orbit":"90deg 90deg 1.40m","target":"0m 1.58m 0.01m"},{"name":"Right Lateral","orbit":"-90deg 90deg 1.40m","target":"0m 1.58m 0.01m"},{"name":"Superior Oblique","orbit":"35deg 40deg 1.40m","target":"0m 1.58m 0.01m"}],"hotspots":[],"searchNames":["Ethmoid Bone","Frontal bone","Mandible bone","Occipital bone","Parietal bone.l","Parietal bone.r","Sphenoid bone","Vomer","Inferior nasal concha bone.l","Inferior nasal concha bone.r","Lacrimal bone.l","Lacrimal bone.r","Lower canine.l","Lower canine.r","Lower first molar tooth.l","Lower first molar tooth.r","Lower first premolar.l","Lower first premolar.r","Lower lateral incisor.l","Lower lateral incisor.r","Lower medial incisor.l","Lower medial incisor.r","Lower second molar tooth.l","Lower second molar tooth.r","Lower second premolar.l","Lower second premolar.r","Maxilla bone.l","Maxilla bone.r","Nasal bone.l","Nasal bone.r","Palatine bone.l","Palatine bone.r","Temporal bone.l","Temporal bone.r","Upper canine.l","Upper canine.r","Upper first molar tooth.l","Upper first molar tooth.r","Upper first premolar.l","Upper first premolar.r","Upper lateral incisor.l","Upper lateral incisor.r","Upper medial incisor.l","Upper medial incisor.r","Upper second molar tooth.l","Upper second molar tooth.r","Upper second premolar.l","Upper second premolar.r","Zygomatic bone.l","Zygomatic bone.r"],"transfer":{"url":"assets/overview-exploded-skull.57033fab56d1e811576f.bin","bytes":1368523,"originalBytes":1506824}}

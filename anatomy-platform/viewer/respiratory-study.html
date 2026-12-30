@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BIO202 Respiratory System Text Study</title>
+  <link rel="stylesheet" href="study.css">
+  <style>
+    .exchange { margin-inline: 0; }
+    .exchange-map { display: grid; justify-items: center; text-align: center; }
+    .exchange-compartment { border: 2px solid currentColor; border-radius: 1rem; padding: .5rem 1rem; }
+    .exchange-flow { padding-block: .5rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>BIO202 Respiratory System Text Study</h1>
+  <p><a href="index.html?model=respiratory">Open the 3D respiratory review</a> · <a href="index.html?model=layered&amp;stage=respiratory">See the lungs in the unified rib cage</a></p>
+
+  <h2>From the nasal cavity to the trachea</h2>
+  <p>Inhaled air passes through the nasal cavity, then through the nasopharynx behind the nose, the oropharynx behind the mouth, and the laryngopharynx behind the larynx. Air entering through the mouth joins this route at the oropharynx.</p>
+  <p>The larynx lies between the pharynx and trachea. During swallowing, the epiglottis helps protect the airway. The thyroid cartilage forms the prominent anterior shield. The cricoid forms a ring above the trachea. The paired arytenoids sit posteriorly on the cricoid and help move the vocal folds. In 3D, use the Nasal cavity and pharynx and Laryngeal cartilages views.</p>
+
+  <h2>From the trachea to each lung lobe</h2>
+  <p>The trachea divides at the carina into the right and left main bronchi. Patient right appears on your left in the anterior view. Start with Trachea and bronchial branches. Search for a branch by name, then reveal Lung lobes under Customize layers to compare it with its destination.</p>
+  <h3>Right lung</h3>
+  <ul>
+    <li>Trachea → right main bronchus → right superior lobar bronchus → right superior lobe.</li>
+    <li>Trachea → right main bronchus → right intermediate bronchus → right middle lobar bronchus → right middle lobe.</li>
+    <li>Trachea → right main bronchus → right intermediate bronchus → right inferior lobar bronchus → right inferior lobe.</li>
+  </ul>
+  <h3>Left lung</h3>
+  <ul>
+    <li>Trachea → left main bronchus → left superior lobar bronchus → left superior lobe.</li>
+    <li>Trachea → left main bronchus → left inferior lobar bronchus → left inferior lobe.</li>
+  </ul>
+  <p>The model uses separate surfaces at the airway junctions. Some bronchi overlap neighboring lobes in the source geometry. Use the named paths above when tracing the anatomical supply.</p>
+
+  <h2>Pleura and diaphragm</h2>
+  <p>Visceral pleura covers the lung surface and extends into the fissures. Parietal pleura lines the thoracic wall and covers the superior side of the diaphragm. A thin film of fluid in the pleural cavity allows the layers to slide during breathing. The 3D view provides a single selectable pleural surface.</p>
+  <p>The diaphragm forms a curved floor beneath the lungs. During inspiration, it contracts and descends, increasing thoracic volume. Use Lung bases and diaphragm to compare the domed surface with the inferior lobes. Turn off Pleura to see the lobe surfaces more clearly.</p>
+
+  <h2>Gas exchange at an alveolus</h2>
+  <p>Lobar bronchi branch into smaller bronchi and eventually bronchioles. Respiratory bronchioles lead to alveolar ducts and alveoli. The magnified schematic shows diffusion across the thin respiratory membrane between an alveolus and its surrounding capillaries.</p>
+  <figure class="exchange">
+    <div class="exchange-map" aria-hidden="true">
+      <div class="exchange-compartment">Air in an alveolus</div>
+      <div class="exchange-flow">O₂ ↓ &nbsp; ↑ CO₂<br>Across the respiratory membrane</div>
+      <div class="exchange-compartment">Blood in a pulmonary capillary</div>
+    </div>
+    <figcaption>At the respiratory membrane, oxygen diffuses from alveolar air into pulmonary capillary blood. Carbon dioxide diffuses from the blood into the alveolus and leaves during exhalation. Schematic, enlarged and out of scale.</figcaption>
+  </figure>
+
+  <h2>Practice tracing airflow</h2>
+  <details><summary>Which branch links the right main bronchus to the right middle and inferior lobar bronchi?</summary>
+    <p>The right intermediate bronchus continues beyond the origin of the right superior lobar bronchus and gives rise to the right middle and inferior lobar bronchi.</p>
+  </details>
+  <details><summary>Trace an oxygen molecule from a left inferior lobar bronchus to the blood.</summary>
+    <p>Follow the left inferior lobar bronchus through smaller bronchi and bronchioles to an alveolus in the left inferior lobe. Oxygen then diffuses across the respiratory membrane into pulmonary capillary blood.</p>
+  </details>
+
+  <h2>Sources</h2>
+  <p>Geometry adapted from Z-Anatomy by Gauthier Kervyn and contributors, derived from BodyParts3D by the Database Center for Life Science under CC BY-SA 2.1 Japan. This export evaluates curves, selects anatomy and recolors surfaces. <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/master/License.txt">Z-Anatomy source credits</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 model license</a></p>
+  <p>Read OpenStax Anatomy and Physiology 2e, section <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system">22.1 Organs and Structures of the Respiratory System</a>, <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs">22.2 The Lungs</a>, and <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing">22.3 The Process of Breathing</a>.</p>
+</main>
+</body>
+</html>
